@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F2EDE4">
+<title>山海无YOUNG｜两广海南战区 · 60人团队风采</title>
+<meta name="description" content="两广海南战区60人团队风采展示：节目单、分工物料执行表、台词本。粤桂琼同心，HR+/HER2+一个答案。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2310231D'/%3E%3Cpath d='M8 46 L23 23 L32 34 L42 17 L56 46 Z' fill='%23FF6B1A'/%3E%3Ccircle cx='46' cy='17' r='6' fill='%23FFF8EC'/%3E%3C/svg%3E">
+<style>
+:root{
+  --paper:#F2EDE4; --ink:#10231D; --ink-soft:#33443C; --muted:#766F62;
+  --line:rgba(16,35,29,.17); --line-strong:rgba(16,35,29,.42);
+  --green:#0E3B32; --orange:#FF6B1A; --red:#C8102E; --cream:#FFF8EC;
+  --serif:"Noto Serif SC","Source Han Serif SC","Songti SC","STSong","SimSun",serif;
+  --sans:"Noto Sans SC","Source Han Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+  --cond:"Arial Narrow","DIN Condensed","Arial",sans-serif;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;background:#D8D0C2;}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased;text-rendering:geometricPrecision;}
+a{color:inherit;-webkit-tap-highlight-color:transparent;}
+.page{max-width:1080px;margin:0 auto;background:var(--paper);position:relative;overflow:hidden;padding:0 22px 30px;}
+.page::after{content:"";position:absolute;inset:0;z-index:40;pointer-events:none;opacity:.045;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.7'/%3E%3C/svg%3E");}
+.page>*{position:relative;z-index:1;}
+
+/* top */
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 0 13px;border-bottom:2px solid var(--ink);}
+.top-left{display:flex;align-items:center;gap:9px;font-size:14px;font-weight:800;letter-spacing:.02em;}
+.top-left .dot{width:9px;height:9px;border-radius:50%;background:var(--red);flex:0 0 auto;}
+.top-right{font-family:var(--cond);font-size:13px;font-weight:700;letter-spacing:.15em;color:var(--muted);white-space:nowrap;}
+
+/* hero */
+.hero{padding-top:24px;position:relative;}
+.kicker{display:flex;align-items:center;flex-wrap:wrap;gap:8px;font-size:13px;font-weight:800;letter-spacing:.08em;color:var(--ink-soft);}
+.kicker .bar{display:inline-block;width:22px;height:1.5px;background:var(--line-strong);}
+.kicker .en{font-family:var(--cond);font-weight:700;letter-spacing:.13em;color:var(--muted);}
+.hero h1{margin:14px 0 0;font-weight:900;line-height:.86;}
+.h1-l1{display:block;font-family:var(--serif);font-weight:900;font-size:clamp(84px,23.5vw,178px);line-height:.9;letter-spacing:-.03em;white-space:nowrap;}
+.h1-l1 .g{color:var(--green);font-style:normal;}
+.h1-l1 .o{color:var(--orange);font-style:normal;margin-left:.02em;}
+.h1-l2{display:flex;align-items:baseline;margin-top:8px;line-height:.86;white-space:nowrap;}
+.h1-l2 .wu{font-family:var(--serif);font-weight:900;font-size:clamp(66px,18.5vw,142px);line-height:.9;letter-spacing:-.03em;color:var(--ink);}
+.h1-l2 em{font-style:normal;font-family:var(--sans);font-weight:900;font-size:clamp(56px,16.5vw,124px);line-height:.86;letter-spacing:-.055em;color:var(--red);margin-left:5px;}
+.hero-seal{display:none;}
+.hsub{margin-top:22px;padding-top:16px;border-top:1.5px solid var(--line-strong);}
+.hsub-main{font-size:clamp(19px,3.1vw,33px);font-weight:800;line-height:1.4;letter-spacing:.01em;}
+.hsub-en{margin-top:6px;font-family:var(--cond);font-weight:700;font-size:11.5px;letter-spacing:.07em;color:var(--muted);line-height:1.35;}
+.hero-desc{margin:16px 0 0;font-size:clamp(15.5px,2.3vw,25px);line-height:1.72;color:var(--ink-soft);max-width:860px;}
+.hero-desc b{color:var(--ink);font-weight:900;}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:15px 12px;background:var(--ink);color:var(--cream);padding:18px 20px 17px;margin:22px -22px 0;}
+.stat{display:flex;align-items:baseline;gap:5px;flex-wrap:wrap;}
+.stat .num{font-family:var(--serif);font-weight:900;font-size:40px;line-height:1;letter-spacing:-.03em;}
+.stat .unit{font-size:14px;font-weight:700;color:rgba(255,248,236,.8);}
+.stat .lbl{flex:0 0 100%;font-size:12.5px;line-height:1.4;color:rgba(255,248,236,.72);margin-top:2px;letter-spacing:.02em;}
+.s1 .num{color:#9AD8C4;} .s2 .num{color:var(--orange);} .s3 .num{color:#FF8693;} .s4 .num{color:var(--cream);font-size:34px;}
+
+/* cards */
+.cards-head{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;margin-top:28px;}
+.cards-head h2{margin:0;font-family:var(--serif);font-weight:900;font-size:clamp(25px,4vw,40px);line-height:1.2;letter-spacing:-.025em;}
+.cards-head span{display:none;font-family:var(--cond);font-weight:700;font-size:12px;letter-spacing:.14em;color:var(--muted);white-space:nowrap;padding-bottom:3px;}
+.cards{display:grid;grid-template-columns:1fr;gap:13px;margin-top:14px;}
+.card{display:flex;flex-direction:column;text-decoration:none;background:#FBF6EC;border:1.5px solid var(--ink);overflow:hidden;transition:transform .22s ease,box-shadow .22s ease;}
+.card:hover,.card:focus-visible{transform:translateY(-4px);box-shadow:0 18px 42px rgba(16,35,29,.17);}
+.card:focus-visible{outline:3px solid var(--red);outline-offset:3px;}
+.card-cover{padding:15px 18px 14px;position:relative;min-height:108px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;color:var(--cream);}
+.c1 .card-cover{background:var(--green);}
+.c2 .card-cover{background:var(--orange);color:#18211B;}
+.c3 .card-cover{background:var(--red);}
+.cc-top{display:flex;justify-content:space-between;align-items:center;gap:10px;font-family:var(--cond);font-weight:700;font-size:13px;letter-spacing:.13em;opacity:.86;position:relative;z-index:2;}
+.card-cover h3{margin:10px 0 0;font-family:var(--serif);font-weight:900;font-size:36px;line-height:1.12;letter-spacing:-.02em;position:relative;z-index:2;}
+.cc-wm{position:absolute;right:10px;bottom:-24px;font-family:var(--cond);font-weight:700;font-size:132px;line-height:1;opacity:.15;letter-spacing:-.02em;pointer-events:none;z-index:1;}
+.card-body{padding:14px 18px 15px;display:flex;flex-direction:column;flex:1;}
+.card-body p{margin:0;font-size:15px;line-height:1.68;color:var(--ink-soft);}
+.card-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:11px;}
+.card-tags span{font-size:12px;font-weight:700;line-height:1.45;border:1px solid var(--line-strong);padding:2px 7px;white-space:nowrap;}
+.card-link{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:14px;padding-top:11px;border-top:1.5px solid var(--line-strong);font-size:15px;font-weight:900;}
+.card-link .arrow{font-family:var(--cond);font-size:22px;line-height:1;color:var(--red);}
+
+/* guide */
+.guide{margin-top:30px;border-top:2px solid var(--ink);padding-top:18px;}
+.guide h2{margin:0;font-family:var(--serif);font-weight:900;font-size:clamp(24px,3.8vw,38px);line-height:1.25;letter-spacing:-.02em;}
+.guide-grid{display:grid;grid-template-columns:1fr;gap:9px;margin-top:14px;}
+.guide-item{display:flex;gap:12px;background:rgba(16,35,29,.055);border-left:4px solid var(--green);padding:12px 14px 13px;}
+.guide-item:nth-child(2){border-left-color:var(--orange);}
+.guide-item:nth-child(3){border-left-color:var(--red);}
+.g-no{flex:0 0 auto;font-family:var(--cond);font-weight:700;font-size:25px;line-height:1.25;color:var(--red);letter-spacing:.02em;}
+.guide-item b{display:block;font-size:15px;font-weight:900;line-height:1.45;}
+.guide-item span{display:block;font-size:13.5px;line-height:1.65;color:var(--ink-soft);margin-top:1px;}
+
+/* downloads */
+.dl-row{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin-top:20px;font-size:12.5px;color:var(--muted);line-height:1.4;}
+.dl-row a{text-decoration:none;border:1px solid var(--line-strong);padding:5px 10px;color:var(--ink);font-weight:700;font-size:12.5px;line-height:1.3;background:rgba(255,255,255,.32);}
+.dl-row a:hover{background:var(--ink);color:var(--cream);border-color:var(--ink);}
+
+/* footer */
+.foot{margin-top:26px;padding-top:16px;border-top:2px solid var(--ink);display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;}
+.foot-brand{font-family:var(--serif);font-weight:900;font-size:23px;line-height:1.1;letter-spacing:-.02em;}
+.foot small{display:block;font-family:var(--sans);font-size:12px;font-weight:500;color:var(--muted);margin-top:5px;letter-spacing:.02em;line-height:1.5;}
+.foot-meta{font-size:11.5px;line-height:1.6;color:var(--muted);text-align:right;letter-spacing:.02em;}
+
+/* desktop */
+@media (min-width:760px){
+  .page{padding:0 56px 44px;}
+  .top{padding:32px 0 18px;}
+  .top-left{font-size:23px;gap:13px;}
+  .top-left .dot{width:13px;height:13px;}
+  .top-right{font-size:22px;}
+  .hero{padding-top:38px;}
+  .kicker{font-size:21px;gap:12px;}
+  .kicker .bar{width:34px;}
+  .hero h1{margin-top:22px;}
+  .h1-l2{margin-top:12px;}
+  .hero-seal{display:grid;position:absolute;right:2px;top:118px;width:108px;height:108px;border:4px solid var(--red);color:var(--red);grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;align-items:center;justify-items:center;padding:9px 8px;transform:rotate(3deg);font-family:var(--serif);font-weight:900;font-size:30px;line-height:1;}
+  .hero-seal::before{content:"";position:absolute;inset:5px;border:1px solid rgba(200,16,46,.55);}
+  .hero-seal span{display:block;text-align:center;}
+  .hsub{margin-top:30px;padding-top:22px;}
+  .hero-desc{margin-top:18px;}
+  .stats{grid-template-columns:repeat(4,1fr);gap:0;padding:24px 56px 22px;margin:34px -56px 0;}
+  .stat{display:block;}
+  .stat .num{font-size:68px;}
+  .stat .unit{font-size:22px;margin-left:4px;}
+  .stat .lbl{display:block;font-size:20px;margin-top:4px;}
+  .s4 .num{font-size:56px;}
+  .cards-head{margin-top:46px;}
+  .hsub-en{font-size:19px;letter-spacing:.15em;}
+  .cards-head span{display:inline;font-size:19px;}
+  .cards{grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px;}
+  .card-cover{min-height:165px;padding:18px 20px 18px;}
+  .cc-top{font-size:17px;}
+  .card-cover h3{font-size:45px;margin-top:14px;}
+  .c2 .card-cover h3{font-size:37px;}
+  .cc-wm{font-size:170px;right:12px;bottom:-30px;}
+  .card-body{padding:18px 20px 19px;}
+  .card-body p{font-size:21px;line-height:1.66;}
+  .card-tags span{font-size:17px;padding:3px 9px;}
+  .card-link{font-size:21px;margin-top:18px;padding-top:14px;}
+  .card-link .arrow{font-size:28px;}
+  .guide{margin-top:44px;padding-top:24px;}
+  .guide-grid{grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px;}
+  .guide-item{padding:16px 16px 18px;gap:12px;}
+  .g-no{font-size:30px;}
+  .guide-item b{font-size:21px;}
+  .guide-item span{font-size:18px;line-height:1.65;}
+  .dl-row{margin-top:22px;font-size:17px;gap:9px;}
+  .dl-row a{font-size:17px;padding:6px 13px;}
+  .foot{margin-top:38px;padding-top:22px;}
+  .foot-brand{font-size:34px;}
+  .foot small{font-size:19px;margin-top:7px;}
+  .foot-meta{font-size:18px;}
+}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="top">
+    <div class="top-left"><span class="dot"></span><span>两广海南战区 · 60人团队风采</span></div>
+    <div class="top-right">ANNUAL SHOWCASE · 20:00</div>
+  </header>
+
+  <section class="hero">
+    <div class="kicker"><span>年度盛会</span><span class="bar"></span><span>粤 · 桂 · 琼</span><span class="en">ONE ANSWER</span></div>
+    <h1>
+      <span class="h1-l1"><span class="g">山</span><span class="o">海</span></span>
+      <span class="h1-l2"><span class="wu">无</span><em>YOUNG</em></span>
+    </h1>
+    <div class="hero-seal" aria-hidden="true"><span>三</span><span>地</span><span>同</span><span>心</span></div>
+    <div class="hsub">
+      <div class="hsub-main">粤桂琼同心 · HR+/HER2+ 一个答案</div>
+      <div class="hsub-en">ONE MOUNTAIN · ONE SEA · ONE YOUNG · ONE ANSWER</div>
+    </div>
+    <p class="hero-desc">山是基石，海是征途，Young是未来。60个人、20分钟，从“疾病挑战”走向“精准答案”——<b>赫双妥、伊赫莱、伊赫达，三产品同心，让患者有光。</b></p>
+  </section>
+
+  <section class="stats" aria-label="关键信息">
+    <div class="stat s1"><span class="num">60</span><span class="unit">人</span><span class="lbl">全员上场 · 三队满编</span></div>
+    <div class="stat s2"><span class="num">20</span><span class="unit">分钟</span><span class="lbl">硬时长 · 一秒不差</span></div>
+    <div class="stat s3"><span class="num">3</span><span class="unit">个产品</span><span class="lbl">三种治疗逻辑 · 一个答案</span></div>
+    <div class="stat s4"><span class="num">¥2,000</span><span class="lbl">总预算 · 含预备金</span></div>
+  </section>
+
+  <div class="cards-head">
+    <h2>三张长图，把事说清</h2>
+    <span>OPEN ON PHONE →</span>
+  </div>
+  <section class="cards" aria-label="三个页面">
+    <a class="card c1" href="program.html">
+      <div class="card-cover">
+        <div class="cc-top"><span>01 / 03</span><span>RUN OF SHOW</span></div>
+        <h3>节目单</h3>
+        <div class="cc-wm">01</div>
+      </div>
+      <div class="card-body">
+        <p>20:00 时间轴、内容简述与三队核心台词。开场、三队、接力、LEADER、再扬，一眼看懂全场节奏。</p>
+        <div class="card-tags"><span>20:00 流程</span><span>内容简述</span><span>三队台词</span></div>
+        <div class="card-link"><span>打开节目单</span><span class="arrow">→</span></div>
+      </div>
+    </a>
+
+    <a class="card c2" href="execution.html">
+      <div class="card-cover">
+        <div class="cc-top"><span>02 / 03</span><span>EXECUTION</span></div>
+        <h3>分工物料执行表</h3>
+        <div class="cc-wm">02</div>
+      </div>
+      <div class="card-body">
+        <p>60人分工、18项物料、逐条 Cue 表与 ¥2,000 预算。谁来做、何时做、做到什么程度，一页对齐。</p>
+        <div class="card-tags"><span>60人分工</span><span>18项物料</span><span>¥2,000 预算</span></div>
+        <div class="card-link"><span>打开执行表</span><span class="arrow">→</span></div>
+      </div>
+    </a>
+
+    <a class="card c3" href="script.html">
+      <div class="card-cover">
+        <div class="cc-top"><span>03 / 03</span><span>SCRIPT</span></div>
+        <h3>台词本</h3>
+        <div class="cc-wm">03</div>
+      </div>
+      <div class="card-body">
+        <p>开场、三队、10人接力、LEADER、终场逐字稿。领诵 / 全员和逐句标注，含 2:00 接力执行版。</p>
+        <div class="card-tags"><span>逐字稿</span><span>领 / 全标注</span><span>发声总则</span></div>
+        <div class="card-link"><span>打开台词本</span><span class="arrow">→</span></div>
+      </div>
+    </a>
+  </section>
+
+  <section class="guide">
+    <h2>手机阅读指南</h2>
+    <div class="guide-grid">
+      <div class="guide-item"><div class="g-no">01</div><div><b>点开任意一张长图</b><span>三页都是 1080px 竖版长图，进入后默认适应屏幕宽度，先看全貌。</span></div></div>
+      <div class="guide-item"><div class="g-no">02</div><div><b>右下角“＋”放大阅读</b><span>点一次放大 30%，可连续放大到 220%，左右拖动看细节；也支持双指缩放。</span></div></div>
+      <div class="guide-item"><div class="g-no">03</div><div><b>点“适应”回到全图</b><span>再点右下角“适应”即可恢复 100% 全览，回到顶部重新浏览。</span></div></div>
+    </div>
+  </section>
+
+  <div class="dl-row">
+    <span>保存高清长图：</span>
+    <a href="assets/img/poster-01-program.png" download>01 节目单 PNG</a>
+    <a href="assets/img/poster-02-execution.png" download>02 执行表 PNG</a>
+    <a href="assets/img/poster-03-script.png" download>03 台词本 PNG</a>
+  </div>
+
+  <footer class="foot">
+    <div>
+      <div class="foot-brand">山海无YOUNG</div>
+      <small>粤桂琼同心 · HR+/HER2+ 一个答案 · 让患者有光</small>
+    </div>
+    <div class="foot-meta">两广海南战区 · 60人团队风采<br>内部年会使用 · 请勿外传</div>
+  </footer>
+</div>
+</body>
+</html>

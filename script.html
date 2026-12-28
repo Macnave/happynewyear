@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1080, viewport-fit=cover">
+<meta name="theme-color" content="#10231D">
+<title>台词本｜山海无YOUNG</title>
+<meta name="description" content="山海无YOUNG台词本：开场、三队、10人接力、LEADER业务宣读与终场逐字稿。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2310231D'/%3E%3Cpath d='M8 46 L23 23 L32 34 L42 17 L56 46 Z' fill='%23FF6B1A'/%3E%3Ccircle cx='46' cy='17' r='6' fill='%23FFF8EC'/%3E%3C/svg%3E">
+<style>
+:root{
+  --paper:#F2EDE4;
+  --paper-deep:#E8E0D2;
+  --ink:#10231D;
+  --ink-soft:#33443C;
+  --muted:#766F62;
+  --line:rgba(16,35,29,.17);
+  --line-strong:rgba(16,35,29,.42);
+  --green:#0E3B32;
+  --green-soft:#2F6B5A;
+  --orange:#FF6B1A;
+  --orange-deep:#E85504;
+  --red:#C8102E;
+  --cream:#FFF8EC;
+  --cream-72:rgba(255,248,236,.74);
+  --sans:"Noto Sans SC","Source Han Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+  --serif:"Noto Serif SC","Source Han Serif SC","Songti SC","STSong","SimSun",serif;
+  --cond:"Arial Narrow","DIN Condensed","Arial",sans-serif;
+}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;background:#F2EDE4;}
+body{font-family:var(--sans);color:var(--ink);-webkit-font-smoothing:antialiased;text-rendering:geometricPrecision;}
+.poster{width:1080px;margin:0 auto;background:var(--paper);position:relative;overflow:hidden;padding:0 64px 58px;}
+.poster::after{content:"";position:absolute;inset:0;z-index:99;pointer-events:none;opacity:.045;mix-blend-mode:multiply;
+background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.7'/%3E%3C/svg%3E");}
+.bleed{margin-left:-64px;margin-right:-64px;}
+
+/* masthead */
+.masthead{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:38px 0 20px;border-bottom:2px solid var(--ink);}
+.mh-left{display:flex;align-items:center;gap:14px;font-size:25px;font-weight:700;letter-spacing:.03em;}
+.mh-dot{display:inline-block;width:13px;height:13px;border-radius:50%;background:var(--red);flex:0 0 auto;}
+.mh-right{font-family:var(--cond);font-weight:700;font-size:25px;letter-spacing:.11em;white-space:nowrap;}
+.mh-right b{color:var(--red);}
+
+/* series footer */
+.series-footer{margin-top:66px;padding-top:28px;border-top:2px solid var(--ink);display:flex;justify-content:space-between;align-items:flex-end;gap:24px;}
+.sf-brand{font-family:var(--serif);font-weight:900;font-size:34px;line-height:1.15;letter-spacing:-.02em;}
+.sf-sub{font-size:21px;line-height:1.5;color:var(--muted);margin-top:7px;letter-spacing:.02em;}
+.sf-nav{display:flex;gap:8px;flex:0 0 auto;}
+.sf-nav a,.sf-nav span{display:inline-flex;align-items:center;height:42px;padding:0 15px;border-radius:999px;border:1.5px solid var(--line-strong);font-size:21px;font-weight:600;white-space:nowrap;text-decoration:none;color:inherit;}
+.sf-nav a.active,.sf-nav span.active{background:var(--ink);border-color:var(--ink);color:var(--cream);}
+.sf-nav a:hover{background:rgba(16,35,29,.08);}
+.sf-nav a.active:hover{background:var(--ink);}
+.mh-home{display:inline-flex;align-items:center;gap:14px;text-decoration:none;color:inherit;}
+
+/* generic section head */
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;padding-top:64px;margin-bottom:30px;}
+.sh-left{display:flex;align-items:baseline;gap:18px;}
+.sh-no{font-family:var(--cond);font-weight:700;font-size:27px;letter-spacing:.08em;color:var(--red);}
+.sh-title{font-family:var(--serif);font-weight:900;font-size:60px;line-height:1.05;letter-spacing:-.03em;}
+.sh-en{font-family:var(--cond);font-weight:700;font-size:24px;letter-spacing:.15em;color:var(--muted);white-space:nowrap;padding-bottom:8px;}
+.rule{border:0;border-top:1.5px solid var(--line);margin:0;}
+.lead{font-size:34px;line-height:1.75;}
+.note-box{background:rgba(16,35,29,.055);border-left:5px solid var(--ink);padding:22px 26px 22px 28px;font-size:25px;line-height:1.68;color:var(--ink-soft);}
+.note-box b{color:var(--ink);font-weight:800;}
+.note-box p{margin:0;}
+.note-box p+p{margin-top:7px;}
+.label{font-family:var(--cond);font-weight:700;font-size:22px;letter-spacing:.13em;text-transform:uppercase;}
+.num{font-family:var(--cond);font-weight:700;font-variant-numeric:tabular-nums;}
+
+/* ---------- HERO ---------- */
+.s3-hero{padding-top:44px;}
+.s3-title{margin:22px 0 0;font-family:var(--serif);font-weight:900;font-size:102px;line-height:1.16;letter-spacing:-.055em;}
+.s3-title .hl{color:var(--red);}
+.s3-dek{margin:22px 0 0;font-size:33px;line-height:1.72;color:var(--ink-soft);max-width:920px;}
+.s3-dek b{color:var(--ink);font-weight:900;}
+.chip-row{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:28px;}
+.chip{background:rgba(16,35,29,.06);border-top:4px solid var(--ink);padding:11px 13px 12px;}
+.chip:nth-child(2){border-top-color:var(--green);} .chip:nth-child(3){border-top-color:var(--orange);} .chip:nth-child(4){border-top-color:var(--red);} .chip:nth-child(5){border-top-color:var(--red);}
+.chip b{display:block;font-family:var(--cond);font-size:24px;font-weight:700;line-height:1.2;letter-spacing:.04em;}
+.chip span{display:block;font-size:19px;font-weight:600;line-height:1.4;color:var(--ink-soft);margin-top:2px;white-space:nowrap;}
+
+/* ---------- OPENING ---------- */
+.open-block{background:var(--ink);color:var(--cream);padding:28px 34px 26px;}
+.ob-top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px 16px;padding-bottom:14px;border-bottom:1px solid rgba(255,248,236,.22);}
+.ob-time{font-family:var(--cond);font-weight:700;font-size:27px;letter-spacing:.05em;color:var(--orange);white-space:nowrap;}
+.ob-tag{font-size:21px;font-weight:700;letter-spacing:.04em;color:var(--cream-72);}
+.ob-label{display:flex;align-items:center;gap:10px;margin-top:18px;font-size:22px;font-weight:800;letter-spacing:.06em;color:var(--cream-72);}
+.ob-label::before{content:"";width:24px;height:3px;background:var(--orange);display:block;}
+.ob-lines{margin-top:12px;}
+.ob-line{margin:0;font-size:41px;font-weight:800;line-height:1.55;letter-spacing:-.01em;}
+.ob-line + .ob-line{margin-top:11px;}
+.ob-line .tg{color:#9AD8C4;} .ob-line .to{color:#FF9249;} .ob-line .ty{color:#FF8A98;}
+.ob-line em{font-style:normal;color:var(--orange);}
+.ob-foot{margin-top:20px;padding-top:14px;border-top:1px solid rgba(255,248,236,.22);font-size:22px;line-height:1.62;color:var(--cream-72);}
+.ob-foot b{font-family:var(--cond);font-size:24px;letter-spacing:.03em;color:var(--cream);font-weight:700;}
+
+/* ---------- TEAM SCRIPTS ---------- */
+.script-intro{margin:0 0 16px;font-size:27px;line-height:1.65;color:var(--ink-soft);}
+.script-intro b{color:var(--ink);font-weight:900;}
+.script-team{--card-bg:var(--green);--card-fg:var(--cream);background:var(--card-bg);color:var(--card-fg);padding:26px 32px 23px;margin-top:14px;position:relative;overflow:hidden;}
+.script-team.orange{--card-bg:var(--orange);--card-fg:#18211B;}
+.script-team.red{--card-bg:var(--red);--card-fg:var(--cream);}
+.st-wm{position:absolute;right:14px;bottom:24px;font-family:var(--serif);font-weight:900;font-size:264px;line-height:1;opacity:.07;pointer-events:none;color:var(--card-fg);}
+.st-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;position:relative;z-index:2;}
+.st-kicker{font-family:var(--cond);font-weight:700;font-size:24px;letter-spacing:.07em;opacity:.82;}
+.st-head h3{margin:2px 0 0;font-family:var(--serif);font-weight:900;font-size:47px;line-height:1.22;letter-spacing:-.02em;}
+.st-sub{margin-top:3px;font-size:25px;font-weight:800;line-height:1.4;opacity:.94;}
+.st-code{flex:0 0 auto;border:2px solid currentColor;padding:6px 12px 4px;font-family:var(--cond);font-weight:700;font-size:29px;line-height:1;letter-spacing:.06em;margin-top:4px;}
+.st-lines{margin-top:18px;display:flex;flex-direction:column;gap:7px;position:relative;z-index:2;}
+.sl{display:flex;align-items:flex-start;gap:14px;}
+.spk{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;font-style:normal;font-weight:900;font-size:24px;line-height:1;margin-top:6px;}
+.spk.lead{background:var(--card-fg);color:var(--card-bg);}
+.spk.all{border:2px solid var(--card-fg);color:var(--card-fg);}
+.sl p{margin:0;font-size:40px;font-weight:800;line-height:1.46;letter-spacing:-.015em;}
+.sl.all-line p{font-weight:900;}
+.st-note{margin-top:18px;padding-top:13px;border-top:1.5px solid currentColor;font-size:22px;line-height:1.62;opacity:.86;position:relative;z-index:2;}
+.st-note b{font-weight:900;letter-spacing:.05em;margin-right:8px;}
+
+/* ---------- RELAY ---------- */
+.relay-timing{display:grid;grid-template-columns:1fr 1.05fr 1.25fr;gap:10px;margin-bottom:14px;}
+.rt-item{background:rgba(16,35,29,.06);border-left:4px solid var(--ink);padding:10px 14px 11px;}
+.rt-item b{display:block;font-family:var(--cond);font-size:27px;font-weight:700;line-height:1.2;letter-spacing:.03em;}
+.rt-item span{display:block;font-size:19px;font-weight:600;line-height:1.4;color:var(--ink-soft);margin-top:2px;}
+.relay-board{background:rgba(16,35,29,.052);padding:2px 26px 0;}
+.relay-row{display:grid;grid-template-columns:60px 104px 1fr;gap:10px;align-items:start;padding:13px 0 14px;border-bottom:1px solid var(--line);}
+.rr-no{font-family:var(--cond);font-weight:700;font-size:29px;line-height:1.42;letter-spacing:.02em;}
+.rr-role{display:inline-flex;align-items:center;justify-content:center;min-width:82px;height:31px;padding:0 8px;background:var(--ink);color:var(--cream);font-size:19px;font-weight:800;line-height:1;white-space:nowrap;margin-top:3px;border-radius:3px;}
+.relay-row p{margin:0;font-size:29px;font-weight:700;line-height:1.56;letter-spacing:-.005em;}
+.relay-row.r10 .rr-no{color:var(--red);}
+.relay-row.r10 .rr-role{background:var(--red);}
+.relay-row.r10 p{font-weight:900;}
+.ten-unison{display:flex;align-items:center;gap:16px;background:var(--ink);color:var(--cream);margin:0 -26px;padding:16px 26px 17px;}
+.ten-unison .tu-label{flex:0 0 auto;font-size:20px;font-weight:800;letter-spacing:.06em;border:1.5px solid var(--cream);padding:3px 10px;line-height:1.35;white-space:nowrap;}
+.ten-unison p{margin:0;font-size:35px;font-weight:900;line-height:1.4;letter-spacing:-.01em;}
+.relay-final{background:#FBF6EC;border:2px solid var(--ink);margin-top:14px;padding:22px 26px 24px;}
+.rf-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px;}
+.rf-time{font-family:var(--cond);font-weight:700;font-size:24px;letter-spacing:.05em;color:var(--red);white-space:nowrap;}
+.rf-who{font-size:21px;font-weight:800;letter-spacing:.04em;background:var(--ink);color:var(--cream);padding:4px 11px;line-height:1.3;white-space:nowrap;}
+.relay-final p{margin:0;font-size:38px;font-weight:800;line-height:1.55;letter-spacing:-.01em;}
+.rf-big{margin-top:6px;font-family:var(--serif);font-weight:900;font-size:66px;line-height:1.28;color:var(--red);letter-spacing:-.03em;}
+
+/* ---------- LEADER ---------- */
+.leader-script{background:var(--ink);color:var(--cream);padding:26px 32px 24px;}
+.ls-top{display:flex;justify-content:space-between;align-items:center;gap:14px;padding-bottom:15px;border-bottom:1px solid rgba(255,248,236,.22);}
+.ls-who{display:flex;align-items:center;gap:10px;font-size:24px;font-weight:800;letter-spacing:.02em;}
+.ls-badge{font-family:var(--cond);font-weight:700;border:2px solid var(--orange);color:var(--orange);padding:2px 9px 1px;font-size:25px;line-height:1.15;letter-spacing:.04em;}
+.ls-meta{font-family:var(--cond);font-size:22px;font-weight:700;letter-spacing:.07em;color:var(--orange);white-space:nowrap;}
+.ls-body{margin-top:18px;}
+.ls-body p{margin:0;font-size:33px;line-height:1.88;font-weight:500;color:rgba(255,248,236,.93);letter-spacing:.005em;}
+.ls-body p+p{margin-top:14px;}
+.ls-body p.ls-open{font-weight:800;color:var(--cream);}
+.ls-body strong{color:var(--cream);font-weight:800;}
+.ls-body strong.warm{color:var(--orange);font-weight:800;}
+.ls-body .hi{font-family:var(--serif);font-weight:900;font-size:39px;line-height:1;}
+.ls-body .hi.g{color:#9AD8C4;} .ls-body .hi.o{color:#FF9249;} .ls-body .hi.y{color:#FF8A98;font-family:var(--sans);font-size:34px;letter-spacing:-.03em;line-height:1;}
+.ls-end{margin-top:20px;padding-top:14px;border-top:1px solid rgba(255,248,236,.22);display:flex;justify-content:space-between;align-items:center;gap:14px;font-size:22px;line-height:1.55;color:var(--cream-72);}
+.ls-end b{font-family:var(--cond);font-size:25px;letter-spacing:.03em;color:var(--orange);white-space:nowrap;}
+
+/* ---------- FINALE ---------- */
+.finale{background:var(--red);color:var(--cream);padding:28px 64px 30px;margin-top:6px;position:relative;overflow:hidden;}
+.fin-top{display:flex;justify-content:space-between;align-items:center;gap:14px;padding-bottom:13px;border-bottom:1px solid rgba(255,248,236,.3);font-size:21px;font-weight:700;letter-spacing:.04em;}
+.fin-time{font-family:var(--cond);font-weight:700;font-size:26px;letter-spacing:.05em;color:var(--cream);white-space:nowrap;}
+.fin-who{color:rgba(255,248,236,.8);text-align:right;}
+.call-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:15px 0 16px;border-bottom:1px solid rgba(255,248,236,.22);}
+.call-part,.resp-part{display:flex;align-items:center;gap:11px;min-width:0;}
+.cp-label{flex:0 0 auto;font-size:19px;font-weight:900;letter-spacing:.04em;padding:4px 9px;line-height:1.3;border-radius:3px;white-space:nowrap;}
+.cp-label.lead{background:var(--ink);color:var(--cream);}
+.cp-label.all{background:var(--cream);color:var(--red);}
+.call-part p{margin:0;font-size:36px;font-weight:800;line-height:1.32;white-space:nowrap;}
+.resp-part p{margin:0;font-family:var(--serif);font-weight:900;font-size:47px;line-height:1.28;letter-spacing:-.02em;white-space:nowrap;}
+.fin-unison{margin-top:20px;text-align:center;}
+.fu-label{display:inline-block;font-size:21px;font-weight:800;letter-spacing:.12em;padding:3px 11px;border:1.5px solid rgba(255,248,236,.65);line-height:1.35;color:rgba(255,248,236,.92);}
+.fu-main{margin:10px 0 0;font-family:var(--serif);font-weight:900;font-size:56px;line-height:1.28;letter-spacing:-.025em;}
+.fu-sub{margin:8px 0 0;font-size:40px;font-weight:900;line-height:1.45;letter-spacing:-.005em;}
+.fu-sub .lat{font-family:var(--cond);font-size:44px;letter-spacing:.02em;}
+.light-band{margin-top:18px;background:var(--cream);color:var(--red);padding:15px 10px 19px;text-align:center;}
+.lb-small{font-size:21px;font-weight:900;letter-spacing:.16em;color:rgba(200,16,46,.72);}
+.lb-big{margin-top:2px;font-family:var(--serif);font-weight:900;font-size:82px;line-height:1.22;letter-spacing:-.035em;}
+.fin-foot{margin-top:16px;display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:21px;line-height:1.5;color:rgba(255,248,236,.88);}
+.fin-foot b{font-family:var(--cond);font-size:23px;letter-spacing:.03em;color:var(--cream);}
+
+/* ---------- RULES ---------- */
+.rules-head{display:flex;justify-content:space-between;align-items:baseline;margin-top:50px;padding-bottom:12px;border-bottom:2px solid var(--ink);}
+.rules-head h3{margin:0;font-family:var(--serif);font-weight:900;font-size:40px;line-height:1.2;letter-spacing:-.02em;}
+.rules-head span{font-family:var(--cond);font-size:21px;font-weight:700;letter-spacing:.13em;color:var(--muted);}
+.rules-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 28px;}
+.rule{display:grid;grid-template-columns:42px 1fr;gap:10px;padding:15px 0 16px;border-bottom:1px solid var(--line);}
+.rule:nth-last-child(-n+2){border-bottom:0;padding-bottom:4px;}
+.rule .no{font-family:var(--cond);font-weight:700;font-size:24px;color:var(--red);line-height:1.45;letter-spacing:.02em;}
+.rule p{margin:0;font-size:22px;line-height:1.62;color:var(--ink-soft);}
+.rule b{display:block;font-size:25px;font-weight:900;line-height:1.45;color:var(--ink);letter-spacing:-.005em;}
+
+/* ===== web reading helpers ===== */
+html,body{background:#F2EDE4;}
+@media (min-width:1120px){
+  html,body{background:#D8D0C2 !important;}
+  body{padding:0;}
+  .poster{box-shadow:0 26px 80px rgba(16,35,29,.18), 0 0 0 1px rgba(16,35,29,.06);}
+}
+.wb-zoom{position:fixed;right:16px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:9999;display:none;align-items:center;background:rgba(16,35,29,.95);color:#FFF8EC;border:1.5px solid rgba(255,248,236,.36);border-radius:999px;box-shadow:0 12px 34px rgba(0,0,0,.3);overflow:hidden;font-family:var(--sans);-webkit-user-select:none;user-select:none;}
+.wb-zoom.show{display:flex;}
+.wb-zoom button{appearance:none;-webkit-appearance:none;border:0;background:transparent;color:inherit;font-family:inherit;font-weight:800;height:104px;padding:0 28px;font-size:34px;line-height:1;cursor:pointer;white-space:nowrap;touch-action:manipulation;-webkit-tap-highlight-color:transparent;}
+.wb-zoom .wz-minus,.wb-zoom .wz-plus{font-size:50px;font-weight:500;padding:0 30px;}
+.wb-zoom .wz-plus{color:#FF9249;}
+.wb-zoom .wz-minus:disabled,.wb-zoom .wz-plus:disabled{opacity:.34;}
+.wb-zoom .wz-val{display:inline-flex;align-items:center;justify-content:center;min-width:106px;height:104px;font-family:var(--cond);font-size:32px;font-weight:700;letter-spacing:.02em;color:rgba(255,248,236,.92);border-left:1px solid rgba(255,248,236,.22);}
+.wb-zoom .wz-plus,.wb-zoom .wz-fit{border-left:1px solid rgba(255,248,236,.22);}
+.wb-zoom .wz-fit{color:#FF9249;font-size:33px;padding:0 27px;}
+
+</style>
+</head>
+<body>
+<div class="poster" id="script">
+  <header class="masthead">
+    <a class="mh-home" href="index.html" title="返回目录"><span class="mh-left"><span class="mh-dot"></span><span>两广海南战区 · 60人团队风采</span></span></a>
+    <div class="mh-right">03 / 03 · SCRIPT</div>
+  </header>
+
+  <section class="s3-hero">
+    <div class="eyebrow" style="display:flex;align-items:center;flex-wrap:wrap;gap:11px;font-size:24px;font-weight:700;letter-spacing:.06em;color:var(--ink-soft);">
+      <span style="width:9px;height:9px;border-radius:50%;background:var(--red);display:inline-block;"></span>
+      <span>03 / 台词本</span>
+      <span style="display:inline-block;width:34px;height:1.5px;background:var(--line-strong);"></span>
+      <span style="font-family:var(--cond);letter-spacing:.14em;color:var(--muted);">WORD FOR WORD · 20:00</span>
+    </div>
+    <h1 class="s3-title">每一句，<br>都踩在<span class="hl">鼓点</span>上。</h1>
+    <p class="s3-dek"><b>开场 · 三队 · 10人接力 · LEADER · 再扬</b>，领诵与全员和逐字标注；含接力誓词 <b>2:00 执行版</b>与终场 <b>30 秒</b>收束。</p>
+    <div class="chip-row">
+      <div class="chip"><b>00:00</b><span>开场 · 1′00″</span></div>
+      <div class="chip"><b>00:30</b><span>三队 · 15′00″</span></div>
+      <div class="chip"><b>15:30</b><span>接力 · 2′00″</span></div>
+      <div class="chip"><b>17:30</b><span>LEADER · 2′00″</span></div>
+      <div class="chip"><b>19:30</b><span>再扬 · 30″</span></div>
+    </div>
+  </section>
+
+  <!-- ================= 01 开场 ================= -->
+  <div class="section-head">
+    <div class="sh-left"><span class="sh-no">01</span><span class="sh-title">开场先扬</span></div>
+    <div class="sh-en">OPENING · 00:00–01:00</div>
+  </div>
+  <section class="open-block">
+    <div class="ob-top"><span class="ob-time">00:00–01:00 · 1′00″</span><span class="ob-tag">5名旗手 + 3队领队冲台｜全员60人齐喊</span></div>
+    <div class="ob-label">全员 · 三地口号</div>
+    <div class="ob-lines">
+      <p class="ob-line"><span class="tg">山</span>是广西的山——像赫双妥，<br>是我们业务的基石；</p>
+      <p class="ob-line"><span class="to">海</span>是海南的海——像伊赫莱，<br>我们迈出征途奔赴大海；</p>
+      <p class="ob-line"><span class="ty">Young</span>是广东Young——像伊赫达，<br>我们无畏无惧，<em>未来无Young！</em></p>
+    </div>
+    <div class="ob-foot"><b>动作｜</b>0:00 冲台 · 0:20 开声 · 0:30 山队鼓点叠化入位 · 0:50 收句归位。三句一气呵成，最后“未来无Young”上扬收，不拖尾。</div>
+  </section>
+
+  <!-- ================= 02 三队核心台词 ================= -->
+  <div class="section-head">
+    <div class="sh-left"><span class="sh-no">02</span><span class="sh-title">三队核心台词</span></div>
+    <div class="sh-en">THREE TEAMS · 00:30–15:30</div>
+  </div>
+  <p class="script-intro"><b>领</b>＝队领队领诵；<b>全</b>＝本队15人全员和。每队5:00：0:00 起势 → 0:40 展演 → 3:30 点亮并完成领诵 → 4:30 定格交接。</p>
+
+  <article class="script-team green">
+    <div class="st-wm">山</div>
+    <div class="st-head">
+      <div>
+        <div class="st-kicker">00:30–05:30 · 5′00″</div>
+        <h3>山队 · 桂林</h3>
+        <div class="st-sub">赫双妥 · 业务基石</div>
+      </div>
+      <div class="st-code">HER2+</div>
+    </div>
+    <div class="st-lines">
+      <div class="sl"><i class="spk lead">领</i><p>山歌起，手鼓擂，双靶合璧固基石；</p></div>
+      <div class="sl"><i class="spk lead">领</i><p>赫双妥，稳如山——</p></div>
+      <div class="sl all-line"><i class="spk all">全</i><p>HER2+全程护平安！</p></div>
+      <div class="sl all-line"><i class="spk all">全</i><p>业务基石，稳如山！</p></div>
+    </div>
+    <div class="st-note"><b>舞台提示</b>手鼓定住节奏，“固基石”落重音；“稳如山”全队跺脚一次，手鼓收在鼓心。末句定格，听海浪前奏交接。</div>
+  </article>
+
+  <article class="script-team orange">
+    <div class="st-wm">海</div>
+    <div class="st-head">
+      <div>
+        <div class="st-kicker">05:30–10:30 · 5′00″</div>
+        <h3>海队 · 海南</h3>
+        <div class="st-sub">伊赫莱 · 征途大海</div>
+      </div>
+      <div class="st-code">HR+</div>
+    </div>
+    <div class="st-lines">
+      <div class="sl"><i class="spk lead">领</i><p>共同舞，千重浪，精准破局万里航；</p></div>
+      <div class="sl"><i class="spk lead">领</i><p>伊赫莱，打突变——</p></div>
+      <div class="sl all-line"><i class="spk all">全</i><p>HR+耐药不设防！</p></div>
+      <div class="sl all-line"><i class="spk all">全</i><p>征途大海，破浪行！</p></div>
+    </div>
+    <div class="st-note"><b>舞台提示</b>竹竿先响、海浪绸后起，“万里航”拉长；“破浪行”身体前压、手臂上扬。末句定格，听醒狮鼓点交接。</div>
+  </article>
+
+  <article class="script-team red">
+    <div class="st-wm">羊</div>
+    <div class="st-head">
+      <div>
+        <div class="st-kicker">10:30–15:30 · 5′00″</div>
+        <h3>Young队 · 广东</h3>
+        <div class="st-sub">伊赫达 · 未来无Young</div>
+      </div>
+      <div class="st-code">YOUNG</div>
+    </div>
+    <div class="st-lines">
+      <div class="sl"><i class="spk lead">领</i><p>醒狮跃，采青来，轻装逐梦向未来；</p></div>
+      <div class="sl"><i class="spk lead">领</i><p>伊赫达，轻装行——</p></div>
+      <div class="sl all-line"><i class="spk all">全</i><p>山海无Young更精彩！</p></div>
+      <div class="sl all-line"><i class="spk all">全</i><p>未来无Young，轻装行！</p></div>
+    </div>
+    <div class="st-note"><b>舞台提示</b>醒狮立起、采青亮相，“向未来”轻快上扬；“轻装行”收得干净，不拖尾。末句定格，听接力鼓点交接。</div>
+  </article>
+
+  <!-- ================= 03 接力誓词 ================= -->
+  <div class="section-head">
+    <div class="sh-left"><span class="sh-no">03</span><span class="sh-title">接力誓词</span></div>
+    <div class="sh-en">RELAY · 15:30–17:30 · 2′00″</div>
+  </div>
+  <p class="script-intro"><b>10人一字排开，每人一步一句，句间一记鼓。</b>按 20:00 总时长执行 2:00 版：R1–R9 各 10 秒，R10 与十人齐 10 秒，全员齐誓 20 秒。</p>
+  <div class="relay-timing">
+    <div class="rt-item"><b>0:00–1:30</b><span>R1–R9 · 每句 10 秒</span></div>
+    <div class="rt-item"><b>1:30–1:40</b><span>R10 + 十人齐</span></div>
+    <div class="rt-item"><b>1:40–2:00</b><span>全员60人齐誓 · 20 秒</span></div>
+  </div>
+  <div class="relay-board">
+    <div class="relay-row"><span class="rr-no">R1</span><span class="rr-role">广西地区</span><p>山为基：赫双妥双靶合璧，守住HER2+全程基本盘。</p></div>
+    <div class="relay-row"><span class="rr-no">R2</span><span class="rr-role">海南地区</span><p>海为途：伊赫莱精准破局，闯过HR+耐药暗礁。</p></div>
+    <div class="relay-row"><span class="rr-no">R3</span><span class="rr-role">广东地区</span><p>Young为来：伊赫达轻装前行，让患者更快回归生活。</p></div>
+    <div class="relay-row"><span class="rr-no">R4</span><span class="rr-role">医学</span><p>桂林手鼓，擂响质量第一的承诺。</p></div>
+    <div class="relay-row"><span class="rr-no">R5</span><span class="rr-role">助理</span><p>海南共舞，跳出三地协同的节奏。</p></div>
+    <div class="relay-row"><span class="rr-no">R6</span><span class="rr-role">市场</span><p>广东醒狮，采下健康中国的青。</p></div>
+    <div class="relay-row"><span class="rr-no">R7</span><span class="rr-role">医学</span><p>三地一条链：研发、原料、临床，环环相扣。</p></div>
+    <div class="relay-row"><span class="rr-no">R8</span><span class="rr-role">助理</span><p>三队一条心：合规、质量、患者，事事为先。</p></div>
+    <div class="relay-row"><span class="rr-no">R9</span><span class="rr-role">市场</span><p>管理一条令：资源向一线，决策向患者。</p></div>
+    <div class="relay-row r10"><span class="rr-no">R10</span><span class="rr-role">领誓人</span><p>十人一接力——</p></div>
+    <div class="ten-unison"><span class="tu-label">十人齐</span><p>山为基！　海为途！　Young未来！</p></div>
+  </div>
+  <div class="relay-final">
+    <div class="rf-top"><span class="rf-time">17:10–17:30 · 20″</span><span class="rf-who">全员60人 · 接誓</span></div>
+    <p>山海无Young，精准有光；<br>三产品同心，一个答案——</p>
+    <div class="rf-big">让患者有光！</div>
+  </div>
+  <div class="note-box" style="margin-top:14px;">
+    <p><b>口径说明｜</b>原稿标题写“3分钟”，流程表为 2 分钟；为保证 20:00 总时长不超，本表按 2:00 执行（每句 10 秒、齐誓 20 秒）。若要 3:00 版，必须从三队各减 20 秒或把 LEADER 压至 1:00，三选一。</p>
+  </div>
+
+  <!-- ================= 04 LEADER ================= -->
+  <div class="section-head">
+    <div class="sh-left"><span class="sh-no">04</span><span class="sh-title">LEADER 业务宣读</span></div>
+    <div class="sh-en">LEADER · 17:30–19:30 · 2′00″</div>
+  </div>
+  <section class="leader-script">
+    <div class="ls-top">
+      <div class="ls-who"><span class="ls-badge">L</span><span>大区 LEADER · 业务宣读</span></div>
+      <div class="ls-meta">2′00″ · 约 285 字 · 语速 170–180 字/分</div>
+    </div>
+    <div class="ls-body">
+      <p class="ls-open">全体同仁：山海无Young，<br>是我们对HR+/HER2+的作战图。</p>
+      <p><span class="hi g">山</span>，是业务基石——桂林手鼓擂响，赫双妥双靶合璧、皮下合一，守住HER2+全程治疗的基本盘。</p>
+      <p><span class="hi o">海</span>，是征途大海——海南共同舞起，伊赫莱精准打突变、破耐药，打开HR+精准治疗的新航道。</p>
+      <p><span class="hi y">Young</span>，是未来无Young——广东醒狮跃起，伊赫达轻装前行，让患者更快回归生活，让治疗更有温度。</p>
+      <p>山、海、Young，三地一条链；赫双妥、伊赫莱、伊赫达，三产品一条心。我们要做的只有三件事：<strong class="warm">把基石筑得更牢，把大海闯得更宽，把未来做得更Young！</strong></p>
+      <p>以患者为中心，以质量为零缺陷，以合规为底线。全员就位——<strong>山海无Young，精准有光！</strong></p>
+    </div>
+    <div class="ls-end"><span>段间停半拍；“三个更”逐句加力；最后一句放慢、落稳。</span><b>19:30 接 05 · 起领呼</b></div>
+  </section>
+
+  <!-- ================= 05 再扬 ================= -->
+  <div class="section-head">
+    <div class="sh-left"><span class="sh-no">05</span><span class="sh-title">再扬 · 合拢定格</span></div>
+    <div class="sh-en">FINALE · 19:30–20:00 · 0′30″</div>
+  </div>
+  <section class="finale bleed">
+    <div class="fin-top"><span class="fin-time">19:30–20:00 · 30″</span><span class="fin-who">全员60人合拢｜LEADER 领呼 · 全员和</span></div>
+
+    <div class="call-row">
+      <div class="call-part"><span class="cp-label lead">LEADER 领</span><p>山为基！</p></div>
+      <div class="resp-part"><span class="cp-label all">全员 和</span><p>赫双妥稳如山！</p></div>
+    </div>
+    <div class="call-row">
+      <div class="call-part"><span class="cp-label lead">LEADER 领</span><p>海为途！</p></div>
+      <div class="resp-part"><span class="cp-label all">全员 和</span><p>伊赫莱破浪行！</p></div>
+    </div>
+    <div class="call-row">
+      <div class="call-part"><span class="cp-label lead">LEADER 领</span><p>Young为来！</p></div>
+      <div class="resp-part"><span class="cp-label all">全员 和</span><p>伊赫达轻装进！</p></div>
+    </div>
+
+    <div class="fin-unison">
+      <div class="fu-label">全员齐 · 第一句</div>
+      <p class="fu-main">山海无Young，精准有光！</p>
+      <div class="fu-label" style="margin-top:18px;">全员齐 · 第二句</div>
+      <p class="fu-sub">粤桂琼同心，三产品同行；<br><span class="lat">HR+/HER2+</span>，一个答案——</p>
+      <div class="light-band">
+        <div class="lb-small">全员齐 · 收束</div>
+        <div class="lb-big">让患者有光！</div>
+      </div>
+    </div>
+
+    <div class="fin-foot"><span><b>19:57</b> 定格 3 秒 · 目视前方 · 不动</span><span><b>20:00</b> 音乐收尾 → 合影缓冲</span></div>
+  </section>
+
+  <!-- ================= 附：发声总则 ================= -->
+  <div class="rules-head"><h3>附 · 发声总则</h3><span>DELIVERY NOTES · 4 RULES</span></div>
+  <div class="rules-grid">
+    <div class="rule"><div class="no">01</div><p><b>领在前半拍起，全在后半拍落</b>每句尾字齐收；不抢拍、不拖尾，句尾不喊破音。</p></div>
+    <div class="rule"><div class="no">02</div><p><b>三种力量，三种收法</b>“稳如山”短促下压；“破浪行”上扬拉开；“轻装行”轻收不拖。</p></div>
+    <div class="rule"><div class="no">03</div><p><b>“全”默认60人</b>三队领队抬手起头，看 E1 手势收口；领队声音要压住全队，不抢拍。</p></div>
+    <div class="rule"><div class="no">04</div><p><b>最后一句，逐字放慢</b>“让患者有光”拉长收束；定格 3 秒，等 20:00 音乐收尾才动。</p></div>
+  </div>
+
+  <footer class="series-footer">
+    <div>
+      <div class="sf-brand">山海无YOUNG</div>
+      <div class="sf-sub">粤桂琼同心 · HR+/HER2+ 一个答案</div>
+    </div>
+    <div class="sf-nav"><a href="program.html">01 节目单</a><a href="execution.html">02 执行表</a><a href="script.html" class="active">03 台词本</a></div>
+  </footer>
+</div>
+
+<div class="wb-zoom" id="wbZoom" role="group" aria-label="阅读缩放">
+  <button type="button" class="wz-minus" aria-label="缩小" disabled>−</button>
+  <span class="wz-val" aria-live="polite">100%</span>
+  <button type="button" class="wz-plus" aria-label="放大">＋</button>
+  <button type="button" class="wz-fit" aria-label="适应屏幕">适应</button>
+</div>
+<script>
+(function(){
+  var poster=document.querySelector('.poster'), dock=document.getElementById('wbZoom');
+  if(!poster||!dock) return;
+  var ua=navigator.userAgent||'';
+  var touch=('ontouchstart' in window)||(navigator.maxTouchPoints||0)>0||/Android|iPhone|iPad|iPod|HarmonyOS/i.test(ua);
+  var small=Math.min(window.screen.width||9999, window.screen.height||9999)<1100;
+  if(!(touch&&small)) return;
+  dock.classList.add('show');
+  var z=1,min=1,max=2.2,step=0.3;
+  var val=dock.querySelector('.wz-val'), minus=dock.querySelector('.wz-minus'), plus=dock.querySelector('.wz-plus'), fit=dock.querySelector('.wz-fit');
+  function apply(){
+    poster.style.zoom=z;
+    val.textContent=Math.round(z*100)+'%';
+    minus.disabled=z<=min+0.001;
+    plus.disabled=z>=max-0.001;
+  }
+  plus.addEventListener('click',function(){ z=Math.min(max,+(z+step).toFixed(2)); apply(); });
+  minus.addEventListener('click',function(){ z=Math.max(min,+(z-step).toFixed(2)); apply(); });
+  fit.addEventListener('click',function(){ z=1; apply(); window.scrollTo(0,0); });
+  apply();
+})();
+</script>
+
+</body>
+</html>

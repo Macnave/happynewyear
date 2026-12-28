@@ -1,0 +1,664 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1080, viewport-fit=cover">
+<meta name="theme-color" content="#10231D">
+<title>分工物料执行表｜山海无YOUNG</title>
+<meta name="description" content="山海无YOUNG分工物料执行表：60人组织架构、20:00执行Cue表、18项物料与2000元预算。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2310231D'/%3E%3Cpath d='M8 46 L23 23 L32 34 L42 17 L56 46 Z' fill='%23FF6B1A'/%3E%3Ccircle cx='46' cy='17' r='6' fill='%23FFF8EC'/%3E%3C/svg%3E">
+<style>
+:root{
+  --paper:#F2EDE4;
+  --paper-deep:#E8E0D2;
+  --ink:#10231D;
+  --ink-soft:#33443C;
+  --muted:#766F62;
+  --line:rgba(16,35,29,.17);
+  --line-strong:rgba(16,35,29,.42);
+  --green:#0E3B32;
+  --green-soft:#2F6B5A;
+  --orange:#FF6B1A;
+  --orange-deep:#E85504;
+  --red:#C8102E;
+  --cream:#FFF8EC;
+  --cream-72:rgba(255,248,236,.74);
+  --sans:"Noto Sans SC","Source Han Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+  --serif:"Noto Serif SC","Source Han Serif SC","Songti SC","STSong","SimSun",serif;
+  --cond:"Arial Narrow","DIN Condensed","Arial",sans-serif;
+}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;background:#F2EDE4;}
+body{font-family:var(--sans);color:var(--ink);-webkit-font-smoothing:antialiased;text-rendering:geometricPrecision;}
+.poster{width:1080px;margin:0 auto;background:var(--paper);position:relative;overflow:hidden;padding:0 64px 58px;}
+.poster::after{content:"";position:absolute;inset:0;z-index:99;pointer-events:none;opacity:.045;mix-blend-mode:multiply;
+background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.7'/%3E%3C/svg%3E");}
+.bleed{margin-left:-64px;margin-right:-64px;}
+
+/* masthead */
+.masthead{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:38px 0 20px;border-bottom:2px solid var(--ink);}
+.mh-left{display:flex;align-items:center;gap:14px;font-size:25px;font-weight:700;letter-spacing:.03em;}
+.mh-dot{display:inline-block;width:13px;height:13px;border-radius:50%;background:var(--red);flex:0 0 auto;}
+.mh-right{font-family:var(--cond);font-weight:700;font-size:25px;letter-spacing:.11em;white-space:nowrap;}
+.mh-right b{color:var(--red);}
+
+/* series footer */
+.series-footer{margin-top:66px;padding-top:28px;border-top:2px solid var(--ink);display:flex;justify-content:space-between;align-items:flex-end;gap:24px;}
+.sf-brand{font-family:var(--serif);font-weight:900;font-size:34px;line-height:1.15;letter-spacing:-.02em;}
+.sf-sub{font-size:21px;line-height:1.5;color:var(--muted);margin-top:7px;letter-spacing:.02em;}
+.sf-nav{display:flex;gap:8px;flex:0 0 auto;}
+.sf-nav a,.sf-nav span{display:inline-flex;align-items:center;height:42px;padding:0 15px;border-radius:999px;border:1.5px solid var(--line-strong);font-size:21px;font-weight:600;white-space:nowrap;text-decoration:none;color:inherit;}
+.sf-nav a.active,.sf-nav span.active{background:var(--ink);border-color:var(--ink);color:var(--cream);}
+.sf-nav a:hover{background:rgba(16,35,29,.08);}
+.sf-nav a.active:hover{background:var(--ink);}
+.mh-home{display:inline-flex;align-items:center;gap:14px;text-decoration:none;color:inherit;}
+
+/* generic section head */
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;padding-top:64px;margin-bottom:30px;}
+.sh-left{display:flex;align-items:baseline;gap:18px;}
+.sh-no{font-family:var(--cond);font-weight:700;font-size:27px;letter-spacing:.08em;color:var(--red);}
+.sh-title{font-family:var(--serif);font-weight:900;font-size:60px;line-height:1.05;letter-spacing:-.03em;}
+.sh-en{font-family:var(--cond);font-weight:700;font-size:24px;letter-spacing:.15em;color:var(--muted);white-space:nowrap;padding-bottom:8px;}
+.rule{border:0;border-top:1.5px solid var(--line);margin:0;}
+.lead{font-size:34px;line-height:1.75;}
+.note-box{background:rgba(16,35,29,.055);border-left:5px solid var(--ink);padding:22px 26px 22px 28px;font-size:25px;line-height:1.68;color:var(--ink-soft);}
+.note-box b{color:var(--ink);font-weight:800;}
+.note-box p{margin:0;}
+.note-box p+p{margin-top:7px;}
+.label{font-family:var(--cond);font-weight:700;font-size:22px;letter-spacing:.13em;text-transform:uppercase;}
+.num{font-family:var(--cond);font-weight:700;font-variant-numeric:tabular-nums;}
+
+/* ---------- HERO ---------- */
+.p2-hero{padding-top:44px;}
+.eyebrow{display:flex;align-items:center;flex-wrap:wrap;gap:11px;font-size:24px;font-weight:700;letter-spacing:.06em;color:var(--ink-soft);}
+.eyebrow .dot{width:9px;height:9px;border-radius:50%;background:var(--orange);}
+.eyebrow .bar{display:inline-block;width:34px;height:1.5px;background:var(--line-strong);}
+.eyebrow .en{font-family:var(--cond);letter-spacing:.14em;color:var(--muted);}
+.p2-title{margin:23px 0 0;font-family:var(--serif);font-weight:900;font-size:86px;line-height:1.18;letter-spacing:-.045em;}
+.p2-title .hl{color:var(--orange);}
+.p2-title .red-dot{color:var(--red);}
+.p2-dek{margin:22px 0 0;max-width:900px;font-size:33px;line-height:1.72;color:var(--ink-soft);}
+.p2-dek b{color:var(--ink);font-weight:900;border-bottom:3px solid var(--orange);padding-bottom:1px;}
+.p2-dek .last{color:var(--red);font-weight:800;}
+
+/* ---------- STATS ---------- */
+.p2-stats{display:grid;grid-template-columns:repeat(4,1fr);background:var(--ink);color:var(--cream);padding:30px 64px 28px;margin-top:38px;}
+.p2-stats .stat{padding:0 22px;border-right:1px solid rgba(255,248,236,.2);}
+.p2-stats .stat:first-child{padding-left:0;}
+.p2-stats .stat:last-child{border-right:0;padding-right:0;}
+.stat-top{display:flex;align-items:center;gap:9px;font-family:var(--cond);font-weight:700;font-size:19px;letter-spacing:.15em;color:rgba(255,248,236,.58);}
+.stat-top i{width:19px;height:4px;display:inline-block;border-radius:2px;}
+.st1 .stat-top i{background:#9AD8C4;} .st2 .stat-top i{background:var(--orange);} .st3 .stat-top i{background:#FF8693;} .st4 .stat-top i{background:var(--cream);}
+.stat-main{display:flex;align-items:baseline;gap:4px;margin-top:7px;}
+.stat-main b{font-family:var(--serif);font-weight:900;font-size:70px;line-height:.98;letter-spacing:-.03em;}
+.st1 .stat-main b{color:#9AD8C4;} .st2 .stat-main b{color:var(--orange);} .st3 .stat-main b{color:#FF8693;} .st4 .stat-main b{color:var(--cream);font-size:58px;}
+.stat-main span{font-size:23px;font-weight:700;color:rgba(255,248,236,.78);}
+.stat-label{margin-top:5px;font-size:22px;font-weight:500;line-height:1.4;color:rgba(255,248,236,.86);white-space:nowrap;}
+
+/* ---------- ORG ---------- */
+.org-eq{display:grid;grid-template-columns:1fr 38px 1.58fr 38px 1.28fr;align-items:stretch;}
+.eq-box{background:rgba(16,35,29,.062);padding:18px 16px;display:flex;align-items:center;gap:9px;}
+.eq-box b{font-family:var(--serif);font-weight:900;font-size:54px;line-height:1;letter-spacing:-.03em;}
+.eq-box .eq-t{font-size:25px;font-weight:900;line-height:1.28;white-space:nowrap;}
+.eq-box small{display:block;font-size:19px;font-weight:500;color:var(--ink-soft);line-height:1.42;margin-top:3px;}
+.eq-op{display:flex;align-items:center;justify-content:center;font-family:var(--cond);font-size:42px;font-weight:700;color:var(--muted);}
+.leader-card{margin-top:14px;background:var(--ink);color:var(--cream);display:grid;grid-template-columns:74px 1fr auto;gap:20px;align-items:center;padding:22px 24px;}
+.leader-badge{width:68px;height:68px;border:2px solid rgba(255,248,236,.55);display:flex;align-items:center;justify-content:center;font-family:var(--cond);font-weight:700;font-size:41px;color:var(--orange);}
+.leader-main .role{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px 12px;font-size:31px;font-weight:900;line-height:1.3;}
+.leader-main .role span{font-size:21px;font-weight:600;color:var(--cream-72);letter-spacing:.04em;}
+.leader-main p{margin:5px 0 0;font-size:23px;line-height:1.55;color:var(--cream-72);}
+.leader-cue{font-size:20px;line-height:1.6;text-align:right;color:var(--cream-72);border-left:1px solid rgba(255,248,236,.22);padding-left:20px;white-space:nowrap;}
+.leader-cue b{font-family:var(--cond);color:var(--orange);font-size:22px;letter-spacing:.05em;}
+
+.duty-grid{display:grid;grid-template-columns:1.44fr 1fr;gap:14px;margin-top:14px;align-items:stretch;}
+.duty-panel{background:rgba(16,35,29,.055);padding:22px 22px 18px;display:flex;flex-direction:column;}
+.dp-kicker{font-family:var(--cond);font-weight:700;font-size:20px;letter-spacing:.14em;color:var(--muted);}
+.dp-head h3{margin:3px 0 0;font-family:var(--serif);font-weight:900;font-size:38px;line-height:1.28;letter-spacing:-.02em;}
+.dp-head p{margin:5px 0 0;font-size:21px;line-height:1.5;color:var(--muted);}
+.relay-list{margin-top:14px;display:flex;flex-direction:column;}
+.relay-item{display:grid;grid-template-columns:46px 102px 1fr;gap:7px;align-items:center;padding:8px 0;border-top:1px solid var(--line);}
+.relay-item b{font-family:var(--cond);font-size:24px;font-weight:700;color:var(--ink);letter-spacing:.03em;}
+.relay-item strong{font-size:22px;font-weight:800;line-height:1.3;white-space:nowrap;}
+.relay-item span{font-size:20.5px;line-height:1.42;color:var(--ink-soft);}
+.dp-foot{margin-top:auto;padding-top:12px;font-size:19px;line-height:1.45;color:var(--muted);border-top:1.5px solid var(--line-strong);}
+.exec-list{margin-top:14px;display:flex;flex-direction:column;}
+.exec-item{display:grid;grid-template-columns:43px 1fr;gap:7px;padding:11px 0;border-top:1px solid var(--line);}
+.exec-item i{font-style:normal;font-family:var(--cond);font-weight:700;font-size:25px;line-height:1.25;color:var(--orange-deep);}
+.exec-item strong{display:block;font-size:23px;font-weight:900;line-height:1.32;}
+.exec-item span{display:block;margin-top:2px;font-size:20px;line-height:1.5;color:var(--ink-soft);}
+
+.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px;}
+.team-card{padding:20px 19px 18px;display:flex;flex-direction:column;position:relative;overflow:hidden;min-height:352px;}
+.team-card.green{background:var(--green);color:var(--cream);}
+.team-card.orange{background:var(--orange);color:#18211B;}
+.team-card.red{background:var(--red);color:var(--cream);}
+.tc-kicker{font-family:var(--cond);font-size:19px;font-weight:700;letter-spacing:.13em;opacity:.72;}
+.tc-head{display:flex;justify-content:space-between;align-items:flex-start;gap:6px;}
+.tc-head h3{margin:3px 0 0;font-family:var(--serif);font-weight:900;font-size:36px;line-height:1.25;letter-spacing:-.015em;white-space:nowrap;}
+.tc-total{display:flex;align-items:baseline;gap:2px;flex:0 0 auto;}
+.tc-total b{font-family:var(--serif);font-weight:900;font-size:54px;line-height:1;}
+.tc-total span{font-size:20px;font-weight:700;opacity:.85;}
+.tc-product{margin-top:4px;font-size:21px;font-weight:800;line-height:1.45;opacity:.9;letter-spacing:.01em;}
+.tc-roles{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:14px;}
+.tc-role{background:rgba(255,248,236,.12);padding:8px 9px 9px;min-height:67px;display:flex;flex-direction:column;justify-content:center;}
+.team-card.orange .tc-role{background:rgba(16,35,29,.1);}
+.tc-role b{font-family:var(--serif);font-weight:900;font-size:29px;line-height:1;}
+.tc-role span{display:block;font-size:20px;font-weight:700;line-height:1.35;margin-top:4px;white-space:nowrap;}
+.tc-note{margin:13px 0 0;font-size:20px;line-height:1.55;font-weight:500;opacity:.88;}
+.tc-foot{margin-top:auto;padding-top:11px;border-top:1.5px solid currentColor;font-size:20px;font-weight:700;line-height:1.45;opacity:.9;}
+
+/* ---------- CUE TABLE ---------- */
+.cue-table{border-top:2.5px solid var(--ink);}
+.ct-head,.ct-row{display:grid;grid-template-columns:146px 1fr 296px;}
+.ct-head{background:var(--ink);color:var(--cream);font-size:21px;font-weight:700;letter-spacing:.07em;}
+.ct-head>div{padding:12px 14px;border-right:1px solid rgba(255,248,236,.16);}
+.ct-head>div:first-child{padding-left:14px;}
+.ct-head>div:last-child{border-right:0;}
+.ct-row{border-bottom:1.5px solid var(--line);align-items:stretch;}
+.ct-row>div{padding:19px 14px 20px 0;}
+.ct-row .ct-time{padding-left:0;padding-right:10px;}
+.ct-row .ct-main{padding-right:18px;}
+.ct-row .ct-side{padding:19px 0 19px 17px;border-left:1px solid var(--line);}
+.ct-time b{display:block;font-family:var(--cond);font-weight:700;font-size:34px;line-height:1;letter-spacing:.01em;}
+.ct-time span{display:block;font-family:var(--cond);font-weight:700;font-size:24px;line-height:1.1;color:var(--muted);margin-top:4px;}
+.ct-time em{display:inline-block;font-style:normal;font-size:19px;line-height:1.25;font-weight:700;border:1.5px solid var(--line-strong);border-radius:999px;padding:3px 9px 2px;margin-top:9px;white-space:nowrap;}
+.ct-title{display:flex;align-items:center;flex-wrap:wrap;gap:7px 9px;}
+.ct-title h3{margin:0;font-size:30px;font-weight:900;line-height:1.34;letter-spacing:-.015em;}
+.ct-tag{display:inline-flex;align-items:center;height:27px;padding:0 8px;border-radius:3px;font-size:19px;font-weight:700;letter-spacing:.04em;line-height:1;white-space:nowrap;background:var(--ink);color:var(--cream);}
+.ct-tag.green{background:var(--green);} .ct-tag.orange{background:var(--orange);color:#18211B;} .ct-tag.red{background:var(--red);} .ct-tag.soft{background:rgba(16,35,29,.1);color:var(--ink);}
+.ct-desc{margin:6px 0 0;font-size:25px;line-height:1.58;color:var(--ink-soft);}
+.ct-desc b{color:var(--ink);font-weight:800;}
+.xc{display:flex;gap:6px;align-items:flex-start;font-size:20px;line-height:1.48;color:var(--ink-soft);}
+.xc+.xc{margin-top:5px;}
+.xc em{flex:0 0 auto;display:inline-block;width:43px;font-style:normal;font-size:17px;font-weight:900;letter-spacing:.04em;color:var(--ink);line-height:1.65;}
+.xc b{font-weight:800;color:var(--ink);}
+.xc .cue-t{font-family:var(--cond);font-weight:700;font-size:22px;letter-spacing:.01em;}
+.ct-row.buffer{background:rgba(16,35,29,.058);margin:0 -64px;padding:0 64px;border-bottom:2.5px solid var(--ink);}
+.ct-row.buffer>div{padding-top:17px;padding-bottom:17px;}
+.ct-row.buffer .ct-title h3{font-size:28px;}
+
+/* ---------- BUDGET ---------- */
+.budget-hero{border-top:2.5px solid var(--ink);border-bottom:1.5px solid var(--line-strong);padding:24px 0 26px;display:grid;grid-template-columns:322px 1fr;gap:36px;align-items:center;}
+.bh-label{font-family:var(--cond);font-weight:700;font-size:21px;letter-spacing:.13em;color:var(--muted);}
+.bh-amount{display:flex;align-items:baseline;gap:5px;margin-top:2px;font-family:var(--serif);font-weight:900;line-height:1;letter-spacing:-.04em;}
+.bh-amount small{font-family:var(--cond);font-size:46px;font-weight:700;letter-spacing:0;color:var(--red);}
+.bh-amount b{font-size:108px;font-weight:900;}
+.bh-note{margin-top:6px;font-size:22px;font-weight:600;color:var(--ink-soft);}
+.bar{display:flex;width:100%;height:28px;background:rgba(16,35,29,.08);overflow:hidden;}
+.bar .sa{width:34.55%;background:var(--green);} .bar .sb{width:60.45%;background:var(--orange);} .bar .sc{width:5%;background:var(--red);}
+.legend{display:grid;grid-template-columns:1.02fr 1.22fr .78fr;gap:10px;margin-top:18px;}
+.leg{display:flex;align-items:flex-start;gap:8px;}
+.leg i{flex:0 0 auto;width:12px;height:12px;margin-top:6px;display:block;}
+.leg .la{background:var(--green);} .leg .lb{background:var(--orange);} .leg .lc{background:var(--red);}
+.leg b{display:block;font-family:var(--cond);font-size:32px;font-weight:700;line-height:1.1;}
+.leg span{display:block;font-size:20px;line-height:1.4;color:var(--muted);margin-top:2px;}
+
+.bb-head{display:flex;justify-content:space-between;align-items:center;background:var(--ink);color:var(--cream);padding:11px 16px;margin-top:28px;}
+.bb-head .l{display:flex;align-items:baseline;gap:12px;}
+.bb-head b{font-size:26px;font-weight:800;letter-spacing:.02em;}
+.bb-head span{font-size:20px;color:var(--cream-72);}
+.bb-head .r{font-family:var(--cond);font-size:28px;font-weight:700;letter-spacing:.04em;color:var(--orange);}
+.bb-head.orange .r{color:var(--cream);}
+table.bt{width:100%;border-collapse:collapse;table-layout:fixed;font-size:24px;}
+.bt th{background:rgba(16,35,29,.07);text-align:left;font-size:19px;font-weight:800;letter-spacing:.06em;padding:8px 10px;color:var(--muted);border-bottom:1.5px solid var(--line-strong);}
+.bt td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:middle;line-height:1.38;}
+.bt td.item{font-weight:800;font-size:24px;white-space:nowrap;}
+.bt td.spec{font-size:21px;color:var(--ink-soft);}
+.bt td.q,.bt td.u,.bt td.s{font-family:var(--cond);font-size:26px;font-weight:700;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;}
+.bt th.q,.bt th.u,.bt th.s{text-align:right;}
+.bt tr.sub td{background:rgba(16,35,29,.045);border-bottom:2px solid var(--ink);font-weight:800;font-size:23px;padding-top:10px;padding-bottom:10px;}
+.bt tr.sub td.s{font-family:var(--cond);font-size:29px;}
+.budget-total{margin-top:18px;background:var(--ink);color:var(--cream);padding:20px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px;}
+.bt-item{display:flex;align-items:baseline;gap:9px;}
+.bt-item span{font-size:22px;font-weight:600;color:var(--cream-72);white-space:nowrap;}
+.bt-item b{font-family:var(--cond);font-weight:700;font-size:43px;line-height:1;letter-spacing:.02em;white-space:nowrap;}
+.bt-op{font-family:var(--cond);font-size:34px;font-weight:700;color:rgba(255,248,236,.5);}
+.bt-item.grand b{color:var(--orange);font-size:55px;}
+.bt-item.grand span{color:var(--cream);font-weight:800;}
+
+.included{margin-top:16px;background:rgba(16,35,29,.055);border-left:5px solid var(--green);padding:18px 22px;font-size:23px;line-height:1.68;color:var(--ink-soft);}
+.included b{color:var(--ink);font-weight:900;}
+
+.advice-head{display:flex;align-items:baseline;justify-content:space-between;margin-top:44px;padding-bottom:12px;border-bottom:2px solid var(--ink);}
+.advice-head h3{margin:0;font-family:var(--serif);font-weight:900;font-size:42px;letter-spacing:-.02em;line-height:1.2;}
+.advice-head span{font-family:var(--cond);font-size:21px;font-weight:700;letter-spacing:.13em;color:var(--muted);}
+.advice-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 30px;margin-top:6px;}
+.advice{display:grid;grid-template-columns:42px 1fr;gap:11px;padding:16px 0 17px;border-bottom:1px solid var(--line);}
+.advice:nth-last-child(-n+2){border-bottom:1.5px solid var(--line-strong);}
+.advice .no{font-family:var(--cond);font-weight:700;font-size:25px;color:var(--red);line-height:1.3;letter-spacing:.02em;}
+.advice b{display:block;font-size:26px;font-weight:900;line-height:1.35;letter-spacing:-.01em;}
+.advice p{margin:4px 0 0;font-size:21px;line-height:1.58;color:var(--ink-soft);}
+
+.tl-head{display:flex;align-items:baseline;justify-content:space-between;margin-top:44px;padding-bottom:12px;border-bottom:2px solid var(--ink);}
+.tl-head h3{margin:0;font-family:var(--serif);font-weight:900;font-size:42px;letter-spacing:-.02em;line-height:1.2;}
+.tl-head span{font-family:var(--cond);font-size:21px;font-weight:700;letter-spacing:.13em;color:var(--muted);}
+.timeline{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:18px;}
+.tl-step{background:rgba(16,35,29,.055);padding:16px 14px 17px;border-top:4px solid var(--ink);display:flex;flex-direction:column;min-height:222px;}
+.tl-step:nth-child(1){border-top-color:var(--green);} .tl-step:nth-child(2){border-top-color:var(--green-soft);} .tl-step:nth-child(3){border-top-color:var(--orange);} .tl-step:nth-child(4){border-top-color:var(--red);} .tl-step:nth-child(5){border-top-color:var(--ink);}
+.tl-step b{font-family:var(--cond);font-weight:700;font-size:38px;line-height:1;letter-spacing:.01em;}
+.tl-step strong{display:block;margin-top:5px;font-size:24px;font-weight:900;line-height:1.35;}
+.tl-step span{display:block;margin-top:8px;font-size:19.5px;line-height:1.55;color:var(--ink-soft);}
+
+.final-check{margin-top:40px;background:var(--ink);color:var(--cream);padding:26px 26px 24px;}
+.fc-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;border-bottom:1px solid rgba(255,248,236,.22);padding-bottom:13px;}
+.fc-head h3{margin:0;font-family:var(--serif);font-weight:900;font-size:38px;letter-spacing:-.01em;line-height:1.25;}
+.fc-head span{font-family:var(--cond);font-size:20px;font-weight:700;letter-spacing:.13em;color:var(--orange);white-space:nowrap;}
+.fc-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 26px;margin-top:16px;}
+.fc-item{display:flex;gap:10px;align-items:flex-start;font-size:22.5px;line-height:1.52;color:rgba(255,248,236,.9);}
+.fc-item i{flex:0 0 auto;width:19px;height:19px;border:2px solid var(--orange);display:inline-block;margin-top:5px;position:relative;}
+.fc-item b{color:var(--cream);font-weight:800;}
+.fc-motto{margin-top:18px;padding-top:14px;border-top:1px solid rgba(255,248,236,.22);text-align:center;font-size:27px;font-weight:800;letter-spacing:.05em;color:var(--cream);}
+.fc-motto em{font-style:normal;color:var(--orange);}
+
+/* ===== web reading helpers ===== */
+html,body{background:#F2EDE4;}
+@media (min-width:1120px){
+  html,body{background:#D8D0C2 !important;}
+  body{padding:0;}
+  .poster{box-shadow:0 26px 80px rgba(16,35,29,.18), 0 0 0 1px rgba(16,35,29,.06);}
+}
+.wb-zoom{position:fixed;right:16px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:9999;display:none;align-items:center;background:rgba(16,35,29,.95);color:#FFF8EC;border:1.5px solid rgba(255,248,236,.36);border-radius:999px;box-shadow:0 12px 34px rgba(0,0,0,.3);overflow:hidden;font-family:var(--sans);-webkit-user-select:none;user-select:none;}
+.wb-zoom.show{display:flex;}
+.wb-zoom button{appearance:none;-webkit-appearance:none;border:0;background:transparent;color:inherit;font-family:inherit;font-weight:800;height:104px;padding:0 28px;font-size:34px;line-height:1;cursor:pointer;white-space:nowrap;touch-action:manipulation;-webkit-tap-highlight-color:transparent;}
+.wb-zoom .wz-minus,.wb-zoom .wz-plus{font-size:50px;font-weight:500;padding:0 30px;}
+.wb-zoom .wz-plus{color:#FF9249;}
+.wb-zoom .wz-minus:disabled,.wb-zoom .wz-plus:disabled{opacity:.34;}
+.wb-zoom .wz-val{display:inline-flex;align-items:center;justify-content:center;min-width:106px;height:104px;font-family:var(--cond);font-size:32px;font-weight:700;letter-spacing:.02em;color:rgba(255,248,236,.92);border-left:1px solid rgba(255,248,236,.22);}
+.wb-zoom .wz-plus,.wb-zoom .wz-fit{border-left:1px solid rgba(255,248,236,.22);}
+.wb-zoom .wz-fit{color:#FF9249;font-size:33px;padding:0 27px;}
+
+</style>
+</head>
+<body>
+<div class="poster" id="execution">
+  <header class="masthead">
+    <a class="mh-home" href="index.html" title="返回目录"><span class="mh-left"><span class="mh-dot"></span><span>两广海南战区 · 60人团队风采</span></span></a>
+    <div class="mh-right">02 / 03 · EXECUTION</div>
+  </header>
+
+  <section class="p2-hero">
+    <div class="eyebrow"><span class="dot"></span><span>02 / 分工物料执行表</span><span class="bar"></span><span class="en">60 PEOPLE · 18 ITEMS · ¥2,000</span></div>
+    <h1 class="p2-title">60个人的<span class="hl">20分钟</span>，<br>一分不差，一环不漏。</h1>
+    <p class="p2-dek">把“山海无Young”拆成<b>人名</b>、<b>台词</b>、<b>道具</b>和<b>秒表</b>：谁来做、何时做、做到什么程度，一张图说完。<span class="last">总预算 ¥2,000 以内。</span></p>
+  </section>
+
+  <section class="p2-stats bleed">
+    <div class="stat st1"><div class="stat-top"><i></i><span>ON STAGE</span></div><div class="stat-main"><b>60</b><span>人</span></div><div class="stat-label">全员上场 · 三队满编</div></div>
+    <div class="stat st2"><div class="stat-top"><i></i><span>COMMAND</span></div><div class="stat-main"><b>15</b><span>人</span></div><div class="stat-label">指挥组 · LEADER + 14</div></div>
+    <div class="stat st3"><div class="stat-top"><i></i><span>ITEMS</span></div><div class="stat-main"><b>18</b><span>项</span></div><div class="stat-label">制作 8 项 + 道具 10 项</div></div>
+    <div class="stat st4"><div class="stat-top"><i></i><span>BUDGET</span></div><div class="stat-main"><b>¥2,000</b></div><div class="stat-label">预算总控 · 不超支</div></div>
+  </section>
+
+  <!-- ================= 01 组织架构 ================= -->
+  <div class="section-head">
+    <div class="sh-left"><span class="sh-no">01</span><span class="sh-title">组织架构</span></div>
+    <div class="sh-en">WHO'S WHO · 60 PEOPLE</div>
+  </div>
+
+  <div class="org-eq">
+    <div class="eq-box"><b>60</b><div><div class="eq-t">全员上场</div><small>一个不少</small></div></div>
+    <div class="eq-op">=</div>
+    <div class="eq-box"><b>15</b><div><div class="eq-t">指挥组</div><small>LEADER 1 + 接力10 + 执行4</small></div></div>
+    <div class="eq-op">+</div>
+    <div class="eq-box"><b>45</b><div><div class="eq-t">三队</div><small>山15 · 海15 · Young15</small></div></div>
+  </div>
+
+  <div class="leader-card">
+    <div class="leader-badge">L</div>
+    <div class="leader-main">
+      <div class="role"><b>大区 LEADER · 1人</b><span>总指挥 / 终场 C 位</span></div>
+      <p>总控全场节奏；17:30–19:30 业务宣读；19:30 起领呼；终场与全员合拢定格。</p>
+    </div>
+    <div class="leader-cue"><b>17:25</b> 侧台候场<br><b>19:30</b> 居中领呼</div>
+  </div>
+
+  <div class="duty-grid">
+    <div class="duty-panel">
+      <div class="dp-head">
+        <div class="dp-kicker">RELAY / 10</div>
+        <h3>接力智囊 · 10人</h3>
+        <p>15:30 一字排开，一步一句，句间一记鼓。</p>
+      </div>
+      <div class="relay-list">
+        <div class="relay-item"><b>R1</b><strong>广西地区</strong><span>山为基：双靶守 HER2+ 基本盘</span></div>
+        <div class="relay-item"><b>R2</b><strong>海南地区</strong><span>海为途：精准破 HR+ 耐药</span></div>
+        <div class="relay-item"><b>R3</b><strong>广东地区</strong><span>Young为来：轻装更快回生活</span></div>
+        <div class="relay-item"><b>R4</b><strong>医学</strong><span>质量第一：桂林手鼓的承诺</span></div>
+        <div class="relay-item"><b>R5</b><strong>助理</strong><span>三地协同：海南共舞的节奏</span></div>
+        <div class="relay-item"><b>R6</b><strong>市场</strong><span>健康中国：广东醒狮采青</span></div>
+        <div class="relay-item"><b>R7</b><strong>医学</strong><span>三地一条链：研发到临床</span></div>
+        <div class="relay-item"><b>R8</b><strong>助理</strong><span>三队一条心：合规·质量·患者</span></div>
+        <div class="relay-item"><b>R9</b><strong>市场</strong><span>一条令：资源一线 · 决策患者</span></div>
+        <div class="relay-item"><b>R10</b><strong>领誓人</strong><span>十人一接力：山 · 海 · Young</span></div>
+      </div>
+      <div class="dp-foot">岗位配比：地区 4（R1–R3、R10）· 市场 2 · 医学 2 · 助理 2；完整台词见《03 台词本》。</div>
+    </div>
+
+    <div class="duty-panel">
+      <div class="dp-head">
+        <div class="dp-kicker">BACKSTAGE / 4</div>
+        <h3>执行智囊 · 4人</h3>
+        <p>幕后四岗：人、声、光、物。</p>
+      </div>
+      <div class="exec-list">
+        <div class="exec-item"><i>E1</i><div><strong>舞台监督</strong><span>Cue表总控、上下场口令、与酒店灯光音响对接、突发处置；对讲机 CH1 主频道。</span></div></div>
+        <div class="exec-item"><i>E2</i><div><strong>音乐影像</strong><span>5段BGM、主KV点亮、提词与摄影对接；U盘+电脑双备份。</span></div></div>
+        <div class="exec-item"><i>E3</i><div><strong>催场候场</strong><span>60人清点；旗手、领队、接力组、LEADER 按点带位；侧台候场区秩序。</span></div></div>
+        <div class="exec-item"><i>E4</i><div><strong>道具物料</strong><span>18项采购/租赁、分装5袋、贴标发放回收；灯牌预制与亮灯测试；预算台账。</span></div></div>
+      </div>
+      <div class="dp-foot">所有 Cue 以 E1 手势 + 口令为准；执行智囊不参加接力，终场归位合拢。</div>
+    </div>
+  </div>
+
+  <div class="team-grid">
+    <article class="team-card green">
+      <div class="tc-kicker">TEAM 01 · 桂林</div>
+      <div class="tc-head"><h3>山队</h3><div class="tc-total"><b>15</b><span>人</span></div></div>
+      <div class="tc-product">赫双妥 · 业务基石</div>
+      <div class="tc-roles">
+        <div class="tc-role"><b>1</b><span>领队 / 领诵</span></div>
+        <div class="tc-role"><b>6</b><span>手鼓</span></div>
+        <div class="tc-role"><b>4</b><span>山歌 / 和声</span></div>
+        <div class="tc-role"><b>4</b><span>旗舞 / 队形</span></div>
+      </div>
+      <p class="tc-note">道具：手鼓×6 · 壮锦头带×15 · 点亮牌①</p>
+      <div class="tc-foot">旗手2：旗舞 / 队形位兼任</div>
+    </article>
+    <article class="team-card orange">
+      <div class="tc-kicker">TEAM 02 · 海南</div>
+      <div class="tc-head"><h3>海队</h3><div class="tc-total"><b>15</b><span>人</span></div></div>
+      <div class="tc-product">伊赫莱 · 征途大海</div>
+      <div class="tc-roles">
+        <div class="tc-role"><b>1</b><span>领队 / 领诵</span></div>
+        <div class="tc-role"><b>4</b><span>竹竿手</span></div>
+        <div class="tc-role"><b>6</b><span>共同舞舞者</span></div>
+        <div class="tc-role"><b>4</b><span>海浪 / 和声</span></div>
+      </div>
+      <p class="tc-note">道具：竹竿×4 · 海浪绸×2 · 海洋丝巾×15 · 点亮牌②</p>
+      <div class="tc-foot">旗手2：海浪 / 和声位兼任</div>
+    </article>
+    <article class="team-card red">
+      <div class="tc-kicker">TEAM 03 · 广东</div>
+      <div class="tc-head"><h3>Young队</h3><div class="tc-total"><b>15</b><span>人</span></div></div>
+      <div class="tc-product">伊赫达 · 未来无Young</div>
+      <div class="tc-roles">
+        <div class="tc-role"><b>1</b><span>领队 / 领诵</span></div>
+        <div class="tc-role"><b>4</b><span>醒狮（2头）</span></div>
+        <div class="tc-role"><b>1</b><span>采青手</span></div>
+        <div class="tc-role"><b>9</b><span>节奏3 + 合唱6</span></div>
+      </div>
+      <p class="tc-note">道具：醒狮×2 · 采青道具 · 红发带×15 · 点亮牌③</p>
+      <div class="tc-foot">旗手1：合唱位兼任</div>
+    </article>
+  </div>
+
+  <div class="note-box" style="margin-top:14px;">
+    <p><b>站位原则｜</b>三队按舞台净宽排 <b>3列×5排</b> 或 <b>5列×3排</b>（二选一，T-1 实测放线）；领队居队首。5旗手由三队兼任（山2 / 海2 / Young1），0:00 随3位领队冲台，0:30 前交旗归队。终场 60 人合拢：LEADER 居中，10位接力智囊前区一字排开，4位执行智囊侧后区，三队 45 人成三块。</p>
+    <p><b>人数口径｜</b>原始“1+15+45=61”与“全员60”冲突。本表按 60 人上场：指挥组 15（LEADER 1 + 接力 10 + 执行 4）+ 三队 45（各 15）。若 LEADER 不占指挥组名额，则执行智囊减 1 或三队减 1 名机动，T-7 前锁定唯一名单。</p>
+  </div>
+
+  <!-- ================= 02 执行表 ================= -->
+  <div class="section-head">
+    <div class="sh-left"><span class="sh-no">02</span><span class="sh-title">20:00 执行表</span></div>
+    <div class="sh-en">RUN OF SHOW · CUE BY CUE</div>
+  </div>
+
+  <div class="cue-table">
+    <div class="ct-head"><div>时间 / TIME</div><div>环节 · 台上动作 / ACTION</div><div>负责 · 道具 · CUE</div></div>
+
+    <div class="ct-row">
+      <div class="ct-time"><b>0:00</b><span>– 1:00</span><em>60″ 含叠化</em></div>
+      <div class="ct-main">
+        <div class="ct-title"><span class="ct-tag">开场先扬</span><h3>旗手冲台 · 全员开声</h3></div>
+        <p class="ct-desc">5名旗手 + 3队领队冲台；全员喊三地口号；<b>0:30 山队鼓点叠化入位</b>。</p>
+      </div>
+      <div class="ct-side">
+        <div class="xc"><em>负责</em><span><b>L</b>总控 · <b>E1</b> · 旗手5 · 领队3</span></div>
+        <div class="xc"><em>道具</em><span>5面旗 · 3色点亮手牌 · 开场BGM</span></div>
+        <div class="xc"><em>CUE</em><span><span class="cue-t">0:00</span> 冲台 · <span class="cue-t">0:20</span> 开声 · <span class="cue-t">0:30</span> 鼓入</span></div>
+      </div>
+    </div>
+
+    <div class="ct-row">
+      <div class="ct-time"><b>0:30</b><span>– 5:30</span><em>5′00″</em></div>
+      <div class="ct-main">
+        <div class="ct-title"><span class="ct-tag green">山队</span><h3>桂林手鼓 + 山歌｜赫双妥</h3></div>
+        <p class="ct-desc">鼓阵起势 → 山歌展演 → <b>4:00 点亮赫双妥</b>；双靶合璧，守住 HER2+ 全程。</p>
+      </div>
+      <div class="ct-side">
+        <div class="xc"><em>负责</em><span>山队领队 · E1 · E2</span></div>
+        <div class="xc"><em>道具</em><span>8寸手鼓×6 · 壮锦头带 · 点亮手牌①</span></div>
+        <div class="xc"><em>CUE</em><span><span class="cue-t">0:30</span> 起鼓 · <span class="cue-t">4:00</span> 点亮 · <span class="cue-t">4:30</span> 交接</span></div>
+      </div>
+    </div>
+
+    <div class="ct-row">
+      <div class="ct-time"><b>5:30</b><span>– 10:30</span><em>5′00″</em></div>
+      <div class="ct-main">
+        <div class="ct-title"><span class="ct-tag orange">海队</span><h3>海南共同舞｜伊赫莱</h3></div>
+        <p class="ct-desc">竹竿开浪 → 共同舞 → <b>9:00 点亮伊赫莱</b>；打突变、破耐药，打开 HR+ 新航道。</p>
+      </div>
+      <div class="ct-side">
+        <div class="xc"><em>负责</em><span>海队领队 · E1 · E2</span></div>
+        <div class="xc"><em>道具</em><span>竹竿×4 · 海浪绸×2 · 点亮手牌②</span></div>
+        <div class="xc"><em>CUE</em><span><span class="cue-t">5:30</span> 起势 · <span class="cue-t">9:00</span> 点亮 · <span class="cue-t">9:30</span> 交接</span></div>
+      </div>
+    </div>
+
+    <div class="ct-row">
+      <div class="ct-time"><b>10:30</b><span>– 15:30</span><em>5′00″</em></div>
+      <div class="ct-main">
+        <div class="ct-title"><span class="ct-tag red">Young队</span><h3>广东醒狮 + 采青｜伊赫达</h3></div>
+        <p class="ct-desc">双狮跃阵、采青纳福 → <b>14:00 点亮伊赫达</b>；轻装前行，让患者更快回归生活。</p>
+      </div>
+      <div class="ct-side">
+        <div class="xc"><em>负责</em><span>Young队领队 · E1 · E2</span></div>
+        <div class="xc"><em>道具</em><span>醒狮×2 · 采青道具 · 红发带 · 点亮手牌③</span></div>
+        <div class="xc"><em>CUE</em><span><span class="cue-t">10:30</span> 起势 · <span class="cue-t">14:00</span> 点亮 · <span class="cue-t">14:30</span> 交接</span></div>
+      </div>
+    </div>
+
+    <div class="ct-row">
+      <div class="ct-time"><b>15:30</b><span>– 17:30</span><em>2′00″</em></div>
+      <div class="ct-main">
+        <div class="ct-title"><span class="ct-tag">接力誓词</span><h3>智囊 10 人 · 一步一句</h3></div>
+        <p class="ct-desc">R1–R10 各 10 秒，句间一记鼓；<b>17:10 全员 20 秒齐誓</b>，把三地三产品收成一条链。</p>
+      </div>
+      <div class="ct-side">
+        <div class="xc"><em>负责</em><span>R1–R10 · R10领誓 · E1</span></div>
+        <div class="xc"><em>道具</em><span>台词手卡×10 · 接力鼓点音轨</span></div>
+        <div class="xc"><em>CUE</em><span><span class="cue-t">15:30</span> 起鼓 · 10秒/棒 · <span class="cue-t">17:10</span> 齐誓</span></div>
+      </div>
+    </div>
+
+    <div class="ct-row">
+      <div class="ct-time"><b>17:30</b><span>– 19:30</span><em>2′00″</em></div>
+      <div class="ct-main">
+        <div class="ct-title"><span class="ct-tag">业务宣读</span><h3>大区 LEADER · 三产品蓝图</h3></div>
+        <p class="ct-desc">山—海—Young 三段式；<b>19:25 收束</b>，全员静场合拢，留半拍给终场领呼。</p>
+      </div>
+      <div class="ct-side">
+        <div class="xc"><em>负责</em><span>L 主讲 · E1 提场 · E2 提词</span></div>
+        <div class="xc"><em>道具</em><span>主KV点亮动画 · 无线麦2备1 · 手卡</span></div>
+        <div class="xc"><em>CUE</em><span><span class="cue-t">17:30</span> 开讲 · <span class="cue-t">19:25</span> 收束 · <span class="cue-t">19:30</span> 领呼</span></div>
+      </div>
+    </div>
+
+    <div class="ct-row">
+      <div class="ct-time"><b>19:30</b><span>– 20:00</span><em>30″</em></div>
+      <div class="ct-main">
+        <div class="ct-title"><span class="ct-tag red">再扬</span><h3>全员合拢 · 定格</h3></div>
+        <p class="ct-desc">LEADER 三组领呼、全员三轮回应；两句齐呼，最后一句放慢，<b>定格 3 秒</b>。</p>
+      </div>
+      <div class="ct-side">
+        <div class="xc"><em>负责</em><span>L 领呼 · 全员60 · E1 · E2</span></div>
+        <div class="xc"><em>道具</em><span>三色手环 · 5旗归位 · 收尾BGM</span></div>
+        <div class="xc"><em>CUE</em><span><span class="cue-t">19:30</span> 领呼 · <span class="cue-t">19:57</span> 定格 · <span class="cue-t">20:00</span> 收尾</span></div>
+      </div>
+    </div>
+
+    <div class="ct-row buffer">
+      <div class="ct-time"><b>20:00</b><span>+ 30″</span><em>不计入 20 分钟</em></div>
+      <div class="ct-main">
+        <div class="ct-title"><span class="ct-tag soft">合影缓冲</span><h3>音乐收尾 · 合影退场</h3></div>
+        <p class="ct-desc">音乐渐弱，摄影上；保持队形 30 秒完成大合影，随后按三队顺序退场。</p>
+      </div>
+      <div class="ct-side">
+        <div class="xc"><em>负责</em><span>E2 音乐 · E1 退场 · 摄影对接</span></div>
+        <div class="xc"><em>道具</em><span>合影曲 · 站位地贴 · 手举牌</span></div>
+        <div class="xc"><em>CUE</em><span><span class="cue-t">20:00</span> 合影 · 随后清场</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="note-box" style="margin-top:20px;">
+    <p><b>时长校准｜</b>开场 0:30–1:00 与山队起鼓叠化，不另占时；接力誓词原稿 3:00，按 20:00 硬时长压至 2:00（每句 10 秒＋齐誓 20 秒）；再扬原“1 分钟”＝台上 30 秒定格＋20:00 后 30 秒合影缓冲。若坚持接力 3:00，则三队各减 20 秒或 LEADER 压至 1:00，三选一，现场不临时改。</p>
+  </div>
+
+  <!-- ================= 03 物料预算 ================= -->
+  <div class="section-head">
+    <div class="sh-left"><span class="sh-no">03</span><span class="sh-title">物料与预算</span></div>
+    <div class="sh-en">MAKE · BUY · RENT · ¥2,000</div>
+  </div>
+
+  <div class="budget-hero">
+    <div>
+      <div class="bh-label">TOTAL BUDGET / 预算总控</div>
+      <div class="bh-amount"><small>¥</small><b>2,000</b></div>
+      <div class="bh-note">含预备金 ¥100 · 不超总盘子</div>
+    </div>
+    <div>
+      <div class="bar"><span class="sa"></span><span class="sb"></span><span class="sc"></span></div>
+      <div class="legend">
+        <div class="leg"><i class="la"></i><div><b>¥691</b><span>物料制作 · 34.6%</span></div></div>
+        <div class="leg"><i class="lb"></i><div><b>¥1,209</b><span>道具采购/租赁 · 60.4%</span></div></div>
+        <div class="leg"><i class="lc"></i><div><b>¥100</b><span>预备金 · 5.0%</span></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="bb-head">
+    <div class="l"><b>A · 物料制作</b><span>印刷 / 手举牌 / 灯牌 / 耗材 · 设计内部完成 ¥0</span></div>
+    <div class="r">小计 ¥691</div>
+  </div>
+  <table class="bt">
+    <colgroup><col style="width:218px"><col><col style="width:66px"><col style="width:78px"><col style="width:92px"></colgroup>
+    <thead><tr><th>项目</th><th>规格 · 用途</th><th class="q">数量</th><th class="u">单价</th><th class="s">小计</th></tr></thead>
+    <tbody>
+      <tr><td class="item">队旗 + 主题旗</td><td class="spec">3队旗120×180 + 2主题旗60×90；含2m旗杆</td><td class="q">5面</td><td class="u">50</td><td class="s">250</td></tr>
+      <tr><td class="item">点亮手牌</td><td class="spec">A3雪弗板 + LED灯带 + 电池盒；DIY组装</td><td class="q">3块</td><td class="u">55</td><td class="s">165</td></tr>
+      <tr><td class="item">合影手举牌</td><td class="spec">KT板30×40；三色统一版式，终场合影用</td><td class="q">6块</td><td class="u">10</td><td class="s">60</td></tr>
+      <tr><td class="item">台词手卡</td><td class="spec">A5双面覆膜；指挥组 + 三位领队用</td><td class="q">20张</td><td class="u">2.5</td><td class="s">50</td></tr>
+      <tr><td class="item">执行表 / 站位图</td><td class="spec">A4彩印；执行智囊 + 三队领队各1份</td><td class="q">8份</td><td class="u">2</td><td class="s">16</td></tr>
+      <tr><td class="item">队徽 / 号码贴</td><td class="spec">三色圆贴6cm；60人实名，按队分色</td><td class="q">60枚</td><td class="u">0.5</td><td class="s">30</td></tr>
+      <tr><td class="item">地贴 / 美纹纸</td><td class="spec">三色站位点 + 舞台美纹纸放线</td><td class="q">1套</td><td class="u">50</td><td class="s">50</td></tr>
+      <tr><td class="item">耗材包</td><td class="spec">电池 / 扎带 / 双面胶 / 别针 / 针线；E4保管</td><td class="q">1套</td><td class="u">70</td><td class="s">70</td></tr>
+      <tr class="sub"><td colspan="4">A 小计 · 物料制作</td><td class="s">691</td></tr>
+    </tbody>
+  </table>
+
+  <div class="bb-head orange">
+    <div class="l"><b>B · 道具采购 / 租赁</b><span>三队识别道具 + 醒狮 + 终场手环 + 对讲机</span></div>
+    <div class="r">小计 ¥1,209</div>
+  </div>
+  <table class="bt">
+    <colgroup><col style="width:218px"><col><col style="width:66px"><col style="width:78px"><col style="width:92px"></colgroup>
+    <thead><tr><th>项目</th><th>规格 · 用途</th><th class="q">数量</th><th class="u">单价</th><th class="s">小计</th></tr></thead>
+    <tbody>
+      <tr><td class="item">广西手鼓</td><td class="spec">8寸手鼓6面；备鼓绳1套，山队使用</td><td class="q">6面</td><td class="u">38</td><td class="s">228</td></tr>
+      <tr><td class="item">壮锦纹头带 / 丝巾</td><td class="spec">壮锦纹样；山队15人识别色（墨绿）</td><td class="q">15条</td><td class="u">6</td><td class="s">90</td></tr>
+      <tr><td class="item">海南竹竿</td><td class="spec">3m/根×4根；2对竹竿，海队使用</td><td class="q">4根</td><td class="u">15</td><td class="s">60</td></tr>
+      <tr><td class="item">海浪绸</td><td class="spec">3m×1.2m×2条；海浪绸，橙/蓝双面</td><td class="q">2条</td><td class="u">48</td><td class="s">96</td></tr>
+      <tr><td class="item">海洋元素丝巾</td><td class="spec">海队15人识别色（亮橙）；贝壳/海洋元素</td><td class="q">15条</td><td class="u">5</td><td class="s">75</td></tr>
+      <tr><td class="item">醒狮头 + 狮被</td><td class="spec">基础款租赁1天；自演2头，不含专业演员</td><td class="q">2套</td><td class="u">210</td><td class="s">420</td></tr>
+      <tr><td class="item">采青道具</td><td class="spec">生菜 + 红包 + 红绳；采青环节用</td><td class="q">1套</td><td class="u">20</td><td class="s">20</td></tr>
+      <tr><td class="item">红色发带</td><td class="spec">Young队15人识别色（中国红）</td><td class="q">15条</td><td class="u">4</td><td class="s">60</td></tr>
+      <tr><td class="item">三色荧光手环</td><td class="spec">终场60人三色手环；三队 + 指挥组</td><td class="q">60只</td><td class="u">1</td><td class="s">60</td></tr>
+      <tr><td class="item">对讲机租赁</td><td class="spec">4台1天含耳麦；E1/E2/E3/E4各1台</td><td class="q">4台</td><td class="u">25</td><td class="s">100</td></tr>
+      <tr class="sub"><td colspan="4">B 小计 · 道具采购 / 租赁</td><td class="s">1,209</td></tr>
+    </tbody>
+  </table>
+
+  <div class="budget-total">
+    <div class="bt-item"><span>合计</span><b>¥1,900</b></div>
+    <div class="bt-op">+</div>
+    <div class="bt-item"><span>预备金</span><b>¥100</b></div>
+    <div class="bt-op">=</div>
+    <div class="bt-item grand"><span>总控（不超）</span><b>¥2,000</b></div>
+  </div>
+
+  <div class="included">
+    <b>会务承担（不计预算，T-15 书面确认）｜</b>LED屏 · 主KV上屏 · 音响 · 无线麦4支 · 追光2支 · 舞台 · 摄影摄像。主KV只做电子版上屏，不喷绘大背景，直接省下 500–800 元；参考价按本地广告店/电商/文体租赁含基础制作，不含加急与远程运费，以询价为准。
+  </div>
+
+  <div class="advice-head"><h3>采购 / 制作建议</h3><span>6 RULES FOR ¥2,000</span></div>
+  <div class="advice-grid">
+    <div class="advice"><div class="no">01</div><div><b>三色一纸，不加第四色</b><p>墨绿 / 亮橙 / 中国红只用于三队识别；旗、手牌、贴纸、地贴共用一套版式，米白纸底统一。</p></div></div>
+    <div class="advice"><div class="no">02</div><div><b>醒狮 T-15 锁价</b><p>租 2 套基础“狮头+狮被”由队员自演，不含专业演员；单套 >260 元则改租 1 套 + 向会务借 1 套。</p></div></div>
+    <div class="advice"><div class="no">03</div><div><b>手鼓 / 竹竿本地解决</b><p>手鼓走本地文体店或电商；竹竿到建材市场裁 3 米，打磨去刺；海浪绸选轻雪纺，好甩不坠手。</p></div></div>
+    <div class="advice"><div class="no">04</div><div><b>点亮手牌 E4 预制</b><p>A3 雪弗板 + LED 灯带 + 电池盒，三色边框；T-3 全亮测试 30 分钟，另备一组电池。</p></div></div>
+    <div class="advice"><div class="no">05</div><div><b>五个道具袋，一袋一清单</b><p>开场 / 山 / 海 / Young / 接力·终场；每袋贴清单 + 责任人，E3 与 E4 双人签收、双人回收。</p></div></div>
+    <div class="advice"><div class="no">06</div><div><b>安全底线不让步</b><p>酒店内禁用冷焰火、烟雾机、氢气球；用点亮手牌 + 荧光手环 + 手机闪光灯做“光”，消防合规。</p></div></div>
+  </div>
+
+  <div class="tl-head"><h3>采购与执行倒排</h3><span>T-15 → T-0</span></div>
+  <div class="timeline">
+    <div class="tl-step"><b>T-15</b><strong>锁价 · 锁人</strong><span>下单物料与租赁；确认会务承担；锁定 60 人名单与 R1–R10。</span></div>
+    <div class="tl-step"><b>T-7</b><strong>到货 · 验收</strong><span>清点 18 项；试放手鼓、竹竿、海浪绸；确认 BGM 与主KV点亮。</span></div>
+    <div class="tl-step"><b>T-2</b><strong>分装 · 手卡</strong><span>五袋分装贴清单；手卡、贴纸、手环入袋；E1 发 Cue 表，R1–R10 对词。</span></div>
+    <div class="tl-step"><b>T-1</b><strong>放线 · 试灯</strong><span>地贴放线；灯牌试亮；走台联排，合接力 2:00 与终场 30 秒。</span></div>
+    <div class="tl-step"><b>T-0</b><strong>上场 · 点名</strong><span>开场前 2h 道具上侧台；前 30min 对讲机点名；前 5min 静场。</span></div>
+  </div>
+
+  <div class="final-check">
+    <div class="fc-head"><h3>上场前 60 秒 · 最后检查</h3><span>FINAL CHECK</span></div>
+    <div class="fc-grid">
+      <div class="fc-item"><i></i><div><b>5旗 + 3块点亮手牌</b>在侧台，电池已装、已亮</div></div>
+      <div class="fc-item"><i></i><div><b>5段BGM + 合影曲</b>同列表，U盘双备份</div></div>
+      <div class="fc-item"><i></i><div><b>10张手卡</b>在 R1–R10 手上，对讲机 CH1 同频道</div></div>
+      <div class="fc-item"><i></i><div><b>三色手环 + 五袋道具</b>到位，双人签收</div></div>
+    </div>
+    <div class="fc-motto">看 Cue 不看人 · 听鼓不听嘴 · <em>一人一岗一袋</em></div>
+  </div>
+
+  <footer class="series-footer">
+    <div>
+      <div class="sf-brand">山海无YOUNG</div>
+      <div class="sf-sub">粤桂琼同心 · HR+/HER2+ 一个答案</div>
+    </div>
+    <div class="sf-nav"><a href="program.html">01 节目单</a><a href="execution.html" class="active">02 执行表</a><a href="script.html">03 台词本</a></div>
+  </footer>
+</div>
+
+<div class="wb-zoom" id="wbZoom" role="group" aria-label="阅读缩放">
+  <button type="button" class="wz-minus" aria-label="缩小" disabled>−</button>
+  <span class="wz-val" aria-live="polite">100%</span>
+  <button type="button" class="wz-plus" aria-label="放大">＋</button>
+  <button type="button" class="wz-fit" aria-label="适应屏幕">适应</button>
+</div>
+<script>
+(function(){
+  var poster=document.querySelector('.poster'), dock=document.getElementById('wbZoom');
+  if(!poster||!dock) return;
+  var ua=navigator.userAgent||'';
+  var touch=('ontouchstart' in window)||(navigator.maxTouchPoints||0)>0||/Android|iPhone|iPad|iPod|HarmonyOS/i.test(ua);
+  var small=Math.min(window.screen.width||9999, window.screen.height||9999)<1100;
+  if(!(touch&&small)) return;
+  dock.classList.add('show');
+  var z=1,min=1,max=2.2,step=0.3;
+  var val=dock.querySelector('.wz-val'), minus=dock.querySelector('.wz-minus'), plus=dock.querySelector('.wz-plus'), fit=dock.querySelector('.wz-fit');
+  function apply(){
+    poster.style.zoom=z;
+    val.textContent=Math.round(z*100)+'%';
+    minus.disabled=z<=min+0.001;
+    plus.disabled=z>=max-0.001;
+  }
+  plus.addEventListener('click',function(){ z=Math.min(max,+(z+step).toFixed(2)); apply(); });
+  minus.addEventListener('click',function(){ z=Math.max(min,+(z-step).toFixed(2)); apply(); });
+  fit.addEventListener('click',function(){ z=1; apply(); window.scrollTo(0,0); });
+  apply();
+})();
+</script>
+
+</body>
+</html>
