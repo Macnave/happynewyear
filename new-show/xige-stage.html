@@ -1,0 +1,1076 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#09140F">
+<title>舞台示意（喜气版）｜狮醒山海 · 共赢未来</title>
+<meta name="description" content="两广海南年会舞台示意 SVG 动画：每队1名圈长+5名成员，演绎登场20秒、30秒视频、25秒口号、定格5秒、退场10秒，以及开场点睛启狮与总收三品同心。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2317221C'/%3E%3Cpath d='M8 46 L23 23 L32 34 L42 17 L56 46 Z' fill='%23B07B38'/%3E%3Ccircle cx='46' cy='17' r='6' fill='%23F8F0E2'/%3E%3C/svg%3E">
+<style>
+:root{
+  --paper:#F3ECDF; --paper-2:#FBF6EC; --ink:#17221C; --ink-soft:#3D453D; --muted:#7B7162;
+  --line:rgba(23,34,28,.16); --line-strong:rgba(23,34,28,.42);
+  --gold:#A97432; --red:#A93428; --green:#234C43; --cream:#F8F0E2;
+  --serif:"Noto Serif SC","Source Han Serif SC","Songti SC","STSong","SimSun",serif;
+  --sans:"Noto Sans SC","Source Han Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+  --cond:"Arial Narrow","DIN Condensed","Arial",sans-serif;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;background:#D7CEBE;}
+body{margin:0;background:#D7CEBE;color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased;line-height:1.6;}
+a{color:inherit;-webkit-tap-highlight-color:transparent;}
+.page{max-width:1320px;margin:0 auto;background:var(--paper);position:relative;overflow:hidden;box-shadow:0 26px 80px rgba(23,34,28,.2);}
+
+/* topbar */
+.topbar{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-content:space-between;gap:16px;height:58px;padding:0 30px;background:var(--paper);border-bottom:1.5px solid var(--ink);}
+.tb-brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;white-space:nowrap;flex:0 0 auto;}
+.tb-seal{height:32px;padding:0 9px;background:var(--red);color:var(--cream);display:inline-flex;align-items:center;justify-content:center;font-family:var(--serif);font-weight:900;font-size:14px;line-height:1;letter-spacing:.01em;white-space:nowrap;}
+.tb-name{font-family:var(--serif);font-weight:900;font-size:20px;letter-spacing:-.01em;}
+.tb-nav{display:flex;align-items:center;gap:4px;min-width:0;}
+.tb-nav a{text-decoration:none;font-size:14px;font-weight:700;color:var(--ink-soft);padding:7px 13px;border-radius:999px;white-space:nowrap;}
+.tb-nav a:hover{background:rgba(23,34,28,.08);}
+.tb-nav a.active{background:var(--ink);color:var(--cream);}
+
+/* hero */
+.hero{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;padding:24px 32px 20px;}
+.hero-kicker{display:flex;align-items:center;flex-wrap:wrap;gap:8px;font-size:12px;font-weight:800;letter-spacing:.1em;color:var(--gold);}
+.hero-kicker .sq{width:8px;height:8px;background:var(--red);display:inline-block;}
+.hero h1{margin:4px 0 0;font-family:var(--serif);font-weight:900;font-size:clamp(34px,4vw,48px);line-height:1.2;letter-spacing:-.03em;}
+.hero h1 span{color:var(--red);font-size:.58em;letter-spacing:.01em;margin-left:10px;font-family:var(--sans);font-weight:800;}
+.hero-sub{margin:7px 0 0;font-size:14px;line-height:1.65;color:var(--ink-soft);}
+.hero-sub b{color:var(--ink);font-weight:800;}
+.hero-side{flex:0 0 auto;text-align:right;font-size:12px;line-height:1.65;color:var(--muted);}
+.hero-side b{display:block;font-family:var(--cond);font-size:22px;letter-spacing:.05em;color:var(--ink);line-height:1.1;}
+
+.wrap{padding:0 30px 34px;}
+
+/* tabs */
+.scene-tabs{display:flex;gap:6px;overflow-x:auto;padding:2px 0 12px;scrollbar-width:thin;}
+.scene-tabs button{flex:0 0 auto;border:1px solid var(--line-strong);background:var(--paper-2);color:var(--ink);font-family:var(--sans);font-size:13px;font-weight:800;line-height:1.2;padding:8px 12px;border-radius:999px;cursor:pointer;white-space:nowrap;transition:background .15s,color .15s,border-color .15s;-webkit-tap-highlight-color:transparent;}
+.scene-tabs button:hover{background:var(--ink);border-color:var(--ink);color:var(--cream);}
+.scene-tabs button.active{background:var(--red);border-color:var(--red);color:var(--cream);}
+.scene-tabs button small{font-family:var(--cond);font-size:12px;font-weight:700;opacity:.7;margin-left:4px;}
+
+/* stage */
+.stage-frame{position:relative;background:#2B0806;border:1.5px solid var(--ink);box-shadow:0 16px 44px rgba(60,10,6,.28);}
+.stage-frame svg{display:block;width:100%;height:auto;aspect-ratio:1200/720;}
+.stage-badge{position:absolute;z-index:3;pointer-events:none;display:flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:.06em;color:rgba(248,240,226,.9);background:rgba(9,20,15,.8);border:1px solid rgba(226,180,110,.32);padding:4px 9px;line-height:1.4;}
+.stage-badge.left{left:12px;top:10px;}
+.stage-badge.right{right:12px;top:10px;font-family:var(--cond);font-size:14px;letter-spacing:.06em;color:#E2B46E;}
+.stage-badge i{width:7px;height:7px;border-radius:50%;display:inline-block;background:#E2B46E;}
+
+/* caption */
+.caption{margin-top:12px;background:var(--ink);color:var(--cream);padding:14px 18px 15px;border-left:6px solid var(--red);min-height:100px;display:flex;flex-direction:column;justify-content:center;}
+.cap-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px;}
+.cap-seg{font-size:12px;font-weight:800;letter-spacing:.08em;color:#E2B46E;}
+.cap-time{font-family:var(--cond);font-size:15px;font-weight:700;letter-spacing:.04em;color:rgba(248,240,226,.6);white-space:nowrap;}
+#capLines{display:flex;flex-direction:column;gap:5px;}
+.cap-line{display:flex;align-items:flex-start;gap:9px;font-size:19px;line-height:1.62;font-weight:700;color:var(--cream);}
+.cap-line .cw{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;font-style:normal;font-size:10.5px;font-weight:800;letter-spacing:.03em;padding:2px 7px;border-radius:3px;background:rgba(248,240,226,.14);color:rgba(248,240,226,.86);line-height:1.5;margin-top:4px;white-space:nowrap;}
+.cap-line.boss .cw{background:var(--red);color:var(--cream);}
+.cap-line.all .cw{background:#E2B46E;color:var(--ink);}
+.cap-line.vo .cw{background:rgba(226,180,110,.18);color:#E2B46E;}
+.cap-line.vo{font-weight:600;color:rgba(248,240,226,.92);}
+
+/* controls */
+.controls{margin-top:10px;display:flex;flex-direction:column;gap:9px;background:var(--paper-2);border:1px solid var(--line-strong);padding:10px 12px 9px;}
+.ctl-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+.play-btn{border:1px solid var(--ink);background:var(--ink);color:var(--cream);font-family:var(--sans);font-size:13px;font-weight:800;padding:7px 14px;border-radius:999px;cursor:pointer;white-space:nowrap;min-width:64px;}
+.play-btn:hover{background:var(--red);border-color:var(--red);}
+.speed{display:flex;gap:3px;align-items:center;}
+.speed span{font-size:11px;color:var(--muted);font-weight:700;margin-right:2px;white-space:nowrap;}
+.speed button{border:1px solid var(--line-strong);background:transparent;color:var(--ink-soft);font-family:var(--cond);font-size:13px;font-weight:700;padding:4px 7px;border-radius:4px;cursor:pointer;line-height:1.2;}
+.speed button.active{background:var(--gold);border-color:var(--gold);color:#fff;}
+.clock{margin-left:auto;font-family:var(--cond);font-size:17px;font-weight:700;letter-spacing:.03em;white-space:nowrap;color:var(--ink);text-align:right;}
+
+/* segmented playback bar（与第 1 版时间结构条同款比例分段） */
+.pbar{display:flex;gap:3px;height:52px;cursor:pointer;user-select:none;-webkit-user-select:none;touch-action:none;outline:none;}
+.pbar:focus-visible{outline:2px solid var(--red);outline-offset:2px;}
+.pseg{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-width:0;flex-basis:0;overflow:hidden;color:var(--cream);font-weight:800;font-size:13px;white-space:nowrap;padding-top:1px;}
+.pseg b{position:relative;z-index:2;font-family:var(--cond);font-size:15px;font-weight:700;letter-spacing:.02em;line-height:1;}
+.pseg span{position:relative;z-index:2;font-size:11.5px;font-weight:800;opacity:.9;line-height:1.1;}
+.pfill{position:absolute;left:0;top:0;bottom:0;width:100%;z-index:1;background:rgba(255,241,214,.26);transform-origin:0 50%;transform:scaleX(0);will-change:transform;pointer-events:none;}
+.pseg.open,.pseg.fin{background:var(--ink);}
+.pseg.shan{background:#255A4E;}
+.pseg.hai{background:var(--gold);}
+.pseg.future{background:var(--red);}
+.pseg.open b,.pseg.fin b{font-family:var(--sans);font-size:13px;font-weight:800;letter-spacing:.04em;}
+.pseg.open span,.pseg.fin span{font-size:11px;opacity:.78;}
+.pseg.active{box-shadow:inset 0 0 0 2px #FFE2A8;}
+.pseg.active span{opacity:1;}
+.pbar-note{display:flex;justify-content:space-between;gap:4px 14px;flex-wrap:wrap;font-size:11.5px;font-weight:700;letter-spacing:.03em;color:var(--muted);}
+.legend{margin-top:9px;display:flex;justify-content:space-between;gap:8px 18px;flex-wrap:wrap;font-size:11.5px;line-height:1.65;color:var(--muted);}
+.legend b{color:var(--ink);font-weight:800;}
+.legend .dotline{display:inline-flex;align-items:center;gap:5px;margin-right:10px;white-space:nowrap;}
+.legend .dotline i{width:9px;height:9px;border-radius:50%;display:inline-block;}
+.note{margin-top:14px;font-size:12px;line-height:1.75;color:var(--muted);}
+.note b{color:var(--ink);}
+.footer{margin-top:24px;padding-top:12px;border-top:1px solid var(--line-strong);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:11.5px;color:var(--muted);}
+
+/* stage svg classes */
+#stage text{user-select:none;}
+.svg-accent{fill:var(--accent,#6FB7A2);}
+
+@media (max-width:900px){
+  .topbar{padding:0 18px;}
+  .hero{padding:20px 24px 16px;flex-direction:column;align-items:flex-start;gap:8px;}
+  .hero-side{text-align:left;display:flex;align-items:baseline;gap:8px;}
+  .hero-side b{display:inline;font-size:18px;}
+  .wrap{padding:0 18px 28px;}
+}
+@media (max-width:640px){
+  .topbar{height:52px;padding:0 12px;gap:8px;}
+  .tb-name{display:none;}
+  .tb-seal{height:29px;padding:0 7px;font-size:12.5px;}
+  .tb-nav a{font-size:12.5px;padding:6px 9px;}
+  .hero{padding:15px 14px 12px;}
+  .hero h1{font-size:30px;}
+  .hero h1 span{display:block;margin:4px 0 0;font-size:16px;}
+  .hero-sub{font-size:12.5px;}
+  .wrap{padding:0 10px 22px;}
+  .scene-tabs{padding-bottom:8px;}
+  .scene-tabs button{font-size:12px;padding:7px 10px;}
+  .stage-frame svg{aspect-ratio:1200/720;}
+  .stage-badge{display:none;}
+  .caption{padding:11px 12px 12px;min-height:96px;border-left-width:4px;}
+  .cap-line{font-size:15.5px;line-height:1.62;gap:7px;}
+  .cap-line .cw{font-size:9.5px;padding:2px 6px;margin-top:3px;}
+  .controls{gap:8px;padding:8px 9px 7px;}
+  .ctl-row{gap:7px;}
+  .play-btn{font-size:12.5px;padding:7px 12px;}
+  .speed span{display:none;}
+  .clock{font-size:16px;}
+  .pbar{height:42px;gap:2px;}
+  .pseg{gap:0;padding-top:0;}
+  .pseg b{font-size:15px;}
+  .pseg.open b,.pseg.fin b{font-size:11.5px;letter-spacing:0;}
+  .pseg span{display:none;}
+  .pbar-note{display:none;}
+  .legend{font-size:10.5px;flex-direction:column;gap:4px;}
+  .note{font-size:11.5px;}
+  .footer{padding-top:10px;font-size:11px;}
+}
+
+</style>
+</head>
+<body>
+<div class="page" id="top">
+  <header class="topbar">
+    <a class="tb-brand" href="index.html"><span class="tb-seal">山海·未来</span><span class="tb-name">两广海南</span></a>
+    <nav class="tb-nav" aria-label="页面导航">
+      <a href="xige.html">台词本</a>
+      <a href="xige-stage.html" class="active">舞台示意</a>
+      <a href="stage.html">标准版</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <div class="hero-kicker"><span class="sq"></span><span>国风舞台示意 · 20:00 全流程 · 喜气版</span></div>
+      <h1>舞台示意<span>狮醒山海，共赢未来</span></h1>
+      <p class="hero-sub">每队 <b>1 名圈长 + 5 名成员</b>｜登场 20″ · 风采 60″（<b>30″ 视频 + 25″ 口号 + 5″ 定格</b>）· 退场 10″｜总起 3′ + 十圈 15′ + 总收 2′</p>
+    </div>
+    <div class="hero-side"><b>10 队 × 90″</b>十圈依次登场，每队 6 人</div>
+  </section>
+
+  <main class="wrap">
+    <div class="scene-tabs" id="sceneTabs" role="tablist" aria-label="选择环节"></div>
+
+    <div class="stage-frame">
+      <div class="stage-badge left"><i></i><span id="stageScene">总起 · 点睛启狮</span></div>
+      <div class="stage-badge right"><span id="stageClock">00:00 / 20:00</span></div>
+      
+<svg id="stage" viewBox="0 0 1200 720" role="img" aria-label="舞台示意动画：每队1名圈长加5名成员，演绎登场、30秒视频、25秒口号、定格与退场">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A0B09"/><stop offset=".52" stop-color="#6A1B14"/><stop offset="1" stop-color="#2C0806"/></linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".4" r=".64"><stop offset="0" stop-color="#FFD06A" stop-opacity=".34"/><stop offset=".55" stop-color="#E44B36" stop-opacity=".18"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+    <linearGradient id="floorGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6A2019"/><stop offset=".45" stop-color="#481410"/><stop offset="1" stop-color="#220907"/></linearGradient>
+    <linearGradient id="screenGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#13281F"/><stop offset="1" stop-color="#08130F"/></linearGradient>
+    <linearGradient id="goldLine" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C9A05E"/><stop offset=".5" stop-color="#F3D8A4"/><stop offset="1" stop-color="#A97432"/></linearGradient>
+    <radialGradient id="flashGrad" cx=".5" cy=".5" r=".7"><stop offset="0" stop-color="#FFFDF5" stop-opacity=".95"/><stop offset="1" stop-color="#FFFDF5" stop-opacity="0"/></radialGradient>
+    <linearGradient id="curtainL" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1D0504"/><stop offset="1" stop-color="#4A110D"/></linearGradient>
+    <linearGradient id="curtainR" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#1D0504"/><stop offset="1" stop-color="#4A110D"/></linearGradient>
+    <linearGradient id="lanternGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF6A4D"/><stop offset="1" stop-color="#B2211A"/></linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#bgGrad)"/>
+  <g opacity=".5" fill="none" stroke="#FFD489" stroke-width="2">
+    <path d="M330 258 Q380 238 430 250 Q470 258 512 246" stroke-opacity=".28"/>
+    <path d="M688 246 Q730 258 770 250 Q820 238 870 258" stroke-opacity=".28"/>
+    <path d="M300 500 Q380 472 470 492 Q520 502 566 490" stroke-opacity=".22"/>
+    <path d="M634 490 Q680 502 730 492 Q820 472 900 500" stroke-opacity=".22"/>
+  </g>
+  <ellipse cx="600" cy="330" rx="640" ry="430" fill="url(#glow)"/>
+  <!-- distant ink mountains -->
+  <g opacity=".55" fill="none" stroke="#FFD489" stroke-width="2">
+    <path d="M96 528 L168 430 Q184 404 200 428 L232 470 L262 436 Q278 416 294 440 L330 528" stroke-opacity=".35"/>
+    <path d="M870 528 L904 470 Q920 440 940 468 L970 506 L1002 456 Q1020 432 1038 460 L1104 528" stroke-opacity=".3"/>
+  </g>
+  <g opacity=".22" fill="#C9A05E">
+    <path d="M80 520 Q140 500 196 512 Q236 520 284 508 Q230 530 172 526 Q122 536 80 520 Z"/>
+    <path d="M916 512 Q974 494 1030 506 Q1074 514 1120 502 Q1070 524 1016 520 Q966 530 916 512 Z"/>
+  </g>
+  <!-- curtains -->
+  <path d="M0 0 H106 C86 120 92 264 68 420 C54 520 62 620 82 720 H0 Z" fill="url(#curtainL)"/>
+  <path d="M1200 0 H1094 C1114 120 1108 264 1132 420 C1146 520 1138 620 1118 720 H1200 Z" fill="url(#curtainR)"/>
+  <g fill="none" stroke="#FFD489" stroke-opacity=".28" stroke-width="2">
+    <path d="M26 0 C16 180 26 360 14 560 C10 620 18 680 30 720"/><path d="M62 0 C48 180 58 360 44 560 C40 620 46 680 58 720"/><path d="M98 0 C82 180 88 360 72 520"/>
+    <path d="M1174 0 C1184 180 1174 360 1186 560 C1190 620 1182 680 1170 720"/><path d="M1138 0 C1152 180 1142 360 1156 560 C1160 620 1154 680 1142 720"/><path d="M1102 0 C1118 180 1112 360 1128 520"/>
+  </g>
+  <!-- lanterns -->
+  <g opacity=".9">
+    <line x1="150" y1="0" x2="150" y2="44" stroke="#C9A05E" stroke-width="2"/>
+    <rect x="132" y="38" width="36" height="8" rx="2" fill="#FFD489"/><rect x="132" y="102" width="36" height="8" rx="2" fill="#FFD489"/>
+    <ellipse cx="150" cy="74" rx="29" ry="32" fill="url(#lanternGrad)" stroke="#FFE4AE" stroke-width="2"/>
+    <path d="M136 62 Q150 74 136 86 M164 62 Q150 74 164 86" fill="none" stroke="#F2D29B" stroke-opacity=".55" stroke-width="1.2"/>
+    <line x1="150" y1="106" x2="150" y2="142" stroke="#C9A05E" stroke-width="2"/><circle cx="150" cy="145" r="4" fill="#C9A05E"/>
+    <line x1="1050" y1="0" x2="1050" y2="44" stroke="#C9A05E" stroke-width="2"/>
+    <rect x="1032" y="38" width="36" height="8" rx="2" fill="#FFD489"/><rect x="1032" y="102" width="36" height="8" rx="2" fill="#FFD489"/>
+    <ellipse cx="1050" cy="74" rx="29" ry="32" fill="url(#lanternGrad)" stroke="#FFE4AE" stroke-width="2"/>
+    <path d="M1036 62 Q1050 74 1036 86 M1064 62 Q1050 74 1064 86" fill="none" stroke="#F2D29B" stroke-opacity=".55" stroke-width="1.2"/>
+    <line x1="1050" y1="106" x2="1050" y2="142" stroke="#C9A05E" stroke-width="2"/><circle cx="1050" cy="145" r="4" fill="#C9A05E"/>
+  </g>
+  <!-- screen -->
+  <g id="screenGroup">
+    <rect x="300" y="30" width="600" height="184" rx="8" fill="url(#screenGrad)" stroke="url(#goldLine)" stroke-width="2.4"/>
+    <rect x="311" y="41" width="578" height="162" rx="4" fill="none" stroke="rgba(226,180,110,.18)" stroke-width="1"/>
+    <text id="scrKicker" x="330" y="73" font-size="16" font-weight="700" fill="#E2B46E" letter-spacing="2">总起 · 点睛启狮</text>
+    <text x="870" y="73" text-anchor="end" font-size="12" font-weight="700" fill="rgba(248,240,226,.42)" letter-spacing="2">20:00 · LIVE</text>
+    <text id="scrTitle" x="330" y="123" font-size="38" font-weight="900" fill="#F8F0E2" font-family="Noto Serif SC, serif">双狮入场 · 亮相</text>
+    <text id="scrSub" x="330" y="158" font-size="18" font-weight="600" fill="rgba(248,240,226,.66)">00:00–00:30</text>
+    <rect x="330" y="186" width="540" height="4" rx="2" fill="rgba(248,240,226,.14)"/>
+    <rect id="scrBar" x="330" y="186" width="20" height="4" rx="2" fill="#E2B46E"/>
+  </g>
+  <!-- festive side banners -->
+  <g id="banners">
+    <g transform="translate(224,216)">
+      <line x1="21" y1="-26" x2="21" y2="0" stroke="#FFD489" stroke-width="2"/>
+      <rect x="0" y="0" width="42" height="250" rx="3" fill="#C92B22" stroke="#FFD489" stroke-width="2"/>
+      <rect x="5" y="6" width="32" height="238" fill="none" stroke="rgba(255,212,137,.55)" stroke-width="1"/>
+      <text x="21" y="52" text-anchor="middle" font-size="22" font-weight="900" fill="#FFE2A8" font-family="Noto Serif SC, serif">狮</text>
+      <text x="21" y="96" text-anchor="middle" font-size="22" font-weight="900" fill="#FFE2A8" font-family="Noto Serif SC, serif">醒</text>
+      <text x="21" y="140" text-anchor="middle" font-size="22" font-weight="900" fill="#FFE2A8" font-family="Noto Serif SC, serif">山</text>
+      <text x="21" y="184" text-anchor="middle" font-size="22" font-weight="900" fill="#FFE2A8" font-family="Noto Serif SC, serif">海</text>
+      <line x1="21" y1="250" x2="21" y2="274" stroke="#FFD489" stroke-width="2"/><circle cx="21" cy="277" r="4" fill="#FFD489"/>
+    </g>
+    <g transform="translate(934,216)">
+      <line x1="21" y1="-26" x2="21" y2="0" stroke="#FFD489" stroke-width="2"/>
+      <rect x="0" y="0" width="42" height="250" rx="3" fill="#C92B22" stroke="#FFD489" stroke-width="2"/>
+      <rect x="5" y="6" width="32" height="238" fill="none" stroke="rgba(255,212,137,.55)" stroke-width="1"/>
+      <text x="21" y="52" text-anchor="middle" font-size="22" font-weight="900" fill="#FFE2A8" font-family="Noto Serif SC, serif">共</text>
+      <text x="21" y="96" text-anchor="middle" font-size="22" font-weight="900" fill="#FFE2A8" font-family="Noto Serif SC, serif">赢</text>
+      <text x="21" y="140" text-anchor="middle" font-size="22" font-weight="900" fill="#FFE2A8" font-family="Noto Serif SC, serif">未</text>
+      <text x="21" y="184" text-anchor="middle" font-size="22" font-weight="900" fill="#FFE2A8" font-family="Noto Serif SC, serif">来</text>
+      <line x1="21" y1="250" x2="21" y2="274" stroke="#FFD489" stroke-width="2"/><circle cx="21" cy="277" r="4" fill="#FFD489"/>
+    </g>
+  </g>
+  <!-- floor -->
+  <path d="M84 528 H1116 L1200 720 H0 Z" fill="url(#floorGrad)"/>
+  <path d="M84 528 H1116" stroke="rgba(226,180,110,.42)" stroke-width="2"/>
+  <ellipse cx="600" cy="628" rx="392" ry="66" fill="none" stroke="rgba(226,180,110,.35)" stroke-width="2"/>
+  <ellipse cx="600" cy="628" rx="306" ry="48" fill="none" stroke="rgba(226,180,110,.17)" stroke-width="1.5" stroke-dasharray="5 9"/>
+  <path id="floorArc" d="M208 628 A392 66 0 0 1 992 628" fill="none" stroke="var(--accent,#E2B46E)" stroke-width="4" opacity=".6"/>
+  <g opacity=".16" fill="none" stroke="#E2B46E" stroke-width="1.6">
+    <ellipse cx="600" cy="628" rx="120" ry="20"/><ellipse cx="600" cy="628" rx="60" ry="10" stroke-dasharray="3 6"/>
+  </g>
+  <!-- glowing front lip -->
+  <path d="M0 720 H1200" stroke="rgba(0,0,0,.5)" stroke-width="4"/>
+  <g id="layerConfetti"></g>
+  <g id="layerBackFlags"></g>
+  <g id="layerLions"></g>
+  <g id="layerOpenLeaders"></g>
+  <g id="layerManager"></g>
+  <g id="layerTeam"></g>
+  <g id="layerFx"></g>
+  <rect id="flash" width="1200" height="720" fill="url(#flashGrad)" opacity="0" pointer-events="none"/>
+</svg>
+
+    </div>
+
+    <div class="caption" id="caption" aria-live="polite">
+      <div class="cap-head"><span class="cap-seg" id="capSeg">总起 · 点睛启狮</span><span class="cap-time" id="capTime">时间 00:00–00:30</span></div>
+      <div id="capLines"></div>
+    </div>
+
+    <div class="controls">
+      <div class="ctl-row">
+        <button class="play-btn" id="playBtn" type="button">暂停</button>
+        <div class="speed" id="speedBtns" aria-label="演示速度"><span>速度</span>
+          <button type="button" data-s="1">1×</button>
+          <button type="button" data-s="2">2×</button>
+          <button type="button" data-s="4" class="active">4×</button>
+          <button type="button" data-s="8">8×</button>
+        </div>
+        <div class="clock" id="clock">00:00 / 20:00</div>
+      </div>
+      <div class="pbar" id="pbar" role="slider" tabindex="0" aria-label="时间轴：总起3分钟、十圈各90秒、总收2分钟" aria-valuemin="0" aria-valuemax="1200" aria-valuenow="0" aria-valuetext="00:00">
+        <div class="pseg open" data-a="0" data-b="180" style="flex:180 1 0" title="总起 3′"><i class="pfill"></i><b>总起</b><span>3′</span></div>
+        <div class="pseg shan circ" data-a="180" data-b="270" style="flex:90 1 0" title="1 花鹅凤韶圈"><i class="pfill"></i><b>1</b><span>花鹅凤韶</span></div>
+        <div class="pseg shan circ" data-a="270" data-b="360" style="flex:90 1 0" title="2 尝鹅奔粤圈"><i class="pfill"></i><b>2</b><span>尝鹅奔粤</span></div>
+        <div class="pseg shan circ" data-a="360" data-b="450" style="flex:90 1 0" title="3 八桂同心圈"><i class="pfill"></i><b>3</b><span>八桂同心</span></div>
+        <div class="pseg hai circ" data-a="450" data-b="540" style="flex:90 1 0" title="4 粤东骐骥圈"><i class="pfill"></i><b>4</b><span>粤东骐骥</span></div>
+        <div class="pseg hai circ" data-a="540" data-b="630" style="flex:90 1 0" title="5 粤西冲锋圈"><i class="pfill"></i><b>5</b><span>粤西冲锋</span></div>
+        <div class="pseg hai circ" data-a="630" data-b="720" style="flex:90 1 0" title="6 逸中六合圈"><i class="pfill"></i><b>6</b><span>逸中六合</span></div>
+        <div class="pseg future circ" data-a="720" data-b="810" style="flex:90 1 0" title="7 羊羊得亿圈"><i class="pfill"></i><b>7</b><span>羊羊得亿</span></div>
+        <div class="pseg future circ" data-a="810" data-b="900" style="flex:90 1 0" title="8 山海鹏程圈"><i class="pfill"></i><b>8</b><span>山海鹏程</span></div>
+        <div class="pseg future circ" data-a="900" data-b="990" style="flex:90 1 0" title="9 羊启新程圈"><i class="pfill"></i><b>9</b><span>羊启新程</span></div>
+        <div class="pseg future circ" data-a="990" data-b="1080" style="flex:90 1 0" title="10 羊帆起航圈"><i class="pfill"></i><b>10</b><span>羊帆起航</span></div>
+        <div class="pseg fin" data-a="1080" data-b="1200" style="flex:120 1 0" title="总收 2′"><i class="pfill"></i><b>总收</b><span>2′</span></div>
+      </div>
+      <div class="pbar-note"><span>总起 3′ · 点睛启狮</span><span>十圈 15′ · 每圈 90″＝登场 20″＋视频 30″＋口号 25″＋定格 5″＋退场 10″</span><span>总收 2′ · 三品同心</span></div>
+    </div>
+
+    <div class="legend">
+      <div>
+        <span class="dotline"><i style="background:#D92B24"></i><b>圈长</b>（红袍 · 金腰带）</span>
+        <span class="dotline"><i style="background:#FFF1D6"></i><b>成员</b>（米白袍 · 5 人）</span>
+        <span class="dotline"><i style="background:#F0B23E"></i><b>大区经理</b>（金袍）</span>
+      </div>
+      <div>点击环节或分段进度条可跳转；暂停后拖动进度条可停在任意动作。默认为 4× 演示速度，1× 为真实节目时长。</div>
+    </div>
+    <div class="note"><b>说明：</b>本页为喜气版舞台走位与动作示意：人物为极简“衣色小人”，不绘五官、手足与道具，只以衣色区分角色。人物为 6 人简化编制（5 名成员 + 1 名圈长）；开场含 2 头瑞狮（4 名舞狮员）与大区经理、10 位圈长，总收以 6 名代表 + 大区经理 + 10 面圈旗示意“十圈合拢”。动作与时间点对应台词本。</div>
+    <div class="footer"><span>山海·未来｜狮醒山海，共赢未来</span><span>喜气版 · 国风概念 · 太极 · 功夫 · 山海</span></div>
+  </main>
+</div>
+<script>window.SHOW={"opening":[{"a":0,"b":30,"range":"00:00–00:30","scene":"舞台｜双狮入场·亮相","lines":[{"who":"画外音","text":"鼓点起，瑞狮醒！两头瑞狮，踏春而来——亮相！"}]},{"a":30,"b":70,"range":"00:30–01:10","scene":"舞台｜大区经理四笔点睛","lines":[{"who":"大区经理","text":"一点左眼：青山为基，蓝海为途，Her2稳赢！"},{"who":"大区经理","text":"二点右眼：检测领航，有靶打靶，HR+制胜！"},{"who":"大区经理","text":"三点额头：患者为先，三省同心。"},{"who":"大区经理","text":"四点狮嘴：三品同心，共赢未来！"},{"who":"大区经理","text":"点睛礼成——瑞狮觉醒！"},{"who":"全员","text":"瑞狮觉醒，旗开得胜！"}]},{"a":70,"b":100,"range":"01:10–01:40","scene":"舞台｜双狮高光·十位圈长登台","lines":[{"who":"画外音","text":"瑞狮献福，十圈集结！山海同心，共赢未来！"}]},{"a":100,"b":135,"range":"01:40–02:15","scene":"舞台｜十位圈长小狮群舞","lines":[{"who":"画外音","text":"一圈一旗，一旗一诺；小狮起舞，十圈同心！"}]},{"a":135,"b":165,"range":"02:15–02:45","scene":"舞台｜采青·吐卷轴","lines":[{"who":"画外音","text":"瑞狮采青，采来生机与活力；金口吐卷，吐出两广海南的共同誓言——"},{"who":"大区经理","text":"两广海南——"},{"who":"全员","text":"永保第一！"},{"who":"画外音","text":"永保第一！"}]},{"a":165,"b":180,"range":"02:45–03:00","scene":"舞台｜合影定格·圈长退场·双狮退场","lines":[{"who":"画外音","text":"请摄影老师，定格这一刻！狮醒山海，共赢未来；三品同心，共赴新程！"}]}],"circles":[{"no":"1","name":"花鹅凤韶圈","chapter":"shan","video_title":"凤鸣启新程","video_sub":"30″ 视频｜凤鸣开场·喜气满堂","entry_vo":"山篇·赫双妥——稳如青山！有请花鹅凤韶圈！","exit_vo":"感谢花鹅凤韶圈，掌声送别！下一圈，请准备。","beats":[{"a":0,"b":5,"scene":"晨光·金凤展翅·卷轴","vo":"金凤开嗓，好戏开场！"},{"a":5,"b":14,"scene":"瑞彩盈门·团队亮相·击掌","vo":"花鹅凤韶，喜气盈门；一步一彩，步步生花。"},{"a":14,"b":24,"scene":"青山绿水·守护相伴·患者笑颜","vo":"赫双妥守护全程，青山为基，把安心送到患者身边。"},{"a":24,"b":27,"scene":"举旗·亮相","vo":"凤鸣山海，一鸣惊人！"},{"a":27,"b":30,"scene":"举旗定格","vo":"花鹅凤韶，开门长红！"}],"slogan":[{"a":0,"b":5,"who":"领","text":"花鹅凤韶，为伊赫彩！"},{"a":5,"b":13,"who":"和","text":"赫双妥，稳如山，全程守护心不慌！"},{"a":13,"b":25,"who":"和","text":"花鹅凤韶，凤舞山海；患者为先，开门长红！"}]},{"no":"2","name":"尝鹅奔粤圈","chapter":"shan","video_title":"奔粤尝头彩","video_sub":"30″ 视频｜好事成双·一路头彩","entry_vo":"尝鹅奔粤，好事成双！有请尝鹅奔粤圈！","exit_vo":"感谢尝鹅奔粤圈，掌声送别！下一圈，请准备。","beats":[{"a":0,"b":5,"scene":"明月当空·玉兔引路·卷轴","vo":"尝鹅奔粤，好梦正圆！"},{"a":5,"b":14,"scene":"晨光启程·并肩奔跑·击掌","vo":"一程山水一程歌，同心奔跑不歇脚。"},{"a":14,"b":24,"scene":"患者故事·安心守护·随访陪伴","vo":"赫双妥稳稳守护，让每一步治疗都踏实，让每一个家都安心。"},{"a":24,"b":27,"scene":"举旗·相视而笑","vo":"心往一处想，劲往一处使！"},{"a":27,"b":30,"scene":"举旗定格","vo":"尝鹅奔粤，一路头彩！"}],"slogan":[{"a":0,"b":5,"who":"领","text":"All in，all win！"},{"a":5,"b":13,"who":"和","text":"赫双妥，稳如山，守护全程不慌张！"},{"a":13,"b":25,"who":"和","text":"尝鹅奔粤，奔赴美好；患者为先，步步登高！"}]},{"no":"3","name":"八桂同心圈","chapter":"shan","video_title":"八桂飘香","video_sub":"30″ 视频｜八桂飘香·同心是金","entry_vo":"八桂飘香，同心是金！有请八桂同心圈！","exit_vo":"感谢八桂同心圈，掌声送别！下一圈，请准备。","beats":[{"a":0,"b":5,"scene":"桂花盛开·山水欢歌·卷轴","vo":"八桂花开，香飘山海！"},{"a":5,"b":14,"scene":"十指相扣·并肩而立·击掌","vo":"八桂同心，其利断金；一人添柴，众人添暖。"},{"a":14,"b":24,"scene":"青山叠翠·守护同行·患教陪伴","vo":"青山为基，守护为诺；把每一位患者的冷暖放在心上。"},{"a":24,"b":27,"scene":"举旗·相拥","vo":"同心、同向、同行！"},{"a":27,"b":30,"scene":"举旗定格","vo":"八桂同心，众志成城！"}],"slogan":[{"a":0,"b":5,"who":"领","text":"伊赫领航，八桂昂扬！"},{"a":5,"b":12,"who":"和","text":"赫双妥，稳如山，青山为基心更安！"},{"a":12,"b":25,"who":"和","text":"青山为基，蓝海为途，Her2稳赢！","who_label":"全员","scene_label":"舞台｜山篇合诵"}]},{"no":"4","name":"粤东骐骥圈","chapter":"hai","video_title":"骐骥奔腾","video_sub":"30″ 视频｜骐骥奔腾·一马当先","entry_vo":"海篇·伊赫莱——破浪前行！有请粤东骐骥圈！","exit_vo":"感谢粤东骐骥圈，掌声送别！下一圈，请准备。","beats":[{"a":0,"b":5,"scene":"潮头日出·骏马凌云·卷轴","vo":"潮头日出，骐骥凌云！"},{"a":5,"b":14,"scene":"千里马阵·并肩冲锋·击掌","vo":"粤东骐骥，一马当先；千帆竞发，勇立潮头。"},{"a":14,"b":24,"scene":"海阔天空·用心守护·患者笑颜","vo":"看准方向再出手，伊赫莱助力，为患者闯出一条新航路。"},{"a":24,"b":27,"scene":"击掌·举拳","vo":"敢闯敢拼，说到做到！"},{"a":27,"b":30,"scene":"举旗定格","vo":"粤东骐骥，马到成功！"}],"slogan":[{"a":0,"b":5,"who":"领","text":"潮涌粤东，伊赫叁药！"},{"a":5,"b":13,"who":"和","text":"羊跃新程，同心奋进！"},{"a":13,"b":25,"who":"和","text":"粤东骐骥，乘风破浪；患者为先，旗开得胜！"}]},{"no":"5","name":"粤西冲锋圈","chapter":"hai","video_title":"聚力登顶","video_sub":"30″ 视频｜聚力登顶·极致出彩","entry_vo":"聚沙成塔，冲锋出彩！有请粤西冲锋圈！","exit_vo":"感谢粤西冲锋圈，掌声送别！下一圈，请准备。","beats":[{"a":0,"b":5,"scene":"百川汇海·众人划桨·卷轴","vo":"百川汇海，众人划桨！"},{"a":5,"b":14,"scene":"团队合力·齐声呐喊·击掌","vo":"粤西聚力，聚的是一口气；极致用心，赢的是一份信。"},{"a":14,"b":24,"scene":"浪尖护航·耐心沟通·患者安心","vo":"把难事做细，把细事做透，把每一位患者的托付稳稳接住。"},{"a":24,"b":27,"scene":"举拳·击掌","vo":"没有最好，只有更好！"},{"a":27,"b":30,"scene":"举旗定格","vo":"粤西冲锋，破浪夺旗！"}],"slogan":[{"a":0,"b":5,"who":"领","text":"羊帆聚力，伊赫当先！"},{"a":5,"b":13,"who":"和","text":"伊赫莱，破困局，全力以赴创佳绩！"},{"a":13,"b":25,"who":"和","text":"聚沙成塔，冲锋为赢；粤西冲锋，患者为先！"}]},{"no":"6","name":"逸中六合圈","chapter":"hai","video_title":"六合通达","video_sub":"30″ 视频｜六六大顺·顺遂通达","entry_vo":"六合同春，逸中致远！有请逸中六合圈！","exit_vo":"感谢逸中六合圈，掌声送别！下一圈，请准备。","beats":[{"a":0,"b":5,"scene":"海天一色·春风送暖·卷轴","vo":"六合同春，海晏河清！"},{"a":5,"b":14,"scene":"四方来贺·并肩同行·击掌","vo":"逸中六合，六六大顺；上下同心，左右逢源。"},{"a":14,"b":24,"scene":"帆影点点·全程陪伴·患者笑颜","vo":"把服务做到家门口，把安心送到心坎上，让好日子细水长流。"},{"a":24,"b":27,"scene":"相视而笑·抱拳","vo":"顺风顺水，更靠同心同德！"},{"a":27,"b":30,"scene":"举旗定格","vo":"逸中六合，顺遂通达！"}],"slogan":[{"a":0,"b":5,"who":"领","text":"逸路领航，伊赫必达！"},{"a":5,"b":12,"who":"和","text":"伊赫莱，破困局，稳中求进有奔头！"},{"a":12,"b":25,"who":"和","text":"检测领航，有靶打靶，HR+制胜！","who_label":"全员","scene_label":"舞台｜海篇合诵"}]},{"no":"7","name":"羊羊得亿圈","chapter":"future","video_title":"得亿开泰","video_sub":"30″ 视频｜喜气洋洋·喜事连连","entry_vo":"未来篇·伊赫达——轻装上阵！有请羊羊得亿圈！","exit_vo":"感谢羊羊得亿圈，掌声送别！下一圈，请准备。","beats":[{"a":0,"b":5,"scene":"旭日东升·金羊献瑞·卷轴","vo":"金羊献瑞，喜气洋洋！"},{"a":5,"b":14,"scene":"羊群欢跃·喜报连连·击掌","vo":"羊羊得亿，喜事连连；一份耕耘，亿份收获。"},{"a":14,"b":24,"scene":"轻装前行·笑颜绽放·患教陪伴","vo":"伊赫达一天一片，轻装上阵，让患者把日子过得更自在。"},{"a":24,"b":27,"scene":"举拳·欢呼","vo":"人勤春来早，奋进正当时！"},{"a":27,"b":30,"scene":"举旗定格","vo":"羊羊得亿，喜上加喜！"}],"slogan":[{"a":0,"b":5,"who":"领","text":"桂琼聚力，羊羊得亿！"},{"a":5,"b":13,"who":"和","text":"伊赫达，轻装行，一天一片真省心！"},{"a":13,"b":25,"who":"和","text":"羊羊得亿，喜气盈门；患者为先，福气满堂！"}]},{"no":"8","name":"山海鹏程圈","chapter":"future","video_title":"鹏程万里","video_sub":"30″ 视频｜扶摇直上·万里可期","entry_vo":"大鹏展翅，扶摇直上！有请山海鹏程圈！","exit_vo":"感谢山海鹏程圈，掌声送别！下一圈，请准备。","beats":[{"a":0,"b":5,"scene":"云海翻涌·大鹏展翅·卷轴","vo":"大鹏一日同风起，扶摇直上九万里！"},{"a":5,"b":14,"scene":"山海相拥·团队奔跑·击掌","vo":"山高人为峰，海阔心为岸；山海鹏程，一路向前。"},{"a":14,"b":24,"scene":"朝阳大道·患者回归生活·陪伴","vo":"伊赫达助力轻装前行，陪伴患者走出病房、走回生活、走向远方。"},{"a":24,"b":27,"scene":"展臂·击掌","vo":"心有山海，志在鹏程！"},{"a":27,"b":30,"scene":"举旗定格","vo":"山海鹏程，万里可期！"}],"slogan":[{"a":0,"b":5,"who":"领","text":"真诚筑信，激情破浪！"},{"a":5,"b":13,"who":"和","text":"勇气登顶，再攀新峰！"},{"a":13,"b":25,"who":"和","text":"山海鹏程，万里可期；患者为先，一路生花！"}]},{"no":"9","name":"羊启新程圈","chapter":"future","video_title":"新程长虹","video_sub":"30″ 视频｜羊启新程·一路长虹","entry_vo":"羊启新程，喜气洋洋！有请羊启新程圈！","exit_vo":"感谢羊启新程圈，掌声送别！下一圈，请准备。","beats":[{"a":0,"b":5,"scene":"春风得意·昂首阔步·卷轴","vo":"羊启新程，春风得意！"},{"a":5,"b":14,"scene":"携手并肩·欢呼击掌·笑脸墙","vo":"把辛苦酿成甜，把汗水变成笑；羊启新程，越干越有劲！"},{"a":14,"b":24,"scene":"温暖陪伴·患者绽放笑容·合影","vo":"把患者的每一个笑容，当作我们最亮的奖章。"},{"a":24,"b":27,"scene":"抱拳·欢呼","vo":"笑口常开，好运常来！"},{"a":27,"b":30,"scene":"举旗定格","vo":"羊启新程，一路长虹！"}],"slogan":[{"a":0,"b":5,"who":"领","text":"佛江珠上展雄风，羊启新程贯长虹！"},{"a":5,"b":13,"who":"和","text":"凝心聚力向前冲，伊赫双耀我称雄！"},{"a":13,"b":25,"who":"和","text":"羊启新程，一路长虹；患者为先，再立新功！"}]},{"no":"10","name":"羊帆起航圈","chapter":"future","video_title":"扬帆起航","video_sub":"30″ 视频｜十帆同向·共赴远方","entry_vo":"十圈收官，羊帆起航！有请羊帆起航圈！","exit_vo":"感谢羊帆起航圈，掌声送别！","beats":[{"a":0,"b":5,"scene":"东方既白·千帆竞发·卷轴","vo":"潮平两岸阔，风正一帆悬！"},{"a":5,"b":14,"scene":"十圈旗汇合·击掌·相拥","vo":"十圈同心，十帆同向；羊帆起航，共赴远方。"},{"a":14,"b":24,"scene":"朝阳海面·患者与家人同行·笑脸","vo":"带着患者的期盼起航，伊赫达让每一步都更轻松、更从容。"},{"a":24,"b":27,"scene":"举拳·抱拳","vo":"心有所向，行必能至！"},{"a":27,"b":30,"scene":"举旗定格·十圈旗同框","vo":"羊帆起航，领峰未来！"}],"slogan":[{"a":0,"b":5,"who":"领","text":"羊帆起航，伊赫飞扬！"},{"a":5,"b":13,"who":"和","text":"同心聚力，共创辉煌！"},{"a":13,"b":25,"who":"和","text":"羊帆起航，乘风破浪；共赢未来，再创辉煌！"}]}],"finale":[{"a":0,"b":18,"range":"18:00–18:18","scene":"舞台｜全场起立·十圈合拢","lines":[{"who":"画外音","text":"十圈旗起，山海聚势！全体起立——有请大区经理！"},{"who":"大区经理","text":"两广海南！十圈同心，共赢未来！"},{"who":"全员","text":"同心！共赢！"}],"size":""},{"a":18,"b":36,"range":"18:18–18:36","scene":"舞台｜大屏山篇点亮·全员握拳","lines":[{"who":"大区经理","text":"山为基！"},{"who":"全员","text":"赫双妥，稳如山！青山为基，蓝海为途，Her2稳赢！"}],"size":"big"},{"a":36,"b":54,"range":"18:36–18:54","scene":"舞台｜大屏海篇点亮·圈旗前压","lines":[{"who":"大区经理","text":"海为途！"},{"who":"全员","text":"伊赫莱，破困局！检测领航，有靶打靶，HR+制胜！"}],"size":"big"},{"a":54,"b":72,"range":"18:54–19:12","scene":"舞台｜大屏未来篇点亮·十圈举旗","lines":[{"who":"大区经理","text":"未来为来！"},{"who":"全员","text":"伊赫达，轻装行！一天一片，轻装上路，好日子更有奔头！"}],"size":"big"},{"a":72,"b":84,"range":"19:12–19:24","scene":"舞台｜三色灯光合一·大区居中","lines":[{"who":"大区经理","text":"山、海、未来，三脉同源；赫双妥、伊赫莱、伊赫达，三品同心！"}],"size":""},{"a":84,"b":94,"range":"19:24–19:34","scene":"舞台｜全员面向观众齐声","lines":[{"who":"全员","text":"狮醒山海，共赢未来！患者为先，同心致远！"}],"size":"big"},{"a":94,"b":104,"range":"19:34–19:44","scene":"舞台｜大区举卷轴·十圈聚拢","lines":[{"who":"大区经理","text":"两广海南——"},{"who":"全员","text":"永保第一！永保第一！"}],"size":"scroll"},{"a":104,"b":120,"range":"19:44–20:00","scene":"舞台｜全员合影·定格","lines":[{"who":"大区经理","text":"请摄影老师，定格！"}],"size":""}],"finScreen":{"s18":["十圈同心 · 共赢未来","18:00–18:18 · 集结"],"s36":["山 · 赫双妥","稳如山｜全程守护，安心相伴"],"s54":["海 · 伊赫莱","破浪行｜看准方向，全力以赴"],"s72":["未来 · 伊赫达","轻装行｜一天一片，轻松前行"],"s84":["三脉同源 · 三品同心","山 · 海 · 未来，一条心"],"s94":["狮醒山海，共赢未来！","患者为先，同心致远"],"s104":["两广海南 · 永保第一","卷轴收束｜共赢未来"],"s0":["狮醒山海 · 共赢未来","合影定格｜20:00"]}};</script>
+<script>
+/* 山海·未来｜舞台示意 SVG 动画
+   每队 6 人（1 名圈长 + 5 名成员）· 90 秒 = 登场 20″ + 风采 60″（30″ 视频 + 25″ 口号 + 5″ 定格）+ 退场 10″
+*/
+(function(){
+'use strict';
+const NS='http://www.w3.org/2000/svg';
+const $=s=>document.querySelector(s);
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const lerp=(a,b,k)=>a+(b-a)*k;
+const norm=(t,a,b)=>clamp((t-a)/(b-a),0,1);
+const smooth=k=>k*k*(3-2*k);
+const ease=k=>smooth(clamp(k,0,1));
+const seg=(t,a,b)=>ease(norm(t,a,b));
+const mix=(a,b,k)=>Array.isArray(a)?a.map((v,i)=>mix(v,b[i],k)):(typeof a==='number'?lerp(a,b,k):(k<.5?a:b));
+const fmt=s=>{s=Math.max(0,Math.min(1200,s));const m=Math.floor(s/60),sec=Math.floor(s%60);return String(m).padStart(2,'0')+':'+String(sec).padStart(2,'0');};
+const d2r=d=>d*Math.PI/180;
+const dir=d=>({x:Math.sin(d2r(d)),y:Math.cos(d2r(d))});
+const pulse=(t,c,w)=>{const x=Math.abs(t-c)/w;return x<1?Math.pow(1-x,2):0;};
+const wave=(t,c,w)=>{const x=(t-c)/w;return x>-1&&x<1?Math.cos(x*Math.PI/2):0;};
+function E(tag,attrs,parent){const el=document.createElementNS(NS,tag);if(attrs)for(const k in attrs)el.setAttribute(k,attrs[k]);if(parent)parent.appendChild(el);return el;}
+function setLine(el,x1,y1,x2,y2){el.setAttribute('x1',x1.toFixed(2));el.setAttribute('y1',y1.toFixed(2));el.setAttribute('x2',x2.toFixed(2));el.setAttribute('y2',y2.toFixed(2));}
+function mixPose(a,b,k){
+  const out=Object.assign({},a);['x','y','scale','rot','lean','head','bob','mouth','flagTilt','fan','fanAngle','mic','brush','flag','fanOn','mini','opacity'].forEach(key=>{
+    if(a[key]!==undefined||b[key]!==undefined){
+      const av=a[key]!==undefined?a[key]:(b[key]||0), bv=b[key]!==undefined?b[key]:(a[key]||0);
+      out[key]=mix(av,bv,k);
+    }
+  });
+  ['armL','armR','legL','legR'].forEach(key=>{ if(a[key]||b[key]) out[key]=mix(a[key]||b[key],b[key]||a[key],k); });
+  return out;
+}
+function withBase(x,y,scale,extra){return Object.assign({x,y,scale,rot:0,lean:0,head:0,bob:0,mouth:0,armL:[-10,-4],armR:[10,4],legL:[-3,0],legR:[3,0],flag:false,mic:false,brush:false,fanOn:false,mini:false,fan:0,fanAngle:-50,flagTilt:-6,opacity:1},extra||{});}
+
+/* ---------------- Rig：极简国风小人 · 只以衣着区分（无五官 / 无手足 / 无配饰） ---------------- */
+class Rig{
+  constructor(layer,style){
+    this.style=Object.assign({robe:'#FFF1D6',shade:'#F2DDB8',trim:'#63C7AA',skin:'#F6D5B2',hair:'#2A1B14'},style||{});
+    const g=this.g=E('g',{},layer),s=this.style;
+    E('ellipse',{cx:0,cy:2,rx:25,ry:6,fill:'rgba(10,3,2,.42)'},g);
+    // 袍身：A 字长袍，衣摆及地（无脚）
+    E('path',{d:'M -15 -96 Q 0 -102 15 -96 L 25 -5 Q 0 3 -25 -5 Z',fill:s.robe,stroke:'#2E150E','stroke-width':2.2,'stroke-linejoin':'round'},g);
+    this.hemTrim=E('path',{d:'M -21.6 -17 Q 0 -10 21.6 -17',fill:'none',stroke:s.trim,'stroke-width':4,'stroke-linecap':'round'},g);
+    this.belt=E('line',{x1:-17.5,y1:-58,x2:17.5,y2:-58,stroke:s.trim,'stroke-width':6,'stroke-linecap':'round'},g);
+    E('path',{d:'M -8.5 -95 L 0 -79 L 8.5 -95 M 0 -79 L 0 -60',fill:'none',stroke:'#2E150E','stroke-width':2.2,'stroke-linecap':'round','stroke-linejoin':'round'},g);
+    // 双袖：手臂只以衣袖表达（无手）
+    this.slLO=E('path',{fill:'none',stroke:'#2E150E','stroke-width':16,'stroke-linecap':'round','stroke-linejoin':'round'},g);
+    this.slRO=E('path',{fill:'none',stroke:'#2E150E','stroke-width':16,'stroke-linecap':'round','stroke-linejoin':'round'},g);
+    this.slL=E('path',{fill:'none',stroke:s.shade,'stroke-width':12,'stroke-linecap':'round','stroke-linejoin':'round'},g);
+    this.slR=E('path',{fill:'none',stroke:s.shade,'stroke-width':12,'stroke-linecap':'round','stroke-linejoin':'round'},g);
+    // 头：素圆 + 发髻（无五官）
+    const h=E('g',{transform:'translate(0,-112)'},g);
+    E('circle',{r:17.5,fill:s.skin,stroke:'#2E150E','stroke-width':2},h);
+    E('path',{d:'M -17.5 -1.5 A 17.5 17.5 0 0 1 17.5 -1.5 Q 9 -8.5 0 -8.5 Q -9 -8.5 -17.5 -1.5 Z',fill:s.hair},h);
+    E('circle',{cx:0,cy:-19,r:6.6,fill:s.hair},h);
+    g.style.display='none';this.on=false;
+  }
+  setAccent(c){ if(this.style.trim===c)return; this.style.trim=c; this.belt.setAttribute('stroke',c); this.hemTrim.setAttribute('stroke',c); }
+  draw(p){
+    const g=this.g;
+    if(!p||p.visible===false){ if(this.on){this.on=false;g.style.display='none';} return; }
+    if(!this.on){this.on=true;g.style.display='';}
+    const sc=(p.scale||1)*1.12;
+    const rot=(p.rot||0)+(p.lean||0)*1.6+(p.sway||0);
+    g.setAttribute('opacity',(p.opacity===undefined?1:p.opacity).toFixed(2));
+    g.setAttribute('transform',`translate(${p.x.toFixed(1)},${(p.y+(p.bob||0)).toFixed(1)}) rotate(${rot.toFixed(1)}) scale(${sc.toFixed(3)})`);
+    const aL=p.armL||[-10,-4], aR=p.armR||[10,4];
+    let d=dir(aL[0]);const eLx=-13.5+d.x*26,eLy=-88+d.y*26;d=dir(aL[1]);const wLx=eLx+d.x*24,wLy=eLy+d.y*24;
+    const dl=`M -13.5 -88 L ${eLx.toFixed(1)} ${eLy.toFixed(1)} L ${wLx.toFixed(1)} ${wLy.toFixed(1)}`;
+    this.slLO.setAttribute('d',dl);this.slL.setAttribute('d',dl);
+    d=dir(aR[0]);const eRx=13.5+d.x*26,eRy=-88+d.y*26;d=dir(aR[1]);const wRx=eRx+d.x*24,wRy=eRy+d.y*24;
+    const dr=`M 13.5 -88 L ${eRx.toFixed(1)} ${eRy.toFixed(1)} L ${wRx.toFixed(1)} ${wRy.toFixed(1)}`;
+    this.slRO.setAttribute('d',dr);this.slR.setAttribute('d',dr);
+  }
+}
+
+/* ---------------- Lion Rig ---------------- */
+class LionRig{
+  constructor(layer,o){
+    this.o=Object.assign({body:'#B3372A',body2:'#8F2A20',mane:'#E0A45C',mane2:'#F1D29B',face:'#F6E2BC',nose:'#7A1F1A',accent:'#2F6B5A',name:'A'},o||{});
+    this.ph=this.o.name==='A'?0:1.7;
+    const s=this.o,g=this.g=E('g',{},layer);
+    this.shadow=E('ellipse',{cx:0,cy:3,rx:58,ry:10,fill:'rgba(0,0,0,.36)'},g);
+    // far legs
+    this.fl1=E('line',{stroke:s.body2,'stroke-width':10,'stroke-linecap':'round'},g);
+    this.fl2=E('line',{stroke:s.body2,'stroke-width':10,'stroke-linecap':'round'},g);
+    this.fl3=E('line',{stroke:s.body2,'stroke-width':10,'stroke-linecap':'round'},g);
+    this.fl4=E('line',{stroke:s.body2,'stroke-width':10,'stroke-linecap':'round'},g);
+    // tail
+    this.tail=E('path',{fill:'none',stroke:s.mane,'stroke-width':8,'stroke-linecap':'round'},g);
+    this.tailTuft=E('circle',{r:7,fill:s.mane2},g);
+    // body
+    this.body=E('ellipse',{cx:-4,cy:-64,rx:46,ry:29,fill:s.body},g);
+    this.belly=E('ellipse',{cx:2,cy:-54,rx:34,ry:17,fill:'rgba(248,240,226,.14)'},g);
+    this.blanket=E('path',{d:'M -30 -80 Q -2 -93 24 -78 L 16 -50 Q -8 -42 -34 -54 Z',fill:s.accent,stroke:'#E2B46E','stroke-width':2},g);
+    E('circle',{cx:-6,cy:-66,r:9,fill:'none',stroke:'#E2B46E','stroke-width':1.8},g);
+    E('circle',{cx:-6,cy:-66,r:3.5,fill:'#E2B46E'},g);
+    // near legs
+    this.nl1=E('line',{stroke:s.body,'stroke-width':11,'stroke-linecap':'round'},g);
+    this.nl2=E('line',{stroke:s.body,'stroke-width':11,'stroke-linecap':'round'},g);
+    this.nl3=E('line',{stroke:s.body,'stroke-width':11,'stroke-linecap':'round'},g);
+    this.nl4=E('line',{stroke:s.body,'stroke-width':11,'stroke-linecap':'round'},g);
+    this.paw1=E('circle',{r:5.6,fill:s.mane2},g);this.paw2=E('circle',{r:5.6,fill:s.mane2},g);this.paw3=E('circle',{r:5.6,fill:s.mane2},g);this.paw4=E('circle',{r:5.6,fill:s.mane2},g);
+    // head
+    this.headG=E('g',{},g);
+    // mane circles (behind face)
+    this.maneCircles=[];
+    for(let i=0;i<12;i++){const a=i/12*Math.PI*2;this.maneCircles.push(E('circle',{cx:(Math.cos(a)*27).toFixed(2),cy:(Math.sin(a)*27).toFixed(2),r:11,fill:i%2?s.mane2:s.mane},this.headG));}
+    // ears / horn
+    E('path',{d:'M -22 -22 L -32 -40 L -12 -33 Z',fill:s.mane},this.headG);
+    E('path',{d:'M 22 -22 L 32 -40 L 12 -33 Z',fill:s.mane},this.headG);
+    E('path',{d:'M 0 -40 Q -9 -52 0 -62 Q 9 -52 0 -40 Z',fill:'#E2B46E'},this.headG);
+    E('circle',{r:25,fill:s.face,stroke:s.mane,'stroke-width':3},this.headG);
+    // forehead mirror
+    E('circle',{cx:0,cy:-14,r:5,fill:'#B3372A',stroke:'#E2B46E','stroke-width':1.5},this.headG);
+    // eyes
+    this.eyeL=E('ellipse',{cx:-9.5,cy:-3.5,rx:7,ry:6.2,fill:'#FFF9EE',stroke:s.body2,'stroke-width':1.5},this.headG);
+    this.eyeR=E('ellipse',{cx:9.5,cy:-3.5,rx:7,ry:6.2,fill:'#FFF9EE',stroke:s.body2,'stroke-width':1.5},this.headG);
+    this.pupL=E('circle',{cx:-8,cy:-3,r:3.3,fill:'#17221C'},this.headG);
+    this.pupR=E('circle',{cx:8,cy:-3,r:3.3,fill:'#17221C'},this.headG);
+    E('path',{d:'M -19 -11 Q -10 -17 -2 -11',fill:'none',stroke:s.body2,'stroke-width':2.6,'stroke-linecap':'round'},this.headG);
+    E('path',{d:'M 19 -11 Q 10 -17 2 -11',fill:'none',stroke:s.body2,'stroke-width':2.6,'stroke-linecap':'round'},this.headG);
+    // nose
+    E('ellipse',{cx:0,cy:8,rx:6,ry:3.8,fill:s.nose},this.headG);
+    // mouth upper + lower jaw
+    E('path',{d:'M -14 12 Q 0 19 14 12',fill:'none',stroke:s.body2,'stroke-width':3,'stroke-linecap':'round'},this.headG);
+    this.jawG=E('g',{},this.headG);
+    E('path',{d:'M -15 13 Q 0 31 15 13 Q 0 21 -15 13 Z',fill:s.nose,stroke:'#E2B46E','stroke-width':1.4},this.jawG);
+    E('path',{d:'M -7 20 L -4 25 L -1 20 Z M 1 20 L 4 25 L 7 20 Z',fill:'#FFF6E4'},this.jawG);
+    // whiskers
+    E('path',{d:'M -25 10 Q -35 8 -40 12 M -25 14 Q -34 17 -38 22 M 25 10 Q 35 8 40 12 M 25 14 Q 34 17 38 22',fill:'none',stroke:s.mane2,'stroke-width':1.6,'stroke-linecap':'round'},this.headG);
+    this.g.style.display='none';
+  }
+  draw(p,t){
+    const g=this.g,s=this.o;if(!p||p.visible===false){g.style.display='none';return;}
+    g.style.display='';
+    g.setAttribute('transform',`translate(${p.x.toFixed(2)},${(p.y+(p.bob||0)).toFixed(2)}) rotate(${(p.rot||0).toFixed(2)}) scale(${((p.dir||1)*(p.scale||1)).toFixed(3)},${(p.scale||1).toFixed(3)})`);
+    const ph=p.phase||0;
+    // legs: alternate pairs
+    const leg=(el,paw,hx,hy,off,amp)=>{
+      const sw=Math.sin(ph+off)*amp, lift=Math.max(0,Math.cos(ph+off))*amp*1.25;
+      const fx=hx+sw*10, fy=-2-lift*11;
+      el.setAttribute('x1',hx);el.setAttribute('y1',hy);el.setAttribute('x2',fx.toFixed(1));el.setAttribute('y2',fy.toFixed(1));
+      paw.setAttribute('cx',fx.toFixed(1));paw.setAttribute('cy',(fy+2).toFixed(1));
+    };
+    leg(this.fl1,{setAttribute(){}}, -28,-52,Math.PI,1); // shadow paws skip via dummy? replaced below
+    // Use actual paws only for near legs; far legs no paw circles (paw dummy prevented error)
+    leg(this.fl2,{setAttribute(){}}, 28,-50,Math.PI+1.2,1);
+    leg(this.fl3,{setAttribute(){}}, -18,-50,0,1);
+    leg(this.fl4,{setAttribute(){}}, 38,-50,1.2,1);
+    leg(this.nl1,this.paw1,-34,-50,Math.PI+0.6,1.1);
+    leg(this.nl2,this.paw2,-20,-48,Math.PI,1.0);
+    leg(this.nl3,this.paw3,24,-48,0.5,1.0);
+    leg(this.nl4,this.paw4,38,-48,0,1.1);
+    // tail
+    const tw=Math.sin(t*5+this.ph)*10;
+    this.tail.setAttribute('d',`M -46 -72 Q -70 ${-86+tw} -80 -102 Q -74 -112 -66 ${-102+tw*.4}`);
+    this.tailTuft.setAttribute('cx',-66);this.tailTuft.setAttribute('cy',-102+tw*.4);
+    // body squash
+    const sq=(p.squash||0);
+    this.body.setAttribute('ry',(29-sq*5).toFixed(1));
+    // blanket static
+    // head
+    const hd=p.headTilt||0, nod=p.nod||0;
+    this.headG.setAttribute('transform',`translate(${52+ (p.headX||0)},${-94+nod}) rotate(${hd})`);
+    const mk=(p.mouth||0);
+    this.jawG.setAttribute('transform',`translate(0,${(mk*10).toFixed(1)}) rotate(${(mk*8).toFixed(1)},0,12)`);
+    const eye=(p.eye===undefined?1:p.eye);
+    this.eyeL.setAttribute('ry',(6.2*clamp(eye,.12,1)).toFixed(2));this.eyeR.setAttribute('ry',(6.2*clamp(eye,.12,1)).toFixed(2));
+    this.pupL.setAttribute('ry',(3.3*clamp(eye,.25,1)).toFixed(2));this.pupR.setAttribute('ry',(3.3*clamp(eye,.25,1)).toFixed(2));
+  }
+}
+
+/* ---------------- stage setup ---------------- */
+const stage=$('#stage');
+const L={
+  lions:$('#layerLions'),open:$('#layerOpenLeaders'),manager:$('#layerManager'),team:$('#layerTeam'),fx:$('#layerFx'),backFlags:$('#layerBackFlags')
+};
+const ACC={shan:'#63C7AA',hai:'#FFC15A',future:'#FF7A5C',gold:'#FFD06A'};
+const managerRig=new Rig(L.manager,{robe:'#F0B23E',shade:'#E3A22F',trim:'#9B1C16'});
+const teamMems=[0,1,2,3,4].map(()=>new Rig(L.team,{robe:'#FFF1D6',shade:'#F4E0BE',trim:ACC.shan}));
+const teamLeader=new Rig(L.team,{robe:'#D92B24',shade:'#C0211B',trim:'#FFD06A'});
+const openLeaders=Array.from({length:10},()=>new Rig(L.open,{robe:'#D92B24',shade:'#C0211B',trim:'#FFD06A'}));
+const lionA=new LionRig(L.lions,{body:'#B3372A',body2:'#84271E',mane:'#E0A45C',mane2:'#F3D8A8',face:'#F6E2BC',nose:'#7A1F1A',accent:'#2F6B5A',name:'A'});
+const lionB=new LionRig(L.lions,{body:'#C68F3C',body2:'#94672B',mane:'#B3372A',mane2:'#E9C0A0',face:'#F7E7C8',nose:'#6F2A1E',accent:'#B3372A',name:'B'});
+
+// back flags (finale)
+const backFlagEls=[];
+for(let i=0;i<10;i++){
+  const g=E('g',{},L.backFlags);
+  E('line',{x1:0,y1:0,x2:0,y2:-186,stroke:'#C9A05E','stroke-width':2.6,'stroke-linecap':'round'},g);
+  E('path',{d:'M 0 -186 L 28 -178 L 0 -168 Z',fill:'#C9A05E'},g);
+  const c=E('path',{d:'M 2 -182 C 16 -188 28 -174 42 -180 L 40 -130 C 26 -124 16 -138 2 -132 Z',fill:i<3?ACC.shan:(i<6?ACC.hai:ACC.future),opacity:.9,stroke:'#F2D29B','stroke-width':1},g);
+  const tx=E('text',{x:8,y:-154,'font-size':15,'font-weight':800,fill:'#FFF6E4','font-family':'Noto Sans SC, sans-serif'},g);tx.textContent=String(i+1);
+  g.style.display='none';backFlagEls.push({g,cloth:c,tx,idx:i});
+}
+// confetti (festive ambient)
+const confLayer=$('#layerConfetti'), confetti=[];
+(function(){
+  const cols=['#FFD06A','#FFE7B0','#FF8C5A','#FF4D3D','#FFF3D6','#FFC15A'];
+  for(let i=0;i<46;i++){
+    const round=i%3===0;
+    const el=round?E('circle',{r:2.2+Math.random()*2.4,fill:cols[i%cols.length],opacity:.55+Math.random()*.35},confLayer):E('rect',{width:4+Math.random()*4,height:8+Math.random()*7,rx:1.2,fill:cols[i%cols.length],opacity:.55+Math.random()*.35},confLayer);
+    confetti.push({el,x:Math.random()*1200,y:Math.random()*720,v:18+Math.random()*26,drift:14+Math.random()*24,ph:Math.random()*6.28,sw:Math.random()*6.28,sp:1+Math.random()*2.2});
+  }
+})();
+function renderConfetti(rt){
+  for(const c of confetti){
+    const y=((c.y+rt*c.v)%760)-20;
+    const x=c.x+Math.sin(rt*.8+c.ph)*c.drift;
+    c.el.setAttribute('transform',`translate(${x.toFixed(1)},${y.toFixed(1)}) rotate(${((rt*80*c.sp+c.ph*40)%360).toFixed(1)})`);
+  }
+}
+// greens & scroll
+const greensG=E('g',{},L.fx);
+E('rect',{x:-42,y:-26,width:84,height:26,rx:4,fill:'#2B3A32',stroke:'#C9A05E','stroke-width':1.5},greensG);
+E('ellipse',{cx:0,cy:-29,rx:30,ry:8,fill:'#E9D9B8'},greensG);
+[['#4E8B52',-14,-34,18,10],['#6BAE62',2,-37,19,11],['#3F7A48',15,-32,16,9],['#7DBB65',-4,-42,15,9]].forEach(a=>E('ellipse',{cx:a[1],cy:a[2],rx:a[3],ry:a[4],fill:a[0],transform:`rotate(${(a[1]*2)} ${a[1]} ${a[2]})`},greensG));
+greensG.style.display='none';
+const scrollG=E('g',{},L.fx);
+const scrollPaper=E('rect',{x:-100,y:-25,width:200,height:50,rx:3,fill:'#F7EDD8',stroke:'#B7843F','stroke-width':1.5},scrollG);
+const scrollRodL=E('line',{x1:-100,y1:-31,x2:-100,y2:31,stroke:'#6B3F20','stroke-width':5,'stroke-linecap':'round'},scrollG);
+const scrollRodR=E('line',{x1:100,y1:-31,x2:100,y2:31,stroke:'#6B3F20','stroke-width':5,'stroke-linecap':'round'},scrollG);
+const scrollTxt=E('text',{x:0,y:9,'text-anchor':'middle','font-size':25,'font-weight':900,fill:'#8A251C','font-family':'Noto Serif SC, serif','letter-spacing':2},scrollG);scrollTxt.textContent='两广海南 永保第一';
+scrollG.style.display='none';
+const flashEl=$('#flash');
+function disp(el,on){ if(el.__d!==on){el.__d=on;el.style.display=on?'':'none';} }
+function setFlash(v){const s=v.toFixed(3);if(flashEl.__f!==s){flashEl.__f=s;flashEl.setAttribute('opacity',s);}}
+function renderScroll(o){
+  const on=!!(o&&o.show);disp(scrollG,on);
+  if(!on)return;
+  scrollG.setAttribute('opacity',o.opacity===undefined?1:o.opacity);
+  const w=Math.max(14,o.w||100), h=o.h||48;
+  scrollPaper.setAttribute('x',(-w).toFixed(1));scrollPaper.setAttribute('width',(2*w).toFixed(1));scrollPaper.setAttribute('height',h);scrollPaper.setAttribute('y',(-h/2).toFixed(1));
+  scrollRodL.setAttribute('x1',-w);scrollRodL.setAttribute('x2',-w);scrollRodR.setAttribute('x1',w);scrollRodR.setAttribute('x2',w);
+  scrollTxt.setAttribute('opacity',clamp((w-78)/34,0,1).toFixed(2));
+  scrollG.setAttribute('transform',`translate(${o.x.toFixed(1)},${o.y.toFixed(1)}) rotate(${(o.rot||0).toFixed(2)}) scale(${(o.scale||1).toFixed(2)})`);
+}
+
+/* ---------------- screen ---------------- */
+const scr={k:$('#scrKicker'),t:$('#scrTitle'),s:$('#scrSub'),bar:$('#scrBar'),kv:null,tv:null,sv:null,sz:0,pw:-1,acc:null};
+let curAccent='';
+function setStageAccent(c){ if(c===curAccent)return; curAccent=c; stage.style.setProperty('--accent',c); }
+function setScreen(o){
+  const acc=o.accent||ACC.gold;
+  if(acc!==scr.acc){ scr.acc=acc; setStageAccent(acc); scr.bar.setAttribute('fill',acc); scr.k.setAttribute('fill',acc); }
+  if(o.k!==undefined&&o.k!==scr.kv){scr.kv=o.k;scr.k.textContent=o.k;}
+  if(o.t!==undefined&&o.t!==scr.tv){scr.tv=o.t;scr.t.textContent=o.t;}
+  if(o.s!==undefined&&o.s!==scr.sv){scr.sv=o.s;scr.s.textContent=o.s;}
+  const size=o.titleSize||38; if(size!==scr.sz){scr.sz=size;scr.t.setAttribute('font-size',size);}
+  const pw=Math.round(clamp(o.p||0,0,1)*1080)/2;
+  if(pw!==scr.pw){scr.pw=pw;scr.bar.setAttribute('width',pw);}
+}
+const now={};
+const cn=['一','二','三','四','五','六','七','八','九','十'];
+const cnNo=n=>n+'圈';
+
+/* ---------------- common poses ---------------- */
+function neutral(x,y,scale,extra){return withBase(x,y,scale,Object.assign({armL:[-10,-4],armR:[10,4],legL:[-3,0],legR:[3,0],head:0},extra||{}));}
+function walker(x,y,scale,phase,energy,extra){
+  const s=Math.sin(phase), liftL=Math.max(0,s), liftR=Math.max(0,-s);
+  return withBase(x,y+(-Math.abs(Math.cos(phase))*(2.4*energy)),scale,Object.assign({
+    legL:[-3-liftL*17, 0+liftL*30], legR:[3+liftR*17, 0-liftR*30],
+    armL:[-10-16*energy*s,-6-8*energy*Math.max(0,-s)], armR:[10+16*energy*s,6+8*energy*Math.max(0,s)],
+    lean:energy*1.5*s, head:energy*1.6*s, bob:0, sway:energy*2.6*s
+  },extra||{}));
+}
+function listenPose(x,y,scale,extra){return withBase(x,y,scale,Object.assign({armL:[-30,70],armR:[30,-70],legL:[-4,0],legR:[4,0],lean:-1,head:-2},extra||{}));}
+function micLeaderPose(x,y,scale,flagTilt,extra){return withBase(x,y,scale,Object.assign({armL:[98,-154],armR:[142,166],mic:true,flag:true,flagTilt:-4,legL:[-5,0],legR:[5,0],lean:2,head:-2},extra||{}));}
+function fistAllPose(x,y,scale,extra){return withBase(x,y,scale,Object.assign({armL:[-16,110],armR:[150,172],legL:[-7,0],legR:[7,0],lean:3,head:-4},extra||{}));}
+function bothUpPose(x,y,scale,extra){return withBase(x,y,scale,Object.assign({armL:[-152,-172],armR:[152,172],legL:[-7,0],legR:[7,0],lean:-2,head:-5},extra||{}));}
+function wavePose(x,y,scale,extra){return withBase(x,y,scale,Object.assign({armL:[-78,-30],armR:[78,30],legL:[-7,0],legR:[7,0],lean:-4,head:-3},extra||{}));}
+
+/* ---------------- OPENING 0..180 ---------------- */
+const OPEN_LEADER_X=[235,315,395,475,555,645,725,805,885,965];
+function openBeatTitle(T){
+  if(T<30)return['双狮入场 · 亮相','00:00–00:30'];
+  if(T<70)return['大区经理 · 四笔点睛','00:30–01:10'];
+  if(T<100)return['瑞狮献福 · 十圈集结','01:10–01:40'];
+  if(T<135)return['十位圈长 · 小狮群舞','01:40–02:15'];
+  if(T<165)return['采青 · 吐卷轴','02:15–02:45'];
+  return['合影定格 · 双狮退场','02:45–03:00'];
+}
+function renderOpening(T){
+  // visibility
+  teamMems.forEach(r=>r.draw(null));teamLeader.draw(null);
+  backFlagEls.forEach(b=>disp(b.g,false));disp(greensG,false);
+  // screen
+  const bt=openBeatTitle(T);
+  setScreen({k:'总起 · 点睛启狮',t:bt[0],s:bt[1],p:T/180,accent:ACC.gold,titleSize:38});
+  // lions
+  let a,b;
+  if(T<30){
+    const k=seg(T,0,22);const ph=T*7.5;
+    a={x:lerp(-130,452,k),y:646,dir:1,scale:1.0,phase:ph,bob:-Math.abs(Math.sin(ph))*5*(1-seg(T,24,30)),rot:-8*Math.sin(seg(T,22,30)*Math.PI),mouth:.5+.5*Math.sin(ph*2),eye:1,headTilt:Math.sin(T*3)*4+8,headY:0};
+    b={x:lerp(1330,772,k),y:646,dir:-1,scale:1.0,phase:ph+1.4,bob:-Math.abs(Math.sin(ph+1.4))*5*(1-seg(T,24,30)),rot:7*Math.sin(seg(T,22,30)*Math.PI),mouth:.35+.35*Math.sin(ph*2+1),eye:1,headTilt:Math.sin(T*3+1)*4+8};
+    b.x=lerp(1330,772,k); // ensure
+  } else if(T<70){
+    const k=seg(T,70,86);
+    const blinks=Math.max(pulse(T,42,.5),pulse(T,50,.5),pulse(T,58,.5),pulse(T,65,.5));
+    a={x:lerp(452,140,k),y:646,dir:1,scale:1.0,phase:T*3,bob:Math.sin(T*3)*1.6,rot:-3*Math.sin(T*2.4),mouth:(blinks>0?.85:.3+.25*Math.sin(T*5)),eye:1-blinks*.85,headTilt:5+Math.sin(T*2.2)*4};
+    b={x:lerp(772,1100,k),y:646,dir:-1,scale:1.0,phase:T*3+1.4,bob:Math.sin(T*3+1)*1.6,rot:3*Math.sin(T*2.4+.6),mouth:.25+.25*Math.sin(T*4+1),eye:1,headTilt:4+Math.sin(T*2.2+.8)*4};
+    // note: from 70 onward they head to sides; handled below for T>=70 properly
+    if(T>=70){ a.x=lerp(452,140,seg(T,70,86)); b.x=lerp(772,1100,seg(T,70,86)); }
+  } else if(T<135){
+    const k=seg(T,70,86), ph=T*5.6;
+    const bounce=(T>=100&&T<135)?Math.abs(Math.sin((T-100)*2.85)):0;
+    a={x:140,y:646,dir:1,scale:.98,phase:ph,bob:-bounce*5+Math.sin(T*3)*1.4,rot:-4+Math.sin(T*5)*3,mouth:.35+.35*Math.sin(T*7),eye:1,headTilt:6+Math.sin(T*4.2)*6};
+    b={x:1100,y:646,dir:-1,scale:.98,phase:ph+1.4,bob:-Math.abs(Math.sin((T-100)*2.85+1.2))*5*(T>=100?1:0)+Math.sin(T*3+1)*1.4,rot:4-Math.sin(T*5)*3,mouth:.3+.3*Math.sin(T*7+1),eye:1,headTilt:6+Math.sin(T*4.2+1)*6};
+    // when T<100 use passing entry positions from above? T in 70..100 falls here; override x using k
+    if(T<100){ a.x=lerp(452,140,k); b.x=lerp(772,1100,k); a.bob=Math.sin(T*3)*2; b.bob=Math.sin(T*3+1)*2; a.rot=-3*Math.sin(T*2.4); b.rot=3*Math.sin(T*2.4+.6); }
+  } else if(T<165){
+    // caiqing & scroll
+    const toCenter=seg(T,135,146), pick=seg(T,146,152), out=seg(T,165,180);
+    const ax=lerp(lerp(140,555,toCenter),430,seg(T,150,157));
+    let crouch=pulse(T,147.5,3);
+    a={x:ax,y:646,dir:1,scale:1.0,phase:T*3,bob:crouch*6,rot:crouch*6+Math.sin(T*4)*1.5,mouth:crouch*.9+.4+.3*Math.sin(T*9),eye:1,squash:crouch,headTilt:10+pick*8,headY:crouch*8,nod:crouch*7};
+    b={x:lerp(1100,1050,toCenter),y:646,dir:-1,scale:.98,phase:T*4+1.4,bob:Math.sin(T*3.4)*2,rot:3+Math.sin(T*4)*3,mouth:.3+.3*Math.sin(T*6+1),eye:1,headTilt:6+Math.sin(T*4)*4};
+    if(T>=135&&T<146){ a.bob=Math.abs(Math.sin(T*7))*3; }
+  } else {
+    // 165..180 exit: leaders and lions leave; scroll held until ~171
+    const k=seg(T,171,180);
+    a={x:lerp(565,-140,k),y:646,dir:1,scale:1.0,phase:T*9,bob:-Math.abs(Math.sin(T*9))*4*(1-k),rot:0,mouth:.3,eye:1,headTilt:6};
+    b={x:lerp(1045,1340,k),y:646,dir:-1,scale:.98,phase:T*9+1.4,bob:-Math.abs(Math.sin(T*9+1))*4*(1-k),rot:0,mouth:.3,eye:1,headTilt:6};
+  }
+  lionA.draw(a,T);lionB.draw(b,T);
+  // manager
+  let mp;
+  const mngBase={mic:false,brush:false,flag:false};
+  if(T<28){ managerRig.draw(null); }
+  else if(T<40){ const k=seg(T,28,40); mp=walker(lerp(1210,575,k),654,1.03,T*7.5,1,mngBase); managerRig.draw(mp,T); }
+  else if(T<70){
+    // four dots: each ~8.5s, brush hand jabs
+    const dot=Math.floor(clamp((T-31)/8.6,0,3.999)); const ph=(T-31-dot*8.6)/8.6;
+    const jab=Math.sin(clamp(ph/.55,0,1)*Math.PI);
+    const rest=lerp(0,1,restK(T));
+    function restK(t){ return (t<33||(t>38.5&&t<40))?1:0; }
+    mp=withBase(575,654,1.03,Object.assign({},mngBase,{
+      brush:true,armL:[-58-10*jab,-94-10*jab],armR:[16,8],lean:5+jab*3,head:-8,legL:[-4,0],legR:[4,0],
+      bob:Math.sin(T*2)*.8,mouth:(T>66.5&&T<69.5)?.8:.0
+    }));
+    if(T>66.5&&T<70){ const k=seg(T,66.5,69); mp=withBase(575,654,1.03,Object.assign({},mngBase,{armL:[-58, -94],armR:[16,8],lean:2,head:-3,brush:false,mouth:.8})); mp=withBase(575,654,1.03,Object.assign({},mngBase,{armL:[-70+20*k,-100-10*k],armR:[40+25*k,20+20*k],lean:1,head:0,brush:false,mouth:.7})); }
+    managerRig.draw(mp,T);
+  }
+  else if(T<132){ const k=seg(T,70,84); mp=walker(lerp(575,1245,k),646,1.03,T*7.5,1,mngBase); managerRig.draw(mp,T); }
+  else if(T<140){ const k=seg(T,132,140); mp=walker(lerp(1245,610,k),658,1.03,T*8,1,mngBase); managerRig.draw(mp,T); }
+  else if(T<171){
+    mp=withBase(610,658,1.03,Object.assign({},mngBase,{armL:[-12,118],armR:[12,-118],legL:[-5,0],legR:[5,0],lean:-1,head:0,mouth:(T>133&&T<141)?.7:.15}));
+    managerRig.draw(mp,T);
+  }
+  else { const k=seg(T,172,180); mp=walker(lerp(610,1225,k),652,1.03,T*9,1,mngBase); mp.armL=[-12,20]; managerRig.draw(mp,T); }
+  // ten leaders
+  const dance=(T-100)*2.78; // beats
+  for(let i=0;i<10;i++){
+    const left=i<5, side=left?-1:1, home=OPEN_LEADER_X[i], homeY=618, sc=.86;
+    let p=neutral(home,homeY,sc);
+    const enterK=seg(T,68+i*.45,84+i*.45);
+    if(T<68+i*.45){ openLeaders[i].draw(null); continue; }
+    const isExiting=T>=171;
+    if(T<84+i*.45){
+      const sx=left?-70-i*16:1270+(i-5)*16; const ph=T*7.5+i*.7;
+      p=walker(lerp(sx,home,enterK),homeY,sc,ph,.9,{armR:[118+10*Math.sin(ph),148],armL:[-122-10*Math.sin(ph),-150]});
+    } else if(T<100){
+      const sw=Math.sin(T*2.8+i*.5); p=withBase(home,homeY,sc,{armL:[-126-8*sw,-150],armR:[126+8*sw,150],bob:-Math.abs(sw)*2.4,lean:3*sw,sway:2.4*sw});
+    } else if(T<135){
+      // small lion group dance, 8 beats x4
+      const bb=(T-100)*2.85+i*.12; const s=Math.sin(bb), c=Math.cos(bb);
+      p=withBase(home,homeY,sc,{
+        bob:-Math.abs(Math.sin(bb))*5,
+        lean:6*s*side*-1, sway:5*s*side*-1, rot:0,
+        armR:[122+12*s, 148+10*c], armL:[-122-12*s, -148+10*c]
+      });
+    } else if(T<165){
+      const ch=seg(T,148,154); const sw=Math.sin(T*3+i*.4);
+      p=withBase(home,homeY,sc,{armR:[130,152+6*sw],armL:[-130,-152+6*sw],bob:-ch*Math.abs(Math.sin(T*6+i*.4))*3,lean:-2*ch,sway:2*sw*(1-ch)});
+    } else if(T<171){
+      p=withBase(home,homeY,sc,{armR:[128,150],armL:[-128,-150]});
+    } else {
+      const k=seg(T,171+i*.25,179.5+i*.25); const ex=left?-90-i*18:1290+(i-5)*18;
+      const ph=T*10+i;
+      p=walker(lerp(home,ex,k),homeY,sc,ph,.9,{armR:[118,148],armL:[-122,-150]});
+    }
+    openLeaders[i].draw(p,T);
+  }
+  // greens & scroll & flash
+  const gOn=T>122&&T<150; disp(greensG,gOn);
+  if(gOn){ greensG.setAttribute('transform',`translate(600,${(652+ (T>146?-4:0)).toFixed(1)})`); greensG.setAttribute('opacity',(1-seg(T,147,150)).toFixed(2)); }
+  if(T>149&&T<174){
+    const grow=seg(T,150,156), lift=seg(T,150,158);
+    renderScroll({show:true,x:lerp(602,650,lift),y:lerp(542,574,lift),rot:-3*(1-lift),w:lerp(18,142,grow),h:48,opacity:1-seg(T,171,174)});
+  } else renderScroll(null);
+  setFlash(pulse(T,165.6,.9)*.55);
+}
+
+/* ---------------- TEAM 0..90 ---------------- */
+const MEM_X=[370,485,600,715,830], MEM_Y=[606,616,620,616,606];
+const TEAM_ACCENT={shan:'#63C7AA',hai:'#FFC15A',future:'#FF7A5C'};
+let teamNoNow=-1,teamAccentNow='';
+function prepareTeam(c){
+  if(c.no===teamNoNow)return; teamNoNow=c.no;
+  const acc=TEAM_ACCENT[c.chapter]||ACC.gold; teamAccentNow=acc;
+  teamMems.forEach(r=>r.setAccent(acc));teamLeader.setAccent(acc);
+}
+function renderTeam(u,c){
+  prepareTeam(c);
+  managerRig.draw(null);lionA.draw(null);lionB.draw(null);openLeaders.forEach(r=>r.draw(null));
+  backFlagEls.forEach(b=>disp(b.g,false));disp(greensG,false);renderScroll(null);setFlash(0);
+  const acc=teamAccentNow;
+  // screen + active slogan text
+  const noLabel=c.name;
+  let activeSlog=null;
+  if(u>=50&&u<75){ const v=u-50; activeSlog=c.slogan.find(l=>v>=l.a&&v<l.b)||null; }
+  if(u<20){ setScreen({k:`登场 · ${c.video_title}`,t:`有请 ${noLabel}`,s:'登场 20″ · 从容走位，站定即风采',p:u/20,accent:acc,titleSize:46}); }
+  else if(u<50){ const v=u-20; setScreen({k:`${noLabel} · ${c.video_title}`,t:`${noLabel}`,s:c.video_sub||`30″ 视频｜内功·循证·患者为先`,p:v/30,accent:acc,titleSize:noLabel.length>6?42:48}); }
+  else if(u<75){ const v=u-50; setScreen({k:`${noLabel} · 25″ 台上口号`,t:activeSlog?activeSlog.text:'',s:'圈长领 · 本圈和',p:v/25,accent:acc,titleSize:activeSlog&&activeSlog.text.length>15?25:31}); }
+  else if(u<80){ setScreen({k:`${noLabel} · 风采`,t:'举旗 · 定格',s:'5″ 定格，音乐衔接',p:(u-75)/5,accent:acc,titleSize:38}); }
+  else { setScreen({k:`${noLabel} · 退场`,t:'感谢 '+noLabel,s:'退场 10″ · 下一圈请准备',p:(u-80)/10,accent:acc,titleSize:44}); }
+  // clock-time for phase computations
+  const g=180+ (parseInt(c.no,10)-1)*90 + u;
+  // ---------- entry 0..20 ----------
+  const order=[teamLeader, ...teamMems];
+  const target=[{x:600,y:660,sc:1.0}, ...MEM_X.map((x,i)=>({x,y:MEM_Y[i],sc:.93}))];
+  const startXs=[1240,1285,1330,1375,1420,1465];
+  if(u<22){
+    const kArr=[];
+    for(let idx=0;idx<6;idx++){
+      const dly=idx*.45, st=Math.min(18.8, dly), en=19.4 - idx*.12;
+      const k=seg(u,st,en);
+      const tgt=target[idx], sx=startXs[idx];
+      let p;
+      const baseY=idx===0?650:tgt.y+8;
+      if(k<1 || u<21){
+        const ph=u*7.2+idx*.8;
+        const w=walker(lerp(sx,tgt.x,k),lerp(baseY,tgt.y,k),tgt.sc,ph,.95,{flag:idx===0});
+        if(idx===0)w.armR=[136,160];
+        p=w;
+      } else p=null;
+      kArr.push({p,k,tgt,idx});
+    }
+    for(let idx=0;idx<6;idx++){
+      let p=kArr[idx].p;
+      if(!p){ p=idx===0?neutral(target[0].x,target[0].y,1,{flag:true,armR:[136,160],armL:[-10,-4]}):listenPose(target[idx].x,target[idx].y,target[idx].sc); }
+      if(u>=19.6){ // blend to listening
+        const kk=seg(u,19.6,21.8);
+        const tgt=idx===0?neutral(target[0].x,target[0].y,1,{flag:true,armR:[136,160],armL:[-10,-4]}):listenPose(target[idx].x,target[idx].y,target[idx].sc);
+        p=mixPose(p,tgt,kk);
+      }
+      order[idx].draw(p,g);
+    }
+  }
+  else if(u<50){
+    // video listening 22..49.5
+    const lg=seg(u,38,40), out=seg(u,47.5,49.5);
+    const raise=lg*(1-out);
+    const blink=1;
+    let lp=withBase(600,660,1.0,{flag:true,armR:[136,160],armL:[-10,-4],legL:[-5,0],legR:[5,0],lean:1,head:-1+Math.sin(g*1.2)*1.5,bob:Math.sin(g*1.6)*.7});
+    teamLeader.draw(lp,g);
+    for(let i=0;i<5;i++){
+      const ph=g*1.5+i*.7;
+      let p=listenPose(MEM_X[i],MEM_Y[i],.93,{bob:Math.sin(ph)*.8,head:-2+Math.sin(g*.9+i)*2.2});
+      if(raise>0){
+        // right hand to chest / left hand at chest as a gesture of patient-first
+        p.armR=mix(p.armR,[14,-120],raise); p.armL=mix(p.armL,[-10,-5],raise); p.lean=mix(p.lean,4,raise); p.head=mix(p.head,-5,raise);
+      }
+      teamMems[i].draw(p,g);
+    }
+  }
+  else if(u<80){
+    // slogan 50..75 + hold 75..80
+    const v=u-50; const cur=c.slogan.find(l=>v>=l.a&&v<l.b)||c.slogan[c.slogan.length-1];
+    const who=cur?cur.who:'和'; const leaderSpeak=(u<75&&who==='领'); const allSpeak=(u<75&&who!=='领');
+    const third=(u>=50+(c.slogan[2].a||12)); // final line
+    const tell=Math.sin(g*17), mouth=Math.abs(Math.sin(g*15));
+    // leader pose
+    let lp=micLeaderPose(604,663,1.0,-3+2*Math.sin(g*3),{mouth:leaderSpeak?.35+.55*mouth:.05,lean:2+(leaderSpeak?2*Math.sin(g*6):0),head:leaderSpeak?-5:1,bob:allSpeak?-Math.abs(Math.sin(g*8))*1.6:0});
+    if(!allSpeak&&u>=50&&u<52.4){ // small step in
+      const kk=seg(u,50,52.4); lp.x=lerp(600,604,kk); lp.y=lerp(660,663,kk);
+    }
+    if(u>=75){ lp=withBase(604,663,1.0,{flag:true,mic:true,armL:[96,-154],armR:[148,168],legL:[-5,0],legR:[5,0],lean:-1,head:-4,bob:0,mouth:0,flagTilt:-2}); }
+    teamLeader.draw(lp,g);
+    for(let i=0;i<5;i++){
+      const side=(i-2)*2.3;
+      const baseX=MEM_X[i], baseY=MEM_Y[i];
+      let p;
+      if(u>=75){
+        p=withBase(baseX,baseY,.93,{armL:[third?-152:-16,third?-172:110],armR:[third?152:150,third?172:172],legL:[-8,0],legR:[8,0],lean:third?-2:3,head:-4,bob:0,mouth:0});
+      } else if(third){
+        const bounce=-Math.abs(Math.sin(g*8))*2.6;
+        p=withBase(baseX,baseY+bounce,.93,{armL:[-152,-172],armR:[152,172],legL:[-8,0],legR:[8,0],lean:-2+1.2*Math.sin(g*8),head:-5,bob:0,mouth:allSpeak?.35+.55*mouth:0});
+      } else if(allSpeak){
+        const bounce=-Math.abs(Math.sin(g*8))*2.2;
+        p=withBase(baseX,baseY+bounce,.93,{armL:[-16,110],armR:[148+5*Math.sin(g*8+side),170],legL:[-8,0],legR:[8,0],lean:3+1.5*Math.sin(g*8),head:-4,bob:0,mouth:.35+.55*mouth});
+      } else {
+        p=listenPose(baseX,baseY,.93,{bob:Math.sin(g*1.8)*.7,head:-4,mouth:0,lean:1});
+      }
+      teamMems[i].draw(p,g);
+    }
+  }
+  else {
+    // exit 80..90
+    const k=seg(u,80,89.4);
+    for(let idx=0;idx<6;idx++){
+      const tgt=target[idx], dly=idx*.22;
+      const kk=seg(u,80+dly,89.2+dly*.35);
+      const ex=idx===0?-90- (5-idx)*20 : -150-idx*30; // all leave left, leader first
+      const xx=lerp(tgt.x, ex - idx*22, kk);
+      const ph=(u-80)*7.4+idx*.7;
+      let p=walker(xx, tgt.sc===1?654:tgt.y+4, tgt.sc, ph,.9,{flag:idx===0,opacity:1-seg(u,89.6,90)});
+      if(idx===0) p.armR=[136,160];
+      order[idx].draw(p,g);
+    }
+  }
+  // ensure before 0? no
+}
+
+/* ---------------- FINALE 0..120 (global 1080..1200) ---------------- */
+const FIN_MEM_X=[255,360,740,840,935], FIN_MEM_Y=[630,632,632,630,628];
+function renderFinale(v,T){
+  // visibility
+  openLeaders.forEach(r=>r.draw(null));lionA.draw(null);lionB.draw(null);disp(greensG,false);
+  // accents
+  if(teamNoNow!=='fin'){teamNoNow='fin';teamMems.forEach(r=>r.setAccent(ACC.gold));teamLeader.setAccent(ACC.gold);}
+  // background flags
+  backFlagEls.forEach((b,i)=>{
+    disp(b.g,true);
+    const k=seg(v,0,8);
+    const x=168+i*96, y=lerp(600,560,k);
+    const sw=Math.sin(T*2.2+i*.7)*3.2 + (v>=84&&v<104?Math.sin(T*8+i)*2:0);
+    b.g.setAttribute('transform',`translate(${x},${y}) rotate(${sw.toFixed(2)})`);
+    b.g.setAttribute('opacity',(0.35+0.55*k).toFixed(2));
+  });
+  // screen & phase
+  let accent=ACC.gold,title='',kicker='总收 · 三品同心',sub='';
+  const FS=SHOW.finScreen||{};
+  const fscr=(k,d)=>{const x=FS[k]||d;title=x[0];sub=x[1];};
+  if(v<18){ accent=ACC.gold; fscr('s18',['十圈同心 · 共赢未来','18:00–18:18 · 集结']); }
+  else if(v<36){ accent=ACC.shan; fscr('s36',['山 · 赫双妥','立基石｜双靶合璧，皮下合一']); }
+  else if(v<54){ accent=ACC.hai; fscr('s54',['海 · 伊赫莱','破困局｜检测领航，有靶打靶']); }
+  else if(v<72){ accent=ACC.future; fscr('s72',['未来 · 伊赫达','向未来｜轻装而行，患者为先']); }
+  else if(v<84){ accent=ACC.gold; fscr('s84',['三脉同源 · 三品同心','山 · 海 · 未来，一条心']); }
+  else if(v<94){ accent='#FFF1D6'; fscr('s94',['山海无Young，精准有光！','患者为先，同心致远']); }
+  else if(v<104){ accent=ACC.gold; fscr('s104',['两广海南 · 永保第一','卷轴收束｜共赢未来']); }
+  else { accent=ACC.future; fscr('s0',['狮醒山海 · 共赢未来','合影定格｜20:00']); }
+  setScreen({k:kicker,t:title,s:sub,p:v/120,accent,titleSize:title.length>10?30:42});
+  // positions: entries 0..12
+  const inK=seg(v,0,11.5);
+  const mngX=lerp(1200,600,inK), mngY=668;
+  const leaderX=lerp(-80,475,seg(v,0,10.5)), leaderY=648;
+  const memCur=FIN_MEM_X.map((x,i)=>{
+    const left=i<2; const sx=left?-70-i*20:1280+(i-2)*22;
+    return {x:lerp(sx,x,seg(v,i*.25,10.8+i*.15)),y:FIN_MEM_Y[i]};
+  });
+  // mouths/arms helpers
+  const speakPulse=(from,to)=> (v>=from&&v<to)?(.35+.55*Math.abs(Math.sin(T*15))):0;
+  const speakM=speakPulse(14,18), speakS=speakPulse(18,21.5), speakH=speakPulse(36,39.5), speakF=speakPulse(54,57.5), speakC=speakPulse(72,84), speakU=speakPulse(84,94), speakR=speakPulse(94,104);
+  const allShout=(v>=21.5&&v<36)||(v>=39.5&&v<54)||(v>=57.5&&v<72)||(v>=84&&v<94)||(v>=94&&v<104);
+  const mouthAll=(allShout||speakM||(v>=12&&v<14))?.35+.55*Math.abs(Math.sin(T*15)):0;
+  // ----- manager pose -----
+  let mp={x:mngX,y:mngY,scale:1.06,scaleFinal:1.06};
+  if(v<12){
+    mp=walker(mngX,652,1.06,T*7,1,{mouth:0});
+  } else if(v<18){
+    mp=withBase(600,668,1.06,{armR:[70+10*Math.sin(T*7),20],armL:[-15,105],legL:[-5,0],legR:[5,0],lean:1,head:0,mouth:speakM});
+  } else if(v<36){
+    mp=withBase(600 - 10*seg(v,18,22),668,1.06,{armL:[-12,114],armR:[18,6],legL:[-5,0],legR:[5,0],lean:speakS?4:2,head:speakS?-3:0,bob:allShout?-Math.abs(Math.sin(T*8))*1.8:0,mouth:speakS||allShout?(speakS?.4+.5*Math.abs(Math.sin(T*15)):(v>=28?.35+.55*Math.abs(Math.sin(T*15)):0)):0});
+    if(allShout) mp.armR=[150,172];
+  } else if(v<54){
+    mp=withBase(590+16*Math.sin((v-36)/18*Math.PI),668,1.06,{armL:[-70,20],armR:[70,30],legL:[-6,0],legR:[6,0],lean:6*Math.sin((v-36)/18*Math.PI),head:speakH?-2:0,bob:allShout?-Math.abs(Math.sin(T*8))*2.2:0,mouth:speakH||(allShout&&v<48)?(speakH?.4+.5*Math.abs(Math.sin(T*15)):(.35+.55*Math.abs(Math.sin(T*15)))):0});
+    if(v>=48){ mp.armR=[150,172]; mp.armL=[-16,110]; }
+  } else if(v<72){
+    mp=withBase(600,668,1.06,{armL:[-16,110],armR:[150+6*Math.sin(T*9),172],legL:[-6,0],legR:[6,0],lean:-2,head:-4,bob:allShout?-Math.abs(Math.sin(T*8))*3:0,mouth:speakF||allShout?(.4+.55*Math.abs(Math.sin(T*15))):0});
+    if(v>=57.5){ mp.armL=[-152,-172]; mp.armR=[152,172]; }
+  } else if(v<84){
+    mp=withBase(600,668,1.06,{armL:[-10+ (v>78?0:0), 116],armR:[10,-116],legL:[-5,0],legR:[5,0],lean:-1,head:0,mouth:speakC});
+    if(v<74){ mp.armL=[-72,-94]; mp.armR=[72,94]; }
+  } else if(v<94){
+    mp=withBase(600,668,1.06,{armL:[-16,110],armR:[150,172],legL:[-6,0],legR:[6,0],lean:3,head:-4,bob:-Math.abs(Math.sin(T*8))*2.6,mouth:speakU});
+  } else if(v<104){
+    mp=withBase(600,668,1.06,{armL:[-12,118],armR:[12,-118],legL:[-5,0],legR:[5,0],lean:-2,head:-3,mouth:speakR});
+  } else {
+    mp=withBase(600,668,1.06,{armL:[-12,118],armR:[12,-118],legL:[-5,0],legR:[5,0],lean:-1,head:-2,mouth:0});
+  }
+  if(v<12){ /* manager entry done above */ }
+  managerRig.draw(mp,T);
+  // ----- leader (circle 1, flag) -----
+  let lp={x:leaderX,y:leaderY};
+  if(v<10.5){ lp=walker(leaderX,646,1.0,T*7.2,.95,{flag:true,armR:[136,160]}); }
+  else if(v<18){ lp=neutral(475,648,1.0,{flag:true,armR:[138,162],armL:[-10,114],legL:[-5,0],legR:[5,0],mouth:speakM*.5}); }
+  else if(v<36){ lp=withBase(475,648,1.0,{flag:true,armR:[146,168],armL:[-16,110],legL:[-7,0],legR:[7,0],lean:2,head:-4,bob:allShout&&v>=28?-Math.abs(Math.sin(T*8))*2:0,mouth:speakS||allShout?(.35+.5*Math.abs(Math.sin(T*15))):0}); }
+  else if(v<54){ lp=withBase(468,648,1.0,{flag:true,armR:[120+18*Math.sin((v-36)/18*Math.PI),150],armL:[-16,110],legL:[-7,0],legR:[7,0],lean:4*Math.sin((v-36)/18*Math.PI),head:-4,bob:allShout&&v>=48?-Math.abs(Math.sin(T*8))*2:0,mouth:speakH||allShout?(.35+.5*Math.abs(Math.sin(T*15))):0}); if(v>=48){lp.armR=[150,172];lp.armL=[-152,-172];} }
+  else if(v<72){ lp=withBase(475,648,1.0,{flag:true,armR:[150+5*Math.sin(T*9),172],armL:[-152,-172],legL:[-7,0],legR:[7,0],lean:-2,head:-5,bob:allShout?-Math.abs(Math.sin(T*8))*3:0,mouth:speakF||allShout?(.35+.55*Math.abs(Math.sin(T*15))):0}); }
+  else if(v<84){ lp=neutral(475,648,1.0,{flag:true,armR:[138,162],armL:[-10,114],mouth:0}); }
+  else if(v<94){ lp=withBase(475,648,1.0,{flag:true,armR:[148,170],armL:[-16,110],legL:[-7,0],legR:[7,0],lean:2,head:-4,bob:-Math.abs(Math.sin(T*8))*2.2,mouth:speakU}); }
+  else if(v<104){ lp=withBase(475,648,1.0,{flag:true,armR:[150,172],armL:[-152,-172],legL:[-7,0],legR:[7,0],lean:-2,head:-4,bob:-Math.abs(Math.sin(T*8))*2.6,mouth:speakR}); }
+  else { lp=withBase(475,648,1.0,{flag:true,armR:[148,170],armL:[-150,-172],legL:[-7,0],legR:[7,0],lean:-1,head:-3,mouth:.35}); }
+  teamLeader.draw(lp,T);
+  // ----- five members -----
+  for(let i=0;i<5;i++){
+    const tx=FIN_MEM_X[i], ty=FIN_MEM_Y[i], sc=.94, cur=memCur[i];
+    let p;
+    if(v<10.8+i*.15){ p=walker(cur.x,cur.y+4,sc,T*7.2+i*.6,.95,{opacity:1}); }
+    else if(v<18){ p=neutral(tx,ty,sc,{armL:[-10,114],armR:[10,-114],mouth:speakM*.45}); }
+    else if(v<36){ p=withBase(tx,ty,sc,{armL:[-16,110],armR:[150+5*Math.sin(T*8+i),172],legL:[-7,0],legR:[7,0],lean:3,head:-4,bob:(allShout&&v>=28)?-Math.abs(Math.sin(T*8+i*.3))*2.4:0,mouth:speakS||allShout?(.35+.5*Math.abs(Math.sin(T*15))):0}); }
+    else if(v<54){ const wv=Math.sin((v-36)/18*Math.PI); p=withBase(tx,ty,sc,{armL:[-78-10*wv,-30],armR:[78+10*wv,30],legL:[-7,0],legR:[7,0],lean:6*wv,head:-3,bob:(allShout&&v>=48)?-Math.abs(Math.sin(T*8+i*.3))*2.2:0,mouth:speakH||allShout?(.35+.5*Math.abs(Math.sin(T*15))):0}); if(v>=48){p.armR=[150,172];p.armL=[-16,110];} }
+    else if(v<72){ p=withBase(tx,ty,sc,{armL:[-152,-172],armR:[152+5*Math.sin(T*8+i),172],legL:[-7,0],legR:[7,0],lean:-2,head:-5,bob:allShout?-Math.abs(Math.sin(T*8+i*.4))*3:0,mouth:speakF||allShout?(.35+.55*Math.abs(Math.sin(T*15))):0}); }
+    else if(v<84){ p=neutral(tx,ty,sc,{armL:[-10,114],armR:[10,-114],head:4,mouth:0}); }
+    else if(v<94){ p=withBase(tx,ty,sc,{armL:[-16,110],armR:[150,172],legL:[-7,0],legR:[7,0],lean:3,head:-4,bob:-Math.abs(Math.sin(T*8+i*.3))*2.4,mouth:speakU}); }
+    else if(v<104){ p=withBase(tx,ty,sc,{armL:[-152,-172],armR:[152,172],legL:[-7,0],legR:[7,0],lean:-2,head:-4,bob:-Math.abs(Math.sin(T*8+i*.3))*2.8,mouth:speakR}); }
+    else { p=withBase(tx,ty,sc,{armL:[i%2?-16:-150,i%2?110:-172],armR:[i%2?150:152,i%2?170:172],legL:[-7,0],legR:[7,0],lean:-1,head:-3,mouth:.35,bob:0}); }
+    teamMems[i].draw(p,T);
+  }
+  // scroll & flash
+  if(v>=94){
+    const grow=seg(v,94,99); const w=lerp(20,142,grow);
+    renderScroll({show:true,x:600,y:lerp(548,574,seg(v,94,100)),rot:-2,w,h:48,opacity:1});
+  } else renderScroll(null);
+  let fl=0;
+  if(v>=104){ fl=Math.max(pulse(v,106.2,.9),pulse(v,109.4,.9))*.55; }
+  setFlash(fl);
+}
+
+/* ---------------- captions ---------------- */
+let capKey='';
+function linesFor(T){
+  if(T<180){
+    const b=SHOW.opening.find(b=>T>=b.a&&T<b.b)||SHOW.opening[SHOW.opening.length-1];
+    return {seg:'总起 · 点睛启狮',time:b.range,lines:b.lines,key:'op'+(SHOW.opening.indexOf(b))};
+  }
+  if(T<1080){
+    const idx=Math.min(9,Math.floor((T-180)/90)),c=SHOW.circles[idx],s=180+idx*90,u=T-s,n=parseInt(c.no,10);
+    if(u<20)return {seg:`${c.name} · 登场`,time:fmt(s)+'–'+fmt(s+20),lines:[{who:'画外音',text:c.entry_vo}],key:`c${n}-e`};
+    if(u<50){
+      const v=u-20;const b=c.beats.find(b=>v>=b.a&&v<b.b)||c.beats[c.beats.length-1];
+      return {seg:`${c.name} · 风采视频`,time:fmt(s+20+b.a)+'–'+fmt(s+20+b.b),lines:[{who:'画外音',text:b.vo}],key:`c${n}-v${c.beats.indexOf(b)}`};
+    }
+    if(u<75){
+      const v=u-50;const l=c.slogan.find(l=>v>=l.a&&v<l.b)||c.slogan[c.slogan.length-1];
+      const who=l.who_label||(l.who==='领'?`${c.name}圈长`:'本圈全员');
+      return {seg:`${c.name} · 台上口号`,time:fmt(s+50+l.a)+'–'+fmt(s+50+l.b),lines:[{who,text:l.text}],key:`c${n}-s${c.slogan.indexOf(l)}`};
+    }
+    if(u<80)return {seg:`${c.name} · 定格`,time:fmt(s+75)+'–'+fmt(s+80),lines:[{who:'全员',text:'（举旗定格 5″）'}],key:`c${n}-h`};
+    return {seg:`${c.name} · 退场`,time:fmt(s+80)+'–'+fmt(s+90),lines:[{who:'画外音',text:c.exit_vo}],key:`c${n}-x`};
+  }
+  const v=T-1080;const b=SHOW.finale.find(b=>v>=b.a&&v<b.b)||SHOW.finale[SHOW.finale.length-1];
+  return {seg:'总收 · 三品同心',time:b.range,lines:b.lines,key:'fin'+(SHOW.finale.indexOf(b))};
+}
+function whoCls(w){return w==='画外音'?'vo':(w==='大区经理'?'boss':(w==='全员'?'all':''));}
+function updateCaption(T){
+  const c=linesFor(T);if(c.key===capKey)return;capKey=c.key;
+  $('#capSeg').textContent=c.seg;$('#capTime').textContent='时间 '+c.time;
+  const box=$('#capLines');box.innerHTML='';
+  c.lines.forEach(l=>{
+    const d=document.createElement('div');d.className='cap-line '+whoCls(l.who);
+    const w=document.createElement('span');w.className='cw';w.textContent=l.who;
+    const s=document.createElement('span');s.textContent=l.text;
+    d.appendChild(w);d.appendChild(s);box.appendChild(d);
+  });
+}
+
+/* ---------------- scene tabs / segmented progress bar / controls ---------------- */
+const SCENES=[{t:0,label:'总起',sub:'3′00″'}];
+for(let i=1;i<=10;i++)SCENES.push({t:180+(i-1)*90,label:SHOW.circles[i-1].name,sub:'90″'});
+SCENES.push({t:1080,label:'总收',sub:'2′00″'});
+const tabsBox=$('#sceneTabs');let tabEls=[];
+SCENES.forEach(sc=>{
+  const b=document.createElement('button');b.type='button';b.innerHTML=sc.label+'<small>'+sc.sub+'</small>';b.dataset.t=sc.t;
+  b.addEventListener('click',()=>{T=sc.t;playing=true;last=null;dirty=true;syncPlay();});tabsBox.appendChild(b);tabEls.push(b);
+});
+let T=0,playing=true,speed=4,last=null,dirty=true,frameNo=0;
+const playBtn=$('#playBtn'),clock=$('#clock'),stageClock=$('#stageClock'),stageScene=$('#stageScene'),pbar=$('#pbar');
+function syncPlay(){playBtn.textContent=playing?'暂停':(T>=1200?'重播':'播放');}
+playBtn.addEventListener('click',()=>{if(T>=1200){T=0;capKey='';}playing=!playing;last=null;dirty=true;syncPlay();});
+document.querySelectorAll('#speedBtns button').forEach(b=>{b.addEventListener('click',()=>{speed=parseFloat(b.dataset.s);document.querySelectorAll('#speedBtns button').forEach(x=>x.classList.toggle('active',x===b));last=null;});});
+
+/* 分段进度条：总起 180″ ＋ 十圈 ×90″ ＋ 总收 120″，与第 1 版时间结构条同款比例分段 */
+const segs=[...pbar.querySelectorAll('.pseg')].map(el=>({el,a:+el.dataset.a,b:+el.dataset.b,fill:el.querySelector('.pfill'),p:-1}));
+let segIdx=-1;
+function updateBar(t){
+  let idx=0;for(let i=0;i<segs.length;i++){if(t>=segs[i].a)idx=i;}
+  if(idx!==segIdx){
+    for(let i=0;i<segs.length;i++){const s=segs[i];s.el.classList.toggle('done',i<idx);s.el.classList.toggle('active',i===idx);
+      const targetP=i<idx?1:0;
+      if((i!==idx||s.p<0)&&s.p!==targetP){s.p=targetP;s.fill.style.transform='scaleX('+targetP+')';}
+    }
+    segIdx=idx;
+  }
+  const s=segs[idx];let p=(t-s.a)/(s.b-s.a);p=p<0?0:p>1?1:p;
+  if(Math.abs(p-s.p)>0.0015||(p===0&&s.p!==0)||(p===1&&s.p!==1)){s.p=p;s.fill.style.transform='scaleX('+p.toFixed(3)+')';}
+  pbar.setAttribute('aria-valuenow',Math.round(t));pbar.setAttribute('aria-valuetext',fmt(t));
+}
+function seekFromX(x){
+  let t=1200;
+  for(let i=0;i<segs.length;i++){
+    const r=segs[i].el.getBoundingClientRect();
+    if(x<r.right||i===segs.length-1){t=segs[i].a+clamp((x-r.left)/r.width,0,1)*(segs[i].b-segs[i].a);break;}
+  }
+  T=clamp(t,0,1199.9);last=null;dirty=true;if(T<1200&&!playing)syncPlay();
+}
+let dragging=false;
+pbar.addEventListener('pointerdown',e=>{dragging=true;try{pbar.setPointerCapture(e.pointerId);}catch(_){}seekFromX(e.clientX);e.preventDefault();});
+pbar.addEventListener('pointermove',e=>{if(dragging)seekFromX(e.clientX);});
+const endDrag=()=>{dragging=false;};
+pbar.addEventListener('pointerup',endDrag);pbar.addEventListener('pointercancel',endDrag);
+pbar.addEventListener('keydown',e=>{const step=e.shiftKey?30:5;if(e.key==='ArrowLeft'){T=clamp(T-step,0,1200);last=null;dirty=true;e.preventDefault();}else if(e.key==='ArrowRight'){T=clamp(T+step,0,1200);last=null;dirty=true;e.preventDefault();}});
+
+function sceneInfo(T){
+  if(T<180)return {idx:0,name:'总起 · 点睛启狮'};
+  if(T<1080){const n=Math.min(10,Math.floor((T-180)/90)+1);return {idx:n,name:SHOW.circles[n-1].name+' · 90″ 风采'};}
+  return {idx:11,name:'总收 · 三品同心'};
+}
+let activeIdx=-1,lastClock='';
+function updateChrome(T){
+  const si=sceneInfo(T);
+  if(si.idx!==activeIdx){activeIdx=si.idx;tabEls.forEach((b,i)=>b.classList.toggle('active',i===si.idx));stageScene.textContent=si.name;}
+  const cs=fmt(T)+' / 20:00';
+  if(cs!==lastClock){lastClock=cs;clock.textContent=cs;stageClock.textContent=cs;}
+  updateBar(T);
+}
+
+/* ---------------- main loop（暂停时不再重绘，避免空转卡顿） ---------------- */
+function frame(ts){
+  requestAnimationFrame(frame);
+  if(last===null)last=ts;
+  let dt=(ts-last)/1000;last=ts;if(dt>0.12)dt=0.12;
+  if(playing){T+=dt*speed;if(T>=1200){T=1200;playing=false;syncPlay();}dirty=true;}
+  if(!dirty)return;
+  dirty=false;
+  if(T<180){renderOpening(T);}
+  else if(T<1080){const u=(T-180)%90,idx=Math.floor((T-180)/90);renderTeam(u,SHOW.circles[idx]);}
+  else {renderFinale(T-1080,T);}
+  frameNo++;if(frameNo%2===0)renderConfetti(ts/1000);
+  updateCaption(T);updateChrome(T);
+}
+syncPlay();updateCaption(-1);updateChrome(0);
+requestAnimationFrame(frame);
+window.__stage={seek:function(t){T=Math.max(0,Math.min(1200,t));playing=false;last=null;capKey='';dirty=true;syncPlay();},play:function(){playing=true;last=null;syncPlay();},pause:function(){playing=false;syncPlay();},time:function(){return T;}};
+})();
+
+</script>
+</body>
+</html>
